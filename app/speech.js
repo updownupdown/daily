@@ -2,12 +2,39 @@
 // player's chapter list) and by scripts/speech.mjs, which feeds the same script to the
 // voice model that makes each day's audio. No DOM here, so Node can import it.
 
-export const SPEECH_VERSION = 2; // bump when the script's shape or wording rules change (audio is remade from AUDIO_REMAKE_FROM on)
+export const SPEECH_VERSION = 3; // bump when the script's shape or wording rules change (audio is remade from AUDIO_REMAKE_FROM on)
 export const TAB_ORDER = ['today', 'deep', 'mind', 'words', 'tech', 'ideas'];
 const TAB_NAME = { today: 'Today', deep: 'Deep dive', mind: 'Mind', words: 'Words', tech: 'Tech', ideas: 'Ideas' };
 export const tabName = (t) => TAB_NAME[t] || t;
 
 /** Text made easier for a voice to read: units, symbols and abbreviations spelled out. */
+/**
+ * Words the voice gets wrong, spelled the way they should sound. Used by the recording and the
+ * phone's voice. Matched as whole words, case-sensitive, so "WHO" changes and "who" doesn't.
+ * Add to this when a new one turns up; the next recording picks it up.
+ */
+export const SAY = {
+  WHO: 'W H O', // the World Health Organization, said as letters
+  FOMC: 'F O M C',
+  IEEE: 'I triple E',
+  PNAS: 'P N A S',
+  'CBT-I': 'C B T I',
+};
+
+/**
+ * For the recording only: exact sounds (IPA, the voice model's own notation) for words whose
+ * spelling can't fix them. Keys are matched as whole words, case-sensitive.
+ */
+export const SOUNDS = {
+  Canada: 'kˈænɐdɐ',
+  "Canada's": 'kˈænɐdɐz',
+  Ontario: 'ɑːntˈɛɹioʊ',
+  Alpöge: 'ˈɑːlpəɡeɪ',
+  ENSO: 'ˈɛnsoʊ',
+};
+
+const SAY_RE = new RegExp(`(?<![\\w-])(${Object.keys(SAY).map((k) => k.replace(/[-]/g, '\\-')).join('|')})(?![\\w-])`, 'g');
+
 export function speakable(s) {
   let t = String(s ?? '').trim();
   if (!t) return '';
@@ -30,6 +57,7 @@ export function speakable(s) {
     .replace(/\s&\s/g, ' and ')
     .replace(/[“”]/g, '"')
     .replace(/[‘’]/g, "'")
+    .replace(SAY_RE, (w) => SAY[w])
     .replace(/\s+/g, ' ')
     .trim();
   if (!/[.!?:"')]$/.test(t)) t += '.';
@@ -69,7 +97,7 @@ function withAsides(text, style) {
   while ((m = re.exec(text))) {
     const inner = m[1].trim();
     const before = text.slice(last, m.index);
-    const words = inner.split(/\s+/).length;
+    const words = /[a-z]/.test(inner) ? inner.split(/\s+/).length : 1; // letters like (W H O) stay short
     if (words <= 2) {
       // Keep it in the flow, set off by commas.
       const after = text.slice(m.index + m[0].length);

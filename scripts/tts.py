@@ -7,7 +7,7 @@ Each script comes from scripts/audio-plan.mjs. For each, writes <audio dir>/DATE
 about 30 kbps, mono) and <audio dir>/DATE.json with the time each part starts, so the app can
 show what's being read and skip between parts.
 """
-import json, os, sys, time
+import json, os, re, sys, time
 import numpy as np
 import soundfile as sf
 from kokoro_onnx import Kokoro
@@ -32,6 +32,20 @@ def tone(sr, notes, level):
     fade = int(sr * 0.05)
     out[-fade:] *= np.linspace(1, 0, fade, dtype=np.float32)
     return out / (np.max(np.abs(out)) or 1) * level
+
+def speak(k, text, sounds, **kw):
+    """Reads text aloud, putting in the exact sounds from SOUNDS in app/speech.js where they appear."""
+    if sounds:
+        pat = re.compile(r'(?<![\w-])(' + '|'.join(re.escape(w) for w in sorted(sounds, key=len, reverse=True)) + r')(?![\w-])')
+        if pat.search(text):
+            out = []
+            for i, piece in enumerate(pat.split(text)):
+                if i % 2:
+                    out.append(sounds[piece])
+                elif piece.strip():
+                    out.append(k.tokenizer.phonemize(piece, kw['lang']).strip())
+            return k.create(' '.join(out), is_phonemes=True, **kw)
+    return k.create(text, **kw)
 
 def seg_text(seg):
     return (seg, '', False) if isinstance(seg, str) else (seg['t'], seg.get('s', ''), bool(seg.get('tight')))
@@ -80,7 +94,7 @@ def main():
                 if j:
                     silence(PAUSE['tight'] if tight else PAUSE['head'] if prev_style == 'head' else PAUSE['seg'])
                 speed, gain = STYLE.get(style, STYLE[''])
-                a, sr = k.create(text, voice=s['voice'], speed=s['speed'] * speed, lang=s['lang'])
+                a, sr = speak(k, text, s.get('sounds') or {}, voice=s['voice'], speed=s['speed'] * speed, lang=s['lang'])
                 add(a.astype(np.float32) * gain)
                 prev_style = style
             prev_tab = part['tab']

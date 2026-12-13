@@ -8,7 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync
 import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { buildScript, SPEECH_VERSION, AUDIO_REMAKE_FROM } from '../app/speech.js';
+import { buildScript, SPEECH_VERSION, AUDIO_REMAKE_FROM, SOUNDS } from '../app/speech.js';
 import { listDays } from './lib.mjs';
 
 export const KEEP_DAYS = 14;
@@ -29,7 +29,7 @@ const todo = [];
 for (const date of keep) {
   const day = JSON.parse(readFileSync(join(root, 'days', `${date}.json`), 'utf8'));
   const parts = buildScript(day);
-  const hash = createHash('sha256').update(JSON.stringify({ v: SPEECH_VERSION, voice: VOICE, parts })).digest('hex').slice(0, 16);
+  const hash = createHash('sha256').update(JSON.stringify({ v: SPEECH_VERSION, voice: VOICE, sounds: SOUNDS, parts })).digest('hex').slice(0, 16);
   let have = null;
   try {
     have = JSON.parse(readFileSync(join(audioDir, `${date}.json`), 'utf8'));
@@ -38,7 +38,7 @@ for (const date of keep) {
   if (exists && have.hash === hash) continue;
   // When the reading rules change, keep recordings made before AUDIO_REMAKE_FROM as they are.
   if (exists && date < AUDIO_REMAKE_FROM && have.speech !== SPEECH_VERSION) continue;
-  writeFileSync(join(outDir, `${date}.json`), JSON.stringify({ date, hash, speech: SPEECH_VERSION, ...VOICE, parts }));
+  writeFileSync(join(outDir, `${date}.json`), JSON.stringify({ date, hash, speech: SPEECH_VERSION, ...VOICE, sounds: SOUNDS, parts }));
   todo.push(date);
 }
 const removed = [];

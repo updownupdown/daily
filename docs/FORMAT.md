@@ -126,6 +126,8 @@ A short list of the day's harder words and named concepts, each tied to its Engl
 
 Nothing to do. After a day file is pushed, the "Make read-aloud audio" workflow reads the newest two weeks of days aloud (Kokoro voice model, Heart voice) and redeploys the site with the audio, usually within about 10 minutes. It reads each story's title, then "From" and its source (the `src` field without its date), then `why`; then the deep dive, the drills and the words, in the tabs' order. So write `src` as "Publisher, Mon D" and keep titles as plain sentences. Don't add audio files yourself.
 
+Pronunciation: `SAY` and `SOUNDS` in `app/speech.js` fix words the voice gets wrong. Before you push, check the day for an acronym that should be said as letters but is also an English word or reads like one (like WHO, which would be read "who"), or a name a speech voice is likely to get wrong. If one isn't in those lists, add it to `SAY` spelled out the way it should sound (for example `WHO: 'W H O'`) and push that change with the day file. Keep each entry to the word itself; change nothing else in that file.
+
 ## Limits
 
 A day file must be under 250 KB. Aim for about 30 KB. Days are kept for one year (365 days back from the newest day), so the archive stays under about 15 MB.
