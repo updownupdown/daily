@@ -50,6 +50,13 @@ export function checkDay(path) {
       if (l.further) need(isStr(l.further.n) && (!l.further.u || isHttps(l.further.u)), `learn.${k}.further needs n (and an https u if any)`);
     }
   }
+  if (d.wiki !== undefined) {
+    need(Array.isArray(d.wiki) && d.wiki.length <= 25, 'wiki must be a list of at most 25 terms');
+    for (const [i, x] of (Array.isArray(d.wiki) ? d.wiki : []).entries()) {
+      need(isStr(x?.t) && x.t.length <= 60, `wiki[${i}].t (the words as they appear) is missing`);
+      need(isStr(x?.w) && x.w.length <= 120 && !/[#<>[\]{}|]/.test(x.w), `wiki[${i}].w (the Wikipedia article title) is missing or has odd characters`);
+    }
+  }
   if (d.weather !== undefined) {
     const w = d.weather;
     need(isStr(w.place), 'weather.place is missing');

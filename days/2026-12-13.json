@@ -425,5 +425,51 @@
       "n": "Environment Canada, Waterloo forecast",
       "u": "https://weather.gc.ca/en/location/index.html?coords=43.46%2C-80.6"
     }
-  }
+  },
+  "wiki": [
+    {
+      "t": "Riemann hypothesis",
+      "w": "Riemann hypothesis"
+    },
+    {
+      "t": "Lean",
+      "w": "Lean (proof assistant)"
+    },
+    {
+      "t": "hermeneutics",
+      "w": "Hermeneutics"
+    },
+    {
+      "t": "conjecture",
+      "w": "Conjecture"
+    },
+    {
+      "t": "orthosomnia",
+      "w": "Orthosomnia"
+    },
+    {
+      "t": "Lagrange point",
+      "w": "Lagrange point"
+    },
+    {
+      "t": "Copernicus",
+      "w": "Copernicus Climate Change Service"
+    },
+    {
+      "t": "Ebola",
+      "w": "Ebola"
+    },
+    {
+      "t": "Nancy Grace Roman",
+      "w": "Nancy Grace Roman"
+    },
+    {
+      "t": "Paris Agreement",
+      "w": "Paris Agreement"
+    },
+    {
+      "t": "Andrew Wiles",
+      "w": "Andrew Wiles"
+    }
+  ]
 }

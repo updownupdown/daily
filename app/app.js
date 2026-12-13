@@ -1,5 +1,6 @@
 import { BUILD_ID, BUILD_TIME } from './build.js';
 import * as WXM from './weather.js';
+import * as WK from './wiki.js';
 
 /* ---------------- helpers ---------------- */
 const $ = (id) => document.getElementById(id);
@@ -184,17 +185,25 @@ function route() {
   if (parts[0] === 'archive') return { view: 'archive' };
   if (parts[0] === 'settings') return { view: 'settings' };
   if (parts[0] === 'weather') return { view: 'weather' };
+  if (parts[0] === 'wiki' && parts[1]) return { view: 'wiki', arg: safeDecode(parts.slice(1).join('/')) };
   const date = DATE_RE.test(parts[0] || '') ? parts[0] : null;
   const tab = date ? parts[1] || 'today' : 'today';
   return { view: 'day', date, tab };
+}
+function safeDecode(s) {
+  try {
+    return decodeURIComponent(s);
+  } catch {
+    return s;
+  }
 }
 const dayHref = (date, tab = 'today') => `#/${date}${tab === 'today' ? '' : '/' + tab}`;
 
 async function render() {
   const r = route();
-  if (r.view === 'archive' || r.view === 'settings' || r.view === 'weather') {
+  if (r.view === 'archive' || r.view === 'settings' || r.view === 'weather' || r.view === 'wiki') {
     if (!rendered) await renderDay(INDEX.latest, 'today');
-    return openSheet(r.view);
+    return openSheet(r.view, r.arg);
   }
   closeSheet();
   lastDayHash = location.hash || '#/';
@@ -243,8 +252,12 @@ function setTabs(day, date, current) {
     .forEach((b) => b.addEventListener('click', () => (location.hash = dayHref(date, b.dataset.tab))));
 }
 
+let CUR_DAY = null;
+let SLIDE = '';
 function show(html) {
-  $('main').innerHTML = `<div class="view">${html}</div>`;
+  $('main').innerHTML = `<div class="view${SLIDE ? ' slide-' + SLIDE : ''}">${html}</div>`;
+  SLIDE = '';
+  if (CUR_DAY) WK.linkTerms($('main').querySelector('.view'), WK.terms(CUR_DAY));
   window.scrollTo(0, 0);
 }
 
@@ -259,6 +272,7 @@ async function renderDay(date, tab) {
     return show(`<div class="wrap empty">No days published yet.</div>`);
   }
   setDayNav(date);
+  CUR_DAY = null;
   let day;
   try {
     day = await loadDay(date);
@@ -270,6 +284,7 @@ async function renderDay(date, tab) {
   const avail = tabsFor(day).map((t) => t.id);
   if (!avail.includes(tab)) tab = 'today';
   setTabs(day, date, tab);
+  CUR_DAY = day;
   rendered = `${date}/${tab}`;
   dayTitle = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
   document.title = dayTitle;
@@ -391,27 +406,32 @@ function viewWords(day) {
 
 /* ---------------- panels (Archive, Settings) ---------------- */
 let sheetOpen = null;
+let sheetArg = '';
 let sheetReturnFocus = null;
-function openSheet(kind) {
-  const title = { archive: 'Archive', settings: 'Settings', weather: 'Weather' }[kind];
+function openSheet(kind, arg = '') {
+  const title = kind === 'wiki' ? arg : { archive: 'Archive', settings: 'Settings', weather: 'Weather' }[kind];
   document.title = `${title} · Daily`;
   const root = $('sheet-root');
-  if (sheetOpen !== kind) {
+  if (sheetOpen !== kind || (kind === 'wiki' && sheetArg !== arg)) {
     if (!sheetOpen) sheetReturnFocus = document.activeElement;
     root.innerHTML = `<div class="scrim" data-close></div>
     <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
       <header class="sheet-head">
-        <span class="ico" id="sheet-ico">${kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : svg(ICON[kind], 1.9)}</span>
-        <span class="sheet-titles"><h1 id="sheet-title">${title}</h1>${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
+        <span class="ico" id="sheet-ico">${
+          kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : kind === 'wiki' ? '<span class="wk-badge" aria-hidden="true">W</span>' : svg(ICON[kind], 1.9)
+        }</span>
+        <span class="sheet-titles"><h1 id="sheet-title">${esc(title)}</h1>${kind === 'wiki' ? '<span class="sheet-sub">Wikipedia</span>' : ''}${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
         <button class="icon-btn" type="button" data-close aria-label="Close">${svg(ICON.close, 2)}</button>
       </header>
       <div class="sheet-body" id="sheet-body"></div>
     </section>`;
     root.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', closeSheetNav));
     sheetOpen = kind;
+    sheetArg = arg;
     document.body.classList.add('modal-open');
     if (kind === 'archive') fillArchive();
     else if (kind === 'weather') fillWeather();
+    else if (kind === 'wiki') fillWiki(arg);
     else fillSettings();
     root.querySelector('.sheet-head .icon-btn').focus({ preventScroll: true });
   }
@@ -422,11 +442,75 @@ function closeSheet() {
   if (!sheetOpen) return;
   $('sheet-root').innerHTML = '';
   sheetOpen = null;
+  sheetArg = '';
   document.body.classList.remove('modal-open');
   $('archive-link').setAttribute('aria-expanded', 'false');
   $('settings-link').setAttribute('aria-expanded', 'false');
   sheetReturnFocus?.focus?.({ preventScroll: true });
   sheetReturnFocus = null;
+}
+/* Swipe left or right to move between a day's sections. */
+(() => {
+  let start = null;
+  const main = $('main');
+  main.addEventListener(
+    'touchstart',
+    (e) => {
+      const t = e.touches[0];
+      start =
+        e.touches.length === 1 && !sheetOpen && t.clientX > 24 && t.clientX < innerWidth - 24 && !e.target.closest('input, textarea, [data-noswipe]')
+          ? { x: t.clientX, y: t.clientY, at: Date.now() }
+          : null;
+    },
+    { passive: true }
+  );
+  main.addEventListener('touchcancel', () => (start = null), { passive: true });
+  main.addEventListener(
+    'touchend',
+    (e) => {
+      if (!start || !CUR_DAY) return;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - start.x;
+      const dy = t.clientY - start.y;
+      const quick = Date.now() - start.at < 700;
+      start = null;
+      if (!quick || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
+      if (String(getSelection?.() || '').length) return;
+      const r = route();
+      if (r.view !== 'day') return;
+      const ids = tabsFor(CUR_DAY).map((x) => x.id);
+      const i = ids.indexOf(r.tab || 'today');
+      const j = i + (dx < 0 ? 1 : -1);
+      if (i < 0 || j < 0 || j >= ids.length) return;
+      SLIDE = dx < 0 ? 'next' : 'prev';
+      location.hash = dayHref(r.date || INDEX.latest, ids[j]);
+    },
+    { passive: true }
+  );
+})();
+
+document.addEventListener('click', (e) => {
+  const w = e.target.closest?.('.wk');
+  if (!w) return;
+  e.preventDefault();
+  location.hash = `#/wiki/${encodeURIComponent(w.dataset.wiki)}`;
+});
+async function fillWiki(title) {
+  const body = $('sheet-body');
+  body.innerHTML = `<div class="wk-wait" aria-live="polite">Opening the Wikipedia article…</div>`;
+  try {
+    const a = await WK.article(title);
+    if (sheetOpen !== 'wiki' || sheetArg !== title) return;
+    $('sheet-title').textContent = a.title;
+    body.innerHTML = WK.articleHtml(a);
+    body.scrollTop = 0;
+  } catch {
+    if (sheetOpen !== 'wiki' || sheetArg !== title) return;
+    const url = `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+    body.innerHTML = `<div class="wk-wait">${
+      navigator.onLine ? "Wikipedia didn't answer just now." : "You're offline, so the article can't load."
+    } <a href="${esc(url)}" target="_blank" rel="noopener">Open it on Wikipedia</a></div>`;
+  }
 }
 function closeSheetNav() {
   location.hash = lastDayHash || '#/';

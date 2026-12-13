@@ -313,5 +313,55 @@
     }
    ]
   }
- }
+ },
+ "wiki": [
+  {
+   "t": "cordon sanitaire",
+   "w": "Cordon sanitaire (politics)"
+  },
+  {
+   "t": "AfD",
+   "w": "Alternative for Germany"
+  },
+  {
+   "t": "Saxony-Anhalt",
+   "w": "Saxony-Anhalt"
+  },
+  {
+   "t": "divergent thinking",
+   "w": "Divergent thinking"
+  },
+  {
+   "t": "convergent thinking",
+   "w": "Convergent thinking"
+  },
+  {
+   "t": "paradox of tolerance",
+   "w": "Paradox of tolerance"
+  },
+  {
+   "t": "Karl Popper",
+   "w": "Karl Popper"
+  },
+  {
+   "t": "permanently shadowed",
+   "w": "Permanently shadowed crater"
+  },
+  {
+   "t": "CSIS",
+   "w": "Canadian Security Intelligence Service"
+  },
+  {
+   "t": "Weimar Republic",
+   "w": "Weimar Republic"
+  },
+  {
+   "t": "taboo",
+   "w": "Taboo"
+  },
+  {
+   "t": "militant democracy",
+   "w": "Militant democracy"
+  }
+ ]
 }

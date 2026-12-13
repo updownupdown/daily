@@ -29,6 +29,7 @@ Top level:
 | `learn` | no | Concept drills: any of `mind`, `tech`, `ideas` |
 | `words` | no | Words with their meaning and origin |
 | `weather` | no | Today's weather explainer for Kitchener (see below) |
+| `wiki` | no | Words and concepts to link to Wikipedia (see below) |
 
 A tab only shows when its content is present.
 
@@ -103,6 +104,23 @@ How to pick it:
 ```
 
 `text` has 1 to 4 short paragraphs (aim for 2 or 3, about 120 words in all). The app shows the first one and a Read more for the rest. `basis` and `source` are optional.
+
+### `wiki`
+
+A short list of the day's harder words and named concepts, each tied to its English Wikipedia article. The app finds the first use of each in the day's text, marks it with a small W, and opens the article in a panel when tapped. The article is read live from Wikipedia, so this list is all the brief has to write.
+
+```json
+"wiki": [
+  { "t": "Goodhart's law", "w": "Goodhart's law" },
+  { "t": "public keys", "w": "Public-key cryptography" },
+  { "t": "AfD", "w": "Alternative for Germany" }
+]
+```
+
+- `t` is the words exactly as they appear in the day's text (a story, the deep dive, a drill or a word entry). A trailing "s" or "es" also matches. Lower-case terms match any case; a term with a capital letter must match its case exactly, so "Lean" won't link "lean".
+- `w` is the article's exact title on en.wikipedia.org. Use only a title you're sure exists; a redirect title is fine.
+- Pick 6 to 12: named concepts, theories, effects and laws (Goodhart's law, the security dilemma), technical terms, places and institutions a curious reader might not know, and uncommon words. Skip everyday words and anything the text already explains in full.
+- One entry per article, and at most 25.
 
 ## Limits
 
