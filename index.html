@@ -34,15 +34,15 @@
 <header class="top">
   <div class="wrap">
     <div class="bar">
-      <nav class="daynav" aria-label="Days">
-        <button class="icon-btn" id="prev" type="button" aria-label="Previous day"></button>
-        <div class="dayinfo">
-          <span class="when" id="when"></span>
-          <span class="status" id="status" data-tone="busy" role="status">Checking</span>
-        </div>
-        <button class="icon-btn" id="next" type="button" aria-label="Next day"></button>
-      </nav>
+      <div class="dayinfo">
+        <span class="when" id="when"></span>
+        <span class="status" id="status" data-tone="busy" role="status">Checking</span>
+      </div>
       <div class="tools">
+        <nav class="daynav" aria-label="Days">
+          <button class="icon-btn" id="prev" type="button" aria-label="Previous day"></button>
+          <button class="icon-btn" id="next" type="button" aria-label="Next day"></button>
+        </nav>
         <a class="icon-btn" id="archive-link" href="#/archive" aria-label="Archive"></a>
         <a class="icon-btn" id="settings-link" href="#/settings" aria-label="Settings"></a>
       </div>

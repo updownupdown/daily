@@ -34,6 +34,9 @@ const ICON = {
   pause: '<rect x="6" y="4.5" width="4" height="15" rx="1.2" fill="currentColor" stroke="none"/><rect x="14" y="4.5" width="4" height="15" rx="1.2" fill="currentColor" stroke="none"/>',
   back: '<path d="M18 6v12M15 6 6 12l9 6z" fill="currentColor" stroke-linejoin="round"/>',
   fwd: '<path d="M6 6v12M9 6l9 6-9 6z" fill="currentColor" stroke-linejoin="round"/>',
+  rew: '<path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 3.5v4h4"/>',
+  ffw: '<path d="M19.5 12a7.5 7.5 0 1 1-2.2-5.3"/><path d="M19.5 3.5v4h-4"/>',
+  list: '<path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.5" cy="6.5" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="17.5" r="1" fill="currentColor"/>',
 };
 
 const TABS = [
@@ -53,6 +56,7 @@ function parseDate(iso) {
 const fmt = (iso, opts) => parseDate(iso).toLocaleDateString('en-US', opts);
 const longDate = (iso) => fmt(iso, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
 const shortDate = (iso) => fmt(iso, { weekday: 'short', month: 'short', day: 'numeric' });
+const headDate = (iso) => fmt(iso, { weekday: 'long', month: 'short', day: 'numeric' });
 const midDate = (iso) => fmt(iso, { weekday: 'long', month: 'long', day: 'numeric' });
 
 /** The date and hour right now in Toronto, whatever the device's own time zone. */
@@ -236,7 +240,7 @@ function setDayNav(date) {
   next.onclick = () => newer && (location.hash = dayHref(newer, tab));
   prev.setAttribute('aria-label', older ? `Previous day, ${midDate(older)}` : 'No earlier day');
   next.setAttribute('aria-label', newer ? `Next day, ${midDate(newer)}` : 'No later day');
-  $('when').innerHTML = date ? `<span class="short">${esc(shortDate(date))}</span><span class="long">${esc(midDate(date))}</span>` : 'Daily';
+  $('when').innerHTML = date ? `<span class="short">${esc(headDate(date))}</span><span class="long">${esc(midDate(date))}</span>` : 'Daily';
   setStatus(date);
 }
 
@@ -449,11 +453,50 @@ function markReading() {
   const el = [...document.querySelectorAll('#main [data-part]')].find((x) => x.dataset.part === p.label);
   if (el) el.classList.add('reading');
 }
+const mmss = (sec) => {
+  sec = Math.max(0, Math.round(sec || 0));
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  const ss = String(sec % 60).padStart(2, '0');
+  return h ? `${h}:${String(m).padStart(2, '0')}:${ss}` : `${m}:${ss}`;
+};
+/** The day's sections in reading order, each with where it starts and its share of the whole. */
+function plSections() {
+  const out = [];
+  PL.parts.forEach((p, i) => {
+    if (!out.length || out[out.length - 1].tab !== p.tab) out.push({ tab: p.tab, first: i, last: i, t: p.t });
+    else out[out.length - 1].last = i;
+  });
+  const pr = PL.progress();
+  const total = PL.mode === 'audio' && pr?.d ? pr.d : PL.parts.length;
+  out.forEach((g, k) => {
+    const next = out[k + 1];
+    if (PL.mode === 'audio' && pr?.d) {
+      g.start = g.t || 0;
+      g.end = next ? next.t : pr.d;
+    } else {
+      g.start = g.first;
+      g.end = g.last + 1;
+    }
+    g.share = total ? (g.end - g.start) / total : 0;
+  });
+  return out;
+}
+/** Where reading is now, on the same scale as plSections(): seconds, or parts done. */
+function plPos() {
+  const pr = PL.progress();
+  if (PL.mode === 'audio' && pr?.d) return { at: pr.t, total: pr.d };
+  return { at: PL.idx + (PL.voiceSegs?.[PL.idx]?.segs?.length ? PL.segIdx / PL.voiceSegs[PL.idx].segs.length : 0), total: PL.parts.length };
+}
+let PL_DRAG = null; // fraction while the finger is on the bar
+let PL_SEGKEY = '';
 function drawPlayer() {
   const el = $('player');
   document.body.classList.toggle('listening', PL.active);
   if (!PL.active) {
     el.hidden = true;
+    $('pl-list').hidden = true;
+    PL_SEGKEY = '';
     markReading();
     return;
   }
@@ -461,16 +504,79 @@ function drawPlayer() {
   const p = PL.part;
   const n = PL.parts.filter((x) => x.tab === p?.tab).length;
   const k = PL.parts.slice(0, PL.idx + 1).filter((x) => x.tab === p?.tab).length;
-  $('pl-where').textContent = PL.error || (PL.loading && !PL.playing ? 'Loading…' : p ? `${tabName(p.tab)} · ${k} of ${n}${PL.mode === 'voice' ? ' · phone voice' : ''}` : '');
+  el.style.setProperty('--c', p ? `var(--t-${p.tab})` : 'var(--accent)');
+  $('pl-where').innerHTML = PL.error
+    ? esc(PL.error)
+    : PL.finished
+      ? `${svg(ICON.today, 2)}<span>Finished · play to start again</span>`
+    : PL.loading && !PL.playing
+      ? 'Loading…'
+      : p
+        ? `${svg(ICON[p.tab] || ICON.today, 2)}<span>${esc(tabName(p.tab))} · ${k} of ${n}${PL.mode === 'voice' ? ' · phone voice' : ''}</span>`
+        : '';
   $('pl-title').textContent = p?.label || '';
   $('pl-play').innerHTML = svg(PL.playing ? ICON.pause : ICON.play, 1.5);
   $('pl-play').setAttribute('aria-label', PL.playing ? 'Pause' : 'Play');
+  $('pl-play').classList.toggle('busy', PL.loading && !PL.playing);
   $('pl-rate').textContent = `${String(PL.rate).replace(/^0/, '')}×`;
   $('pl-prev').disabled = PL.idx <= 0 && PL.mode !== 'audio';
   $('pl-next').disabled = PL.idx >= PL.parts.length - 1;
-  const pr = PL.progress();
-  $('pl-bar').style.transform = `scaleX(${pr?.d ? Math.min(1, pr.t / pr.d).toFixed(4) : PL.parts.length ? ((PL.idx + 0.5) / PL.parts.length).toFixed(4) : 0})`;
+  const audio = PL.mode === 'audio';
+  $('pl-rew').hidden = $('pl-ffw').hidden = !audio;
+
+  // The bar: one segment per section, in that section's colour.
+  const secs = plSections();
+  const segs = $('pl-segs');
+  const key = `${PL.date}|${PL.mode}|${secs.map((g) => `${g.tab}:${g.share.toFixed(4)}`).join(',')}`;
+  if (key !== PL_SEGKEY) {
+    PL_SEGKEY = key;
+    segs.innerHTML = secs
+      .map((g) => `<span class="pl-seg" style="flex-grow:${Math.max(g.share, 0.004).toFixed(4)};--c:var(--t-${g.tab})" title="${esc(tabName(g.tab))}"><i></i></span>`)
+      .join('');
+  }
+  const pos = plPos();
+  const at = PL_DRAG != null ? PL_DRAG * pos.total : pos.at;
+  [...segs.children].forEach((node, i) => {
+    const g = secs[i];
+    const f = g ? Math.max(0, Math.min(1, (at - g.start) / Math.max(1e-6, g.end - g.start))) : 0;
+    node.firstChild.style.transform = `scaleX(${f.toFixed(4)})`;
+  });
+  const frac = pos.total ? Math.min(1, at / pos.total) : 0;
+  $('pl-knob').style.left = `${(frac * 100).toFixed(3)}%`;
+  const scrub = $('pl-scrub');
+  scrub.classList.toggle('dragging', PL_DRAG != null);
+  if (audio) {
+    $('pl-el').textContent = mmss(at);
+    $('pl-left').textContent = `−${mmss((pos.total - at) / (PL.rate || 1))}`;
+    scrub.setAttribute('aria-valuetext', `${mmss(at)} of ${mmss(pos.total)}`);
+  } else {
+    $('pl-el').textContent = `Part ${Math.min(PL.parts.length, PL.idx + 1)}`;
+    $('pl-left').textContent = `of ${PL.parts.length}`;
+    scrub.setAttribute('aria-valuetext', `Part ${PL.idx + 1} of ${PL.parts.length}`);
+  }
+  scrub.setAttribute('aria-valuenow', String(Math.round(frac * 100)));
+  if (!$('pl-list').hidden) drawPlList();
   markReading();
+}
+function drawPlList() {
+  const cur = PL.part?.tab;
+  const audio = PL.mode === 'audio';
+  $('pl-list').innerHTML = plSections()
+    .map(
+      (g) => `<button type="button" class="pl-row${g.tab === cur ? ' on' : ''}" data-first="${g.first}" style="--c:var(--t-${g.tab})">
+        ${svg(ICON[g.tab] || ICON.today, 2)}<span>${esc(tabName(g.tab))}</span>
+        <small>${audio ? `${mmss(g.start)} · ${fmtMin((g.end - g.start) / (PL.rate || 1))}` : `${g.last - g.first + 1} parts`}</small></button>`
+    )
+    .join('');
+  $('pl-list')
+    .querySelectorAll('[data-first]')
+    .forEach((b) =>
+      b.addEventListener('click', () => {
+        $('pl-list').hidden = true;
+        $('pl-sec').classList.remove('on');
+        PL.jump(Number(b.dataset.first));
+      })
+    );
 }
 const PL = new Player(() => drawPlayer());
 function mountPlayer() {
@@ -480,25 +586,83 @@ function mountPlayer() {
   el.hidden = true;
   el.setAttribute('role', 'region');
   el.setAttribute('aria-label', 'Read aloud');
-  el.innerHTML = `<span class="pl-track"><span class="pl-bar" id="pl-bar"></span></span>
-    <button type="button" class="pl-btn" id="pl-prev" aria-label="Previous part">${svg(ICON.back, 1.5)}</button>
-    <button type="button" class="pl-btn pl-main" id="pl-play" aria-label="Play"></button>
-    <button type="button" class="pl-btn" id="pl-next" aria-label="Next part">${svg(ICON.fwd, 1.5)}</button>
-    <button type="button" class="pl-text" id="pl-go" aria-label="Show what's being read"><span id="pl-where"></span><b id="pl-title"></b></button>
-    <button type="button" class="pl-rate" id="pl-rate" aria-label="Reading speed"></button>
-    <button type="button" class="pl-btn" id="pl-close" aria-label="Stop reading">${svg(ICON.close, 2)}</button>`;
+  el.innerHTML = `<div class="pl-list" id="pl-list" hidden></div>
+    <div class="pl-head">
+      <button type="button" class="pl-text" id="pl-go" aria-label="Show what's being read"><span class="pl-where" id="pl-where"></span><b id="pl-title"></b></button>
+      <button type="button" class="pl-x" id="pl-close" aria-label="Stop reading">${svg(ICON.close, 2.2)}</button>
+    </div>
+    <div class="pl-scrub" id="pl-scrub" role="slider" tabindex="0" aria-label="Position" aria-valuemin="0" aria-valuemax="100">
+      <div class="pl-segs" id="pl-segs"></div><span class="pl-knob" id="pl-knob"></span>
+    </div>
+    <div class="pl-times"><span id="pl-el"></span><span id="pl-left"></span></div>
+    <div class="pl-ctrls">
+      <button type="button" class="pl-rate" id="pl-rate" aria-label="Reading speed"></button>
+      <button type="button" class="pl-btn pl-skip" id="pl-rew" aria-label="Back 15 seconds">${svg(ICON.rew, 1.9)}<em>15</em></button>
+      <button type="button" class="pl-btn" id="pl-prev" aria-label="Previous part">${svg(ICON.back, 1.5)}</button>
+      <button type="button" class="pl-main" id="pl-play" aria-label="Play"></button>
+      <button type="button" class="pl-btn" id="pl-next" aria-label="Next part">${svg(ICON.fwd, 1.5)}</button>
+      <button type="button" class="pl-btn pl-skip" id="pl-ffw" aria-label="Forward 15 seconds">${svg(ICON.ffw, 1.9)}<em>15</em></button>
+      <button type="button" class="pl-btn" id="pl-sec" aria-label="Sections" aria-expanded="false">${svg(ICON.list, 2)}</button>
+    </div>`;
   document.body.appendChild(el);
   $('pl-play').addEventListener('click', () => PL.toggle());
   $('pl-prev').addEventListener('click', () => PL.prev());
   $('pl-next').addEventListener('click', () => PL.next());
+  $('pl-rew').addEventListener('click', () => PL.seekBy(-15));
+  $('pl-ffw').addEventListener('click', () => PL.seekBy(15));
   $('pl-rate').addEventListener('click', () => PL.cycleRate());
   $('pl-close').addEventListener('click', () => PL.stop());
+  $('pl-sec').addEventListener('click', () => {
+    const list = $('pl-list');
+    list.hidden = !list.hidden;
+    $('pl-sec').classList.toggle('on', !list.hidden);
+    $('pl-sec').setAttribute('aria-expanded', String(!list.hidden));
+    if (!list.hidden) drawPlList();
+  });
   $('pl-go').addEventListener('click', () => {
     const p = PL.part;
     if (!p) return;
     const target = dayHref(PL.date, p.tab);
     if (location.hash !== target) location.hash = target;
     setTimeout(() => document.querySelector('#main .reading')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+  });
+  // Drag or tap the bar to move through the reading.
+  const scrub = $('pl-scrub');
+  const fracAt = (e) => {
+    const r = scrub.getBoundingClientRect();
+    return Math.max(0, Math.min(1, (e.clientX - r.left) / Math.max(1, r.width)));
+  };
+  const commit = (f) => {
+    const pos = plPos();
+    if (PL.mode === 'audio') PL.seekTo(f * pos.total);
+    else PL.jump(Math.min(PL.parts.length - 1, Math.floor(f * PL.parts.length)));
+  };
+  scrub.addEventListener('pointerdown', (e) => {
+    if (!PL.active) return;
+    e.preventDefault();
+    scrub.setPointerCapture?.(e.pointerId);
+    PL_DRAG = fracAt(e);
+    drawPlayer();
+  });
+  scrub.addEventListener('pointermove', (e) => {
+    if (PL_DRAG == null) return;
+    PL_DRAG = fracAt(e);
+    drawPlayer();
+  });
+  const end = (e, keep) => {
+    if (PL_DRAG == null) return;
+    const f = keep ? fracAt(e) : null;
+    PL_DRAG = null;
+    if (f != null) commit(f);
+    drawPlayer();
+  };
+  scrub.addEventListener('pointerup', (e) => end(e, true));
+  scrub.addEventListener('pointercancel', (e) => end(e, false));
+  scrub.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') PL.seekBy(15);
+    else if (e.key === 'ArrowLeft') PL.seekBy(-15);
+    else return;
+    e.preventDefault();
   });
 }
 
@@ -992,6 +1156,15 @@ async function fullCheck({ launch = false, fromSettings = false } = {}) {
     }
   } else if (viewing) {
     setDayNav(viewing);
+  }
+  // The recording lands a little after the brief, so show its length once it's there.
+  if (viewing && indexSig() !== sigBefore) {
+    document.querySelectorAll('[data-listen]').forEach((b) => {
+      const tmp = document.createElement('div');
+      tmp.innerHTML = listenBtn(viewing, b.dataset.listen);
+      const span = tmp.querySelector('span');
+      if (span && b.querySelector('span')) b.querySelector('span').textContent = span.textContent;
+    });
   }
   if (sheetOpen === 'archive' && indexSig() !== sigBefore) fillArchive();
   refreshWeather();

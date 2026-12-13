@@ -28,6 +28,7 @@ export class Player {
     this.voiceSegs = null;
     this.segIdx = 0;
     this.error = '';
+    this.finished = false;
   }
 
   get active() {
@@ -104,7 +105,10 @@ export class Player {
     });
     a.addEventListener('ended', () => {
       if (this.mode !== 'audio') return;
-      this.stop();
+      // Stay open at the end, so it doesn't vanish mid-sentence; play starts it again.
+      this.playing = false;
+      this.finished = true;
+      this.emit();
     });
     a.addEventListener('loadedmetadata', () => (this.duration = a.duration || 0));
     a.addEventListener('error', () => {
@@ -163,7 +167,12 @@ export class Player {
   speakNext() {
     if (this.mode !== 'voice' || !this.playing) return;
     const part = this.voiceSegs[this.idx];
-    if (!part) return this.stop();
+    if (!part) {
+      this.idx = Math.max(0, this.parts.length - 1);
+      this.playing = false;
+      this.finished = true;
+      return this.emit();
+    }
     if (this.segIdx >= part.segs.length) {
       this.idx++;
       this.segIdx = 0;
@@ -193,6 +202,10 @@ export class Player {
   play() {
     if (!this.active) return;
     if (this.mode === 'audio') {
+      if (this.finished) {
+        this.finished = false;
+        this.audio.currentTime = 0;
+      }
       this.audio.playbackRate = this.rate;
       this.audio.play().catch(() => {
         this.playing = false;
@@ -202,6 +215,11 @@ export class Player {
       return;
     }
     if (this.mode === 'voice') {
+      if (this.finished) {
+        this.finished = false;
+        this.idx = 0;
+        this.segIdx = 0;
+      }
       this.playing = true;
       this._tok = (this._tok || 0) + 1;
       speechSynthesis.cancel();
@@ -223,6 +241,7 @@ export class Player {
   }
   jump(i) {
     if (!this.active) return;
+    this.finished = false;
     i = Math.max(0, Math.min(this.parts.length - 1, i));
     this.idx = i;
     if (this.mode === 'audio') {
@@ -245,6 +264,13 @@ export class Player {
   seekBy(sec) {
     if (this.mode === 'audio') this.audio.currentTime = Math.max(0, Math.min(this.duration || 1e9, this.audio.currentTime + sec));
     else this.jump(this.idx + (sec > 0 ? 1 : -1));
+  }
+  seekTo(sec) {
+    if (this.mode !== 'audio' || !this.audio) return;
+    this.finished = false;
+    this.audio.currentTime = Math.max(0, Math.min((this.duration || this.audio.duration || 1e9) - 0.25, sec));
+    this.onTime();
+    this.emit();
   }
   cycleRate() {
     this.rate = RATES[(RATES.indexOf(this.rate) + 1) % RATES.length];
@@ -313,7 +339,7 @@ export class Player {
       set('seekforward', (d) => this.seekBy(d?.seekOffset || 15));
       set('seekbackward', (d) => this.seekBy(-(d?.seekOffset || 15)));
       set('seekto', (d) => {
-        if (this.mode === 'audio' && d?.seekTime != null) this.audio.currentTime = d.seekTime;
+        if (d?.seekTime != null) this.seekTo(d.seekTime);
       });
     }
     const pr = this.progress();
