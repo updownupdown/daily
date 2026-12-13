@@ -4,6 +4,7 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
@@ -24,6 +25,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Get the read-aloud audio
+        run: |
+          mkdir -p audio
+          if git fetch --depth 1 origin audio; then git archive FETCH_HEAD | tar -x -C audio; fi
       - run: node scripts/build-site.mjs
       - uses: actions/upload-pages-artifact@v3
         with:

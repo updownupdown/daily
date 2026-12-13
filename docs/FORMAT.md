@@ -107,7 +107,7 @@ How to pick it:
 
 ### `wiki`
 
-A short list of the day's harder words and named concepts, each tied to its English Wikipedia article. The app finds the first use of each in the day's text, marks it with a small W, and opens the article in a panel when tapped. The article is read live from Wikipedia, so this list is all the brief has to write.
+A short list of the day's harder words and named concepts, each tied to its English Wikipedia article. The app finds the first use of each in the day's text, gives it a dotted underline, and opens the article in a panel when tapped. The article is read live from Wikipedia, so this list is all the brief has to write.
 
 ```json
 "wiki": [
@@ -121,6 +121,10 @@ A short list of the day's harder words and named concepts, each tied to its Engl
 - `w` is the article's exact title on en.wikipedia.org. Use only a title you're sure exists; a redirect title is fine.
 - Pick 6 to 12: named concepts, theories, effects and laws (Goodhart's law, the security dilemma), technical terms, places and institutions a curious reader might not know, and uncommon words. Skip everyday words and anything the text already explains in full.
 - One entry per article, and at most 25.
+
+## Read-aloud audio
+
+Nothing to do. After a day file is pushed, the "Make read-aloud audio" workflow reads the newest two weeks of days aloud (Kokoro voice model, Heart voice) and redeploys the site with the audio, usually within about 10 minutes. It reads each story's title, then "From" and its source (the `src` field without its date), then `why`; then the deep dive, the drills and the words, in the tabs' order. So write `src` as "Publisher, Mon D" and keep titles as plain sentences. Don't add audio files yourself.
 
 ## Limits
 

@@ -1,6 +1,8 @@
 import { BUILD_ID, BUILD_TIME } from './build.js';
 import * as WXM from './weather.js';
 import * as WK from './wiki.js';
+import { Player } from './player.js';
+import { tabName } from './speech.js';
 
 /* ---------------- helpers ---------------- */
 const $ = (id) => document.getElementById(id);
@@ -27,6 +29,11 @@ const ICON = {
   search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
   prev: '<path d="m15 6-6 6 6 6"/>',
   next: '<path d="m9 6 6 6-6 6"/>',
+  listen: '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="2"/><rect x="16" y="14" width="5" height="7" rx="2"/>',
+  play: '<path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke-linejoin="round"/>',
+  pause: '<rect x="6" y="4.5" width="4" height="15" rx="1.2" fill="currentColor" stroke="none"/><rect x="14" y="4.5" width="4" height="15" rx="1.2" fill="currentColor" stroke="none"/>',
+  back: '<path d="M18 6v12M15 6 6 12l9 6z" fill="currentColor" stroke-linejoin="round"/>',
+  fwd: '<path d="M6 6v12M9 6l9 6-9 6z" fill="currentColor" stroke-linejoin="round"/>',
 };
 
 const TABS = [
@@ -167,7 +174,7 @@ function applyTheme(pref) {
   const dark = pref === 'dark' || (pref === 'system' && darkQuery.matches);
   d.dataset.mode = dark ? 'dark' : 'light';
   const meta = $('theme-color');
-  if (meta) meta.content = dark ? '#121417' : '#fbfaf7';
+  if (meta) meta.content = dark ? '#121417' : '#ffffff';
   redrawWeather();
 }
 darkQuery.addEventListener?.('change', () => applyTheme(document.documentElement.dataset.theme));
@@ -253,12 +260,15 @@ function setTabs(day, date, current) {
 }
 
 let CUR_DAY = null;
+let CUR_DATE = null;
 let SLIDE = '';
 function show(html) {
   $('main').innerHTML = `<div class="view${SLIDE ? ' slide-' + SLIDE : ''}">${html}</div>`;
   SLIDE = '';
   if (CUR_DAY) WK.linkTerms($('main').querySelector('.view'), WK.terms(CUR_DAY));
   window.scrollTo(0, 0);
+  wireListen();
+  markReading();
 }
 
 /* ---------------- day views ---------------- */
@@ -285,6 +295,7 @@ async function renderDay(date, tab) {
   if (!avail.includes(tab)) tab = 'today';
   setTabs(day, date, tab);
   CUR_DAY = day;
+  CUR_DATE = date;
   rendered = `${date}/${tab}`;
   dayTitle = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
   document.title = dayTitle;
@@ -305,16 +316,16 @@ function sources(list, note) {
   return `<p class="srcs">${links ? 'Sources: ' + links + '.' : ''}${note ? ' ' + esc(note) : ''}</p>`;
 }
 const paras = (arr) => (arr || []).map((p) => `<p>${esc(p)}</p>`).join('');
-const sectionsHtml = (secs) => (secs || []).map((s) => `<h2>${esc(s.h)}</h2>${paras(s.p)}`).join('');
+const sectionsHtml = (secs) => (secs || []).map((s) => `<h2 data-part="${esc(s.h)}">${esc(s.h)}</h2>${paras(s.p)}`).join('');
 
 function viewToday(day, date) {
   const stories = (day.stories || [])
     .map(
-      (s) => `<li class="story">
+      (s) => `<li class="story" data-part="${esc(s.title)}">
       <span class="kind">${esc(s.kind)}${s.top && day.deep ? '<span class="more">Deep dive</span>' : ''}</span>
       <h2>${s.top && day.deep ? `<button type="button" data-go="deep">${esc(s.title)}</button>` : esc(s.title)}</h2>
-      <p>${esc(s.why)}</p>
       <span class="src">${link(s.url, s.src)}</span>
+      <p>${esc(s.why)}</p>
     </li>`
     )
     .join('');
@@ -337,6 +348,7 @@ function viewToday(day, date) {
     ${date === INDEX.latest ? '<div class="wx-slot" id="wx-slot"></div>' : ''}
     <p class="dateline">${esc(longDate(date))}</p>
     <h1 class="headline">${date === todayTO() ? "Today's brief" : 'The brief'}</h1>
+    ${listenBtn(date, 'today')}
     ${day.intro ? `<p class="intro">${esc(day.intro)}</p>` : ''}
     <ol class="stories">${stories}</ol>
     ${deeper}
@@ -355,7 +367,8 @@ function viewDeep(day) {
     .join('');
   return `<div class="band"><div class="wrap">
     <span class="kind">${esc(d.kind || 'Deep dive')}</span>
-    <h1>${esc(d.title)}</h1>
+    <h1 data-part="${esc(d.title)}">${esc(d.title)}</h1>
+    ${listenBtn(CUR_DATE, 'deep')}
     <p class="lede">${esc(d.lede)}</p>
     ${tl ? `<ol class="tl">${tl}</ol>` : ''}
     <div class="prose">${sectionsHtml(d.sections)}</div>
@@ -377,7 +390,8 @@ function viewLearn(day, date, tab) {
     : '';
   return `<div class="wrap learn" data-tab="${tab}">
     <span class="kind">${esc(LEARN_LABEL[tab])}${story}</span>
-    <h1 class="concept">${esc(l.concept)}</h1>
+    <h1 class="concept" data-part="${esc(l.concept)}">${esc(l.concept)}</h1>
+    ${listenBtn(date, tab)}
     ${l.oneline ? `<p class="oneline"><b>In one line.</b> ${esc(l.oneline)}</p>` : ''}
     ${facts}
     <div class="prose">${sectionsHtml(l.sections)}</div>
@@ -392,17 +406,101 @@ function viewLearn(day, date, tab) {
 function viewWords(day) {
   const words = day.words
     .map(
-      (x) => `<div class="word"><h2>${esc(x.w)}</h2><p class="pos">${esc(x.pos)}${x.story ? ` · from the story on ${esc(x.story)}` : ''}</p><p>${esc(x.sense)}</p><p><b>Origin.</b> ${esc(x.ety)}</p>${x.hist ? `<p><b>History.</b> ${esc(x.hist)}</p>` : ''}</div>`
+      (x) => `<div class="word" data-part="${esc(x.w)}"><h2>${esc(x.w)}</h2><p class="pos">${esc(x.pos)}${x.story ? ` · from the story on ${esc(x.story)}` : ''}</p><p>${esc(x.sense)}</p><p><b>Origin.</b> ${esc(x.ety)}</p>${x.hist ? `<p><b>History.</b> ${esc(x.hist)}</p>` : ''}</div>`
     )
     .join('');
   return `<div class="wrap learn" data-tab="words">
     <span class="kind">Words</span>
     <h1 class="concept">Three words from the news</h1>
+    ${listenBtn(CUR_DATE, 'words')}
     <div style="margin-top:22px">${words}</div>
     ${footer(day)}
   </div>`;
 }
 
+
+
+/* ---------------- read aloud ---------------- */
+const fmtMin = (sec) => (sec < 90 ? '1 min' : `${Math.round(sec / 60)} min`);
+function audioSecs(date) {
+  return INDEX?.days?.find((d) => d.date === date)?.audio || 0;
+}
+function listenBtn(date, tab) {
+  if (!date) return '';
+  const secs = audioSecs(date);
+  const label = tab === 'today' ? 'Listen' : 'Listen from here';
+  const meta = tab === 'today' && secs ? ` · ${fmtMin(secs)}` : '';
+  return `<button type="button" class="listen" data-listen="${tab}">${svg(ICON.listen, 2)}<span>${label}${meta}</span></button>`;
+}
+function wireListen() {
+  document.querySelectorAll('[data-listen]').forEach((b) =>
+    b.addEventListener('click', () => {
+      if (!CUR_DAY || !CUR_DATE) return;
+      PL.start(CUR_DATE, CUR_DAY, b.dataset.listen, !!audioSecs(CUR_DATE));
+    })
+  );
+}
+function markReading() {
+  document.querySelectorAll('.reading').forEach((el) => el.classList.remove('reading'));
+  const p = PL.part;
+  if (!PL.active || !p || PL.date !== CUR_DATE) return;
+  const r = route();
+  if (r.view !== 'day' || (r.tab || 'today') !== p.tab) return;
+  const el = [...document.querySelectorAll('#main [data-part]')].find((x) => x.dataset.part === p.label);
+  if (el) el.classList.add('reading');
+}
+function drawPlayer() {
+  const el = $('player');
+  document.body.classList.toggle('listening', PL.active);
+  if (!PL.active) {
+    el.hidden = true;
+    markReading();
+    return;
+  }
+  el.hidden = false;
+  const p = PL.part;
+  const n = PL.parts.filter((x) => x.tab === p?.tab).length;
+  const k = PL.parts.slice(0, PL.idx + 1).filter((x) => x.tab === p?.tab).length;
+  $('pl-where').textContent = PL.error || (PL.loading && !PL.playing ? 'Loading…' : p ? `${tabName(p.tab)} · ${k} of ${n}${PL.mode === 'voice' ? ' · phone voice' : ''}` : '');
+  $('pl-title').textContent = p?.label || '';
+  $('pl-play').innerHTML = svg(PL.playing ? ICON.pause : ICON.play, 1.5);
+  $('pl-play').setAttribute('aria-label', PL.playing ? 'Pause' : 'Play');
+  $('pl-rate').textContent = `${String(PL.rate).replace(/^0/, '')}×`;
+  $('pl-prev').disabled = PL.idx <= 0 && PL.mode !== 'audio';
+  $('pl-next').disabled = PL.idx >= PL.parts.length - 1;
+  const pr = PL.progress();
+  $('pl-bar').style.transform = `scaleX(${pr?.d ? Math.min(1, pr.t / pr.d).toFixed(4) : PL.parts.length ? ((PL.idx + 0.5) / PL.parts.length).toFixed(4) : 0})`;
+  markReading();
+}
+const PL = new Player(() => drawPlayer());
+function mountPlayer() {
+  const el = document.createElement('div');
+  el.className = 'player';
+  el.id = 'player';
+  el.hidden = true;
+  el.setAttribute('role', 'region');
+  el.setAttribute('aria-label', 'Read aloud');
+  el.innerHTML = `<span class="pl-track"><span class="pl-bar" id="pl-bar"></span></span>
+    <button type="button" class="pl-btn" id="pl-prev" aria-label="Previous part">${svg(ICON.back, 1.5)}</button>
+    <button type="button" class="pl-btn pl-main" id="pl-play" aria-label="Play"></button>
+    <button type="button" class="pl-btn" id="pl-next" aria-label="Next part">${svg(ICON.fwd, 1.5)}</button>
+    <button type="button" class="pl-text" id="pl-go" aria-label="Show what's being read"><span id="pl-where"></span><b id="pl-title"></b></button>
+    <button type="button" class="pl-rate" id="pl-rate" aria-label="Reading speed"></button>
+    <button type="button" class="pl-btn" id="pl-close" aria-label="Stop reading">${svg(ICON.close, 2)}</button>`;
+  document.body.appendChild(el);
+  $('pl-play').addEventListener('click', () => PL.toggle());
+  $('pl-prev').addEventListener('click', () => PL.prev());
+  $('pl-next').addEventListener('click', () => PL.next());
+  $('pl-rate').addEventListener('click', () => PL.cycleRate());
+  $('pl-close').addEventListener('click', () => PL.stop());
+  $('pl-go').addEventListener('click', () => {
+    const p = PL.part;
+    if (!p) return;
+    const target = dayHref(PL.date, p.tab);
+    if (location.hash !== target) location.hash = target;
+    setTimeout(() => document.querySelector('#main .reading')?.scrollIntoView({ behavior: 'smooth', block: 'center' }), 120);
+  });
+}
 
 /* ---------------- panels (Archive, Settings) ---------------- */
 let sheetOpen = null;
@@ -474,7 +572,7 @@ function closeSheet() {
       const dy = t.clientY - start.y;
       const quick = Date.now() - start.at < 700;
       start = null;
-      if (!quick || Math.abs(dx) < 70 || Math.abs(dx) < Math.abs(dy) * 1.8) return;
+      if (!quick || Math.abs(dx) < 60 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
       if (String(getSelection?.() || '').length) return;
       const r = route();
       if (r.view !== 'day') return;
@@ -918,6 +1016,7 @@ function toast(text, action, fn, ttl) {
 
 /* ---------------- start ---------------- */
 async function start() {
+  mountPlayer();
   $('prev').innerHTML = svg(ICON.prev, 2.2);
   $('next').innerHTML = svg(ICON.next, 2.2);
   $('archive-link').innerHTML = svg(ICON.archive, 1.9);

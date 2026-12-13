@@ -39,7 +39,22 @@ const published = (d) => {
     return undefined;
   }
 };
-const index = { latest: keep[0] || null, days: keep.map((d) => ({ ...summarize(dayDir, d), published: published(d) })) };
+// Read-aloud audio, if the audio workflow has made it (it lives on the "audio" branch; the deploy
+// workflow unpacks it into audio/ before this runs). The index notes each day's length in seconds.
+const audioDir = join(root, 'audio');
+const audioFor = (d) => {
+  try {
+    const m = JSON.parse(readFileSync(join(audioDir, `${d}.json`), 'utf8'));
+    if (!existsSync(join(audioDir, `${d}.ogg`)) || !m.duration) return undefined;
+    mkdirSync(join(out, 'audio'), { recursive: true });
+    cpSync(join(audioDir, `${d}.ogg`), join(out, 'audio', `${d}.ogg`));
+    cpSync(join(audioDir, `${d}.json`), join(out, 'audio', `${d}.json`));
+    return Math.round(m.duration);
+  } catch {
+    return undefined;
+  }
+};
+const index = { latest: keep[0] || null, days: keep.map((d) => ({ ...summarize(dayDir, d), published: published(d), audio: audioFor(d) })) };
 writeFileSync(join(out, 'days', 'index.json'), JSON.stringify(index));
 
 // Build id: a hash of the app's own files.
@@ -62,4 +77,4 @@ try {
 writeFileSync(join(out, 'app', 'build.js'), `export const BUILD_ID = ${JSON.stringify(id)};\nexport const BUILD_TIME = ${JSON.stringify(time)};\n`);
 writeFileSync(join(out, 'sw.js'), readFileSync(join(root, 'sw.js'), 'utf8').replace('__BUILD_ID__', id));
 writeFileSync(join(out, 'version.json'), JSON.stringify({ id, time }));
-console.log(`Built _site: app ${id}, ${keep.length} day(s)${old.size ? `, ${old.size} older than a year left out` : ''}, newest ${index.latest}.`);
+console.log(`Built _site: app ${id}, ${keep.length} day(s), ${index.days.filter((d) => d.audio).length} with audio${old.size ? `, ${old.size} older than a year left out` : ''}, newest ${index.latest}.`);

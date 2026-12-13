@@ -351,25 +351,25 @@ export function lanesSvg(m, w, { big = false } = {}) {
   const rH = 15 * s;
   const wY = rTop + rH + 13 * s;
   const plotBot = wY + 11 * s;
-  const labY = plotBot + 14;
+  const labY = plotBot + 15.5;
   const h = labY + 4;
   const ty = (v) => tTop + ((hi - v) / (hi - lo)) * (tBot - tTop);
-  const fs = big ? 12 : 11;
+  const fs = big ? 13.5 : 12.5;
   const bg = BG[th];
   let out = `<svg class="lanes" width="${w}" height="${h.toFixed(0)}" viewBox="0 0 ${w} ${h.toFixed(0)}" aria-hidden="true"><defs>
     <linearGradient id="${id}t" x1="0" x2="1">${hrs.map((x, i) => `<stop offset="${((i + 0.5) / n).toFixed(3)}" stop-color="${tcol(x.temp)}"/>`).join('')}</linearGradient>
-    <linearGradient id="${id}b" x1="0" x2="1">${hrs.map((x, i) => `<stop offset="${((i + 0.5) / n).toFixed(3)}" stop-color="${bg[bgKind(x.k)]}"/>`).join('')}</linearGradient>
     <clipPath id="${id}c"><rect x="0" y="0" width="${w}" height="${plotBot.toFixed(1)}" rx="10"/></clipPath>
-  </defs><g clip-path="url(#${id}c)"><rect x="0" y="0" width="${w}" height="${plotBot.toFixed(1)}" fill="url(#${id}b)"/>`;
-  // Night: a darker band from sunset to sunrise, fading in over the half hour around each.
-  const fade = 0.5 * cw;
-  nightSpans(m).forEach(([a, b], k) => {
-    const x0 = a * cw;
-    const x1 = b * cw;
-    const l = a > 0 ? fade : 0;
-    const r = b < n ? fade : 0;
-    out += `<linearGradient id="${id}n${k}" gradientUnits="userSpaceOnUse" x1="${(x0 - l).toFixed(1)}" x2="${(x1 + r).toFixed(1)}"><stop offset="0" stop-color="${NIGHT[th]}" stop-opacity="${l ? 0 : 1}"/><stop offset="${(2 * l / (x1 - x0 + l + r)).toFixed(3)}" stop-color="${NIGHT[th]}"/><stop offset="${(1 - 2 * r / (x1 - x0 + l + r)).toFixed(3)}" stop-color="${NIGHT[th]}"/><stop offset="1" stop-color="${NIGHT[th]}" stop-opacity="${r ? 0 : 1}"/></linearGradient>`;
-    out += `<rect x="${(x0 - l).toFixed(1)}" y="0" width="${(x1 - x0 + l + r).toFixed(1)}" height="${plotBot.toFixed(1)}" fill="url(#${id}n${k})"/>`;
+  </defs><g clip-path="url(#${id}c)">`;
+  // Background: one solid block per run of hours with the same kind of weather, with hard edges.
+  for (let a = 0; a < n; ) {
+    let b = a + 1;
+    while (b < n && bgKind(hrs[b].k) === bgKind(hrs[a].k)) b++;
+    out += `<rect x="${(a * cw).toFixed(1)}" y="0" width="${((b - a) * cw + 0.5).toFixed(1)}" height="${plotBot.toFixed(1)}" fill="${bg[bgKind(hrs[a].k)]}"/>`;
+    a = b;
+  }
+  // Night: a darker band from sunset to sunrise, with hard edges.
+  nightSpans(m).forEach(([a, b]) => {
+    out += `<rect x="${(a * cw).toFixed(1)}" y="0" width="${((b - a) * cw).toFixed(1)}" height="${plotBot.toFixed(1)}" fill="${NIGHT[th]}"/>`;
   });
   // sunrise and sunset lines
   const suns = sunEvents(m);
@@ -378,7 +378,7 @@ export function lanesSvg(m, w, { big = false } = {}) {
   });
   out += '</g>';
   // conditions every 3 hours
-  for (let k = 0; k < n; k += 3) out += wxIn(hrs[k].k, (k + 1.5) * cw, iconY, 17 * s, 1.9);
+  for (let k = 0; k < n; k += 3) out += wxIn(hrs[k].k, (k + 1.5) * cw, iconY, 19 * s, 1.9);
   // 10° lines
   const gridCol = th === 'dark' ? 'rgba(255,255,255,0.22)' : 'rgba(27,29,33,0.2)';
   const labelled = [];
@@ -427,25 +427,33 @@ export function lanesSvg(m, w, { big = false } = {}) {
   const sunX = suns.map((e) => e.x * cw);
   timeLabels(m, cw).forEach(([k, l]) => {
     const x = k * cw;
-    if (k && sunX.some((sx) => Math.abs(sx - x) < 44)) return;
+    if (k && sunX.some((sx) => Math.abs(sx - x) < 50)) return;
     out += `<text class="wt-mute-t" x="${k ? x.toFixed(1) : 0}" y="${labY.toFixed(1)}" font-size="${fs}" text-anchor="${k ? 'middle' : 'start'}">${esc(l)}</text>`;
   });
   suns.forEach((e) => {
     const x = e.x * cw;
     if (x < 30) return;
     const tx = `${clock12(e.t, { short: true })}`;
-    const anchorEnd = x > w - 40;
-    out += `<g style="color:${SUNLINE[th]}">${wxIn(e.k === 'rise' ? 'sunrise' : 'sunset', anchorEnd ? x - 40 : x - 22, labY - 4, 13, 1.9)}</g><text class="wt-sun" x="${(anchorEnd ? x - 32 : x - 14).toFixed(1)}" y="${labY.toFixed(1)}" font-size="${fs}" fill="${SUNLINE[th]}">${esc(tx)}</text>`;
+    const anchorEnd = x > w - 46;
+    out += `<g style="color:${SUNLINE[th]}">${wxIn(e.k === 'rise' ? 'sunrise' : 'sunset', anchorEnd ? x - 46 : x - 24, labY - 4.5, 14, 1.9)}</g><text class="wt-sun" x="${(anchorEnd ? x - 37 : x - 15).toFixed(1)}" y="${labY.toFixed(1)}" font-size="${fs}" fill="${SUNLINE[th]}">${esc(tx)}</text>`;
   });
   return out + '</svg>';
 }
 
 /* ---------------- the bar on Today ---------------- */
+const HL_ICON = {
+  up: '<path d="M12 19V5M6 11l6-6 6 6"/>',
+  down: '<path d="M12 5v14M6 13l6 6 6-6"/>',
+  feels: '<path d="M14 14.8V4.5a2 2 0 0 0-4 0v10.3a4 4 0 1 0 4 0z"/><path d="M12 9v8"/>',
+};
+const hlRow = (k, lab, v) =>
+  `<span class="wx-hlr"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${HL_ICON[k]}</svg><span>${lab}</span><b>${deg(v)}</b></span>`;
+
 export function barHtml(m, w) {
   const t = m.today;
-  const label = `Weather in ${m.loc.name}: ${deg(m.cur.temp)}, ${words(m.cur.code)}, high ${deg(t.hi)}, low ${deg(t.lo)}. Opens the forecast.`;
+  const label = `Weather in ${m.loc.name}: ${deg(m.cur.temp)}, ${words(m.cur.code)}, high ${deg(t.hi)}, low ${deg(t.lo)}, feels like ${deg(m.cur.feels)}. Opens the forecast.`;
   return `<a class="wxbar" href="#/weather" aria-label="${esc(label)}">
-    <span class="wx-top">${wxIcon(m.cur.k, 22, 2)}<span class="wx-now" style="color:${tcol(m.cur.temp)}">${deg(m.cur.temp)}</span><span class="wx-cond">${esc(words(m.cur.code))}</span><span class="wx-hl">${deg(t.hi)} / ${deg(t.lo)}</span></span>
+    <span class="wx-top">${wxIcon(m.cur.k, 40, 1.7)}<span class="wx-nowbox"><span class="wx-now">${deg(m.cur.temp)}</span><span class="wx-cond">${esc(words(m.cur.code))}</span></span><span class="wx-hl">${hlRow('up', 'High', t.hi)}${hlRow('down', 'Low', t.lo)}${hlRow('feels', 'Feels like', m.cur.feels)}</span></span>
     <span class="wx-scroll" data-noswipe>${lanesSvg(m, w * 2)}</span>
   </a>`;
 }
@@ -524,7 +532,7 @@ export function panelHtml(m, w, expl) {
     .join('');
   const checked = new Date(m.at).toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
   return `
-    <div class="wx-hero"><span class="wx-big" style="color:${tcol(m.cur.temp)}">${deg(m.cur.temp)}</span><span><b>${esc(words(m.cur.code))}</b>${feelsGap ? `<small>Feels like ${deg(m.cur.feels)}</small>` : `<small>Wind ${compass(m.cur.dir)} ${Math.round(m.cur.wind)} km/h</small>`}</span></div>
+    <div class="wx-hero"><span class="wx-big">${deg(m.cur.temp)}</span><span><b>${esc(words(m.cur.code))}</b>${feelsGap ? `<small>Feels like ${deg(m.cur.feels)}</small>` : `<small>Wind ${compass(m.cur.dir)} ${Math.round(m.cur.wind)} km/h</small>`}</span></div>
     <div class="wx-chart">${lanesSvg(m, w, { big: true })}${legend}</div>
     <div class="wx-facts">${facts.map(factCell).join('')}</div>
     ${ex}
