@@ -215,7 +215,7 @@ main { padding-bottom: calc(48px + env(safe-area-inset-bottom, 0px)); }
 .setting:first-of-type { border-top: 1px solid var(--rule); margin-top: 18px; }
 .setting .txt { display: grid; gap: 2px; }
 .setting .txt span { color: var(--mute); font-size: 14.5px; }
-.btn { border: 1px solid var(--rule); background: var(--card); border-radius: 10px; padding: 9px 14px; font-weight: 500; cursor: pointer; white-space: nowrap; }
+.btn { border: 1px solid var(--rule); background: var(--card); border-radius: 10px; padding: 9px 14px; font-weight: 500; cursor: pointer; white-space: nowrap; flex-shrink: 0; }
 .btn:hover { border-color: var(--faint); }
 .btn[disabled] { opacity: 0.6; cursor: default; }
 .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 10px; overflow: hidden; background: var(--card); }

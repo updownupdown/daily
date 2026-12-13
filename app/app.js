@@ -291,7 +291,7 @@ function renderArchive() {
 function buildLabel() {
   const d = new Date(BUILD_TIME);
   if (!BUILD_TIME || Number.isNaN(d.getTime())) return 'Development build';
-  return d.toLocaleString('en-CA', { day: 'numeric', month: 'short', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
 }
 
 async function checkForUpdate() {
