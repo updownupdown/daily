@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-13",
+  "refreshed": "Refreshed Sunday, December 13, 2026, 7:15 AM Toronto time. Mind, Tech and Ideas added 9:30 AM.",
+  "stories": [
+    {
+      "kind": "AI and being human",
+      "top": true,
+      "title": "Mathematicians confirm an AI-made proof of the Riemann hypothesis, but can't yet explain it",
+      "why": "Anthropic mathematician Levent Alpöge built the proof with Claude (Anthropic's AI, the same family that writes this page). It runs to 17.4 million lines of Lean, a programming language that lets a computer check every step, and dozens of mathematicians reran that check in under 48 hours. One of mathematics' most famous open problems now looks settled by a result no person can yet follow from start to finish.",
+      "src": "IEEE Spectrum, Dec 2",
+      "url": "https://spectrum.ieee.org/riemann-ai-proof"
+    },
+    {
+      "kind": "World",
+      "title": "November was the first month on record more than 2°C warmer than pre-industrial times",
+      "why": "Copernicus, the EU's climate monitoring service, measured +2.05°C against the 1850 to 1900 average, pushed up by an unprecedented El Niño (a periodic warming of the tropical Pacific). One month doesn't breach the Paris Agreement's 2°C limit, which is about long-term averages, but it shows what that world feels like. Copernicus now puts the odds above 70% that 2026 ties or beats 2024 as the hottest year.",
+      "src": "Copernicus, Dec 9",
+      "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels"
+    },
+    {
+      "kind": "World",
+      "title": "WHO asks the UN for a six-month truce in eastern Congo to fight Ebola",
+      "why": "The outbreak has killed more than 6,300 people since May, and WHO has verified 119 attacks on health workers and clinics amid fighting between Congo's army and the M23 rebels. Epidemics are hardest to stop along front lines; the request is modelled on the UN's 2020 call for a 90-day pause in wars during COVID-19.",
+      "src": "Al Jazeera, Dec 10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak"
+    },
+    {
+      "kind": "Canada",
+      "title": "Bank of Canada raises its key rate to 2.75%, its second hike in a row",
+      "why": "Inflation was 3.1% in October, and the Bank expects higher producer and import prices to push consumer prices up in the coming months. Borrowing gets dearer for anyone with a variable-rate mortgage or renewing soon. The Bank didn't say whether more hikes are coming; its next decision is January 27.",
+      "src": "Bank of Canada, Dec 9",
+      "url": "https://www.bankofcanada.ca/2026/12/fad-press-release-2026-12-09/"
+    },
+    {
+      "kind": "World",
+      "title": "South Korea's parliament impeaches its chief justice, a first in its modern history",
+      "why": "169 of the 180 lawmakers who voted backed removing Jo Hee-de, mainly over the courts' handling of cases from the 2024 martial law declaration, while the opposition boycotted the vote. The Constitutional Court has 180 days to decide. A UN expert warned of politically charged pressure on judges, a pattern worth watching wherever courts become the last referee in a political fight.",
+      "src": "Al Jazeera, Dec 10",
+      "url": "https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice"
+    },
+    {
+      "kind": "Science and space",
+      "title": "NASA's Roman telescope sends its first images",
+      "why": "Roman sees 100 times more sky at once than Hubble, and its mosaic of the Milky Way's core holds about 300 million stars. Full science starts next month: mapping dark energy (the unknown force speeding up the universe's expansion) and finding an expected 100,000 new planets around other stars.",
+      "src": "Al Jazeera, Dec 8",
+      "url": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+    },
+    {
+      "kind": "Mind and society",
+      "title": "A 3,000-year history of sleep finds that worrying about sleep is part of the problem",
+      "why": "Historians at Cambridge and Leiden edited a six-volume cultural history showing people have never slept in one 'natural' way, and that the old idea that the poor sleep better is a myth. Their practical lesson, drawn from the history itself: worry keeps people awake, and today's sleep trackers can feed it.",
+      "src": "ScienceDaily (University of Cambridge), Dec 10",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+    }
+  ],
+  "deep": {
+    "kind": "Today's deep dive · AI and being human",
+    "title": "When proof outruns understanding: the Riemann hypothesis in a longer story",
+    "lede": "On November 20, Levent Alpöge, a mathematician at Anthropic, announced that he and Claude had proven the Riemann hypothesis, a 167-year-old question about how prime numbers are spread out. The proof is 17.4 million lines of Lean, code a computer can check step by step, and dozens of mathematicians had rechecked it within 48 hours. What nobody has yet is an explanation a person can follow. That gap is the story. (A note on sources: Claude, which writes this page, is the AI involved.)",
+    "timeline": [
+      {
+        "y": "1859",
+        "t": "Bernhard Riemann's eight-page paper on counting primes states the hypothesis, almost in passing.",
+        "s": ""
+      },
+      {
+        "y": "1976",
+        "t": "Kenneth Appel and Wolfgang Haken prove the four colour theorem by having a computer check cases no person could check by hand.",
+        "s": "Many mathematicians refused to call it a proof."
+      },
+      {
+        "y": "1998",
+        "t": "Thomas Hales proves the Kepler conjecture on stacking spheres; referees say they are about 99% sure.",
+        "s": "A full computer check took until 2014."
+      },
+      {
+        "y": "2012",
+        "t": "Shinichi Mochizuki claims a proof of the abc conjecture in hundreds of pages that almost no one can follow.",
+        "s": "Still disputed."
+      },
+      {
+        "y": "2026",
+        "t": "The Riemann hypothesis: checked by machine in under 48 hours, not yet understood by people.",
+        "s": "Checking came first this time.",
+        "now": true
+      }
+    ],
+    "sections": [
+      {
+        "h": "Checking is not understanding",
+        "p": [
+          "Mathematics has argued about this since 1976. When the four colour theorem (any map can be coloured with four colours so no neighbours match) was proven by computer, the objection wasn't that it was wrong. It was that a proof is supposed to show why, and a pile of checked cases shows only that. Acceptance came slowly, helped by a simpler proof in 1996 and a full formal check in 2005, but the wish for a reason never went away.",
+          "The Riemann case sharpens that old split. Earlier machine proofs had a human idea at the core and a computer doing the grind. Here the idea itself is inside 17 million lines. Vanderbilt's Dan Margalit told IEEE Spectrum the result is almost certainly correct but lacks the human understanding he sees as the point of mathematics; MIT's Andrew Sutherland says the hypothesis is now known to be true, but he is wary of calling it proven until someone can follow it."
+        ]
+      },
+      {
+        "h": "The psychology: trusting what you can't follow",
+        "p": [
+          "Most of what anyone knows rests on trust. In 1985 the philosopher John Hardwig called this epistemic dependence (relying on others for knowledge you can't check yourself), and argued it is rational, not a weakness. When Andrew Wiles proved Fermat's Last Theorem in the 1990s, only a few dozen people on Earth could check it; everyone else trusted them.",
+          "What changes now is who holds the understanding. Before, at least one person did. Now trust shifts from people to a process: a proof checker, rerun by many hands. Research on automation bias (the tendency to over-trust what a machine says) suggests that kind of trust can drift into habit. The Lean checks are a strong safeguard here, since anyone can rerun them, but the habit forms around the whole idea of machine answers, not only the well-checked ones."
+        ]
+      },
+      {
+        "h": "The social pattern: when knowledge outruns people, interpreters appear",
+        "p": [
+          "Whenever a source of knowledge gets ahead of ordinary understanding, a class of interpreters grows up around it: scribes for written law, priests for scripture in a language most people couldn't read, specialists for science. The word hermeneutics (in Words) comes from exactly that work. Printing and translation in the 1500s spread interpretive power more widely and shook the institutions that had held it.",
+          "Jack Clark's proposed 'machine hermeneutics', a field for explaining what AI discovers, names the new version of that role. Axios's Jim VandeHei put the worry plainly this week: people may grow dependent on a small group of AI insiders to explain what is possible and what is coming. The history suggests the answer is less about stopping the discoveries and more about who gets to do the explaining, and whether others can check them."
+        ]
+      },
+      {
+        "h": "Understanding often arrives late",
+        "p": [
+          "History also offers some reassurance. Calculus was used for about 150 years before Cauchy and Weierstrass gave it a rigorous footing in the 1800s; results often come first and understanding after. The Riemann proof is already moving that way: Luke Sernau, working with Claude, cut it to about 113,000 lines, a more readable version runs to about 477,000, and a group of mathematicians has started a project to understand its new techniques."
+        ]
+      }
+    ],
+    "watch": [
+      "Whether the human project to understand the proof turns up ideas people can use elsewhere, such as on the twin prime conjecture (that there are infinitely many primes two apart).",
+      "How the Clay Mathematics Institute handles its $1 million prize, whose rules ask for journal publication, a two-year wait and general acceptance.",
+      "Whether OpenAI's claimed solution to the Navier-Stokes problem (equations for how fluids flow) holds up, which would show whether this is one event or a new normal."
+    ],
+    "read": "How to read it: not as the end of mathematics, but as the sharpest turn yet in a 50-year argument about what a proof is for. Machines have helped prove things since 1976; what's new is a machine holding the idea, not just doing the checking. History suggests understanding usually follows a result, slowly. The open question is who does the explaining, and whether the rest of us can check them.",
+    "sources": [
+      {
+        "n": "IEEE Spectrum on the proof",
+        "u": "https://spectrum.ieee.org/riemann-ai-proof"
+      },
+      {
+        "n": "Axios on 'post-comprehensible' AI",
+        "u": "https://www.axios.com/2026/12/07/post-comprehensible-ai-quantum-encryption"
+      }
+    ],
+    "note": "Historical and research points are from established scholarship, summarised; details of the proof and quotes are as IEEE Spectrum and Axios reported them."
+  },
+  "learn": {
+    "mind": {
+      "concept": "Orthosomnia",
+      "story": "the history of sleep",
+      "oneline": "Losing sleep over sleeping well: a preoccupation with getting 'perfect' sleep scores from a tracker that ends up making sleep worse.",
+      "sections": [
+        {
+          "h": "Where the word comes from",
+          "p": [
+            "Sleep researcher Kelly Glazer Baron and colleagues at Rush University and Northwestern coined it in 2017, in a short paper in the Journal of Clinical Sleep Medicine titled 'Orthosomnia: Are Some Patients Taking the Quantified Self Too Far?'. They described three patients who came to their clinic worried less about how they felt than about what their sleep trackers said.",
+            "Ortho- is Greek for 'straight' or 'correct', and somnia comes from Latin somnus, 'sleep'. The authors modelled the word on orthorexia, an unhealthy preoccupation with eating 'correctly': in both, the pursuit of doing a healthy thing perfectly becomes the problem."
+          ]
+        },
+        {
+          "h": "Why trying harder backfires",
+          "p": [
+            "Sleep is one of the few things that effort makes worse. Falling asleep depends on letting go of alertness, and watching, planning and striving all keep alertness up. Sleep researchers such as Colin Espie describe a path from paying attention to sleep, to intending to sleep, to working at it, with each step making sleep less likely.",
+            "All three of Baron's patients spent extra time in bed to push their tracker's sleep total up. That is a known trap: lying awake in bed teaches the brain that bed is a place for being awake, which is why the main psychological treatment for insomnia (CBT-I) often does the opposite and limits time in bed for a while."
+          ]
+        },
+        {
+          "h": "The tracker is an estimate",
+          "p": [
+            "Consumer trackers guess at sleep from movement and heart rate. They are fairly good at telling that you're asleep, and much less good at telling when you're quietly awake or which stage of sleep you're in. A lab sleep study (polysomnography) measures brain waves directly. So a 'bad night' on the app can partly be the app's guess, and people can feel rested and still be alarmed by the number.",
+            "Baron's team didn't tell patients to throw trackers away. They suggested using them for rough patterns over weeks, keeping a simple written log alongside, and sometimes trying a stretch without the tracker to compare how the days feel."
+          ]
+        },
+        {
+          "h": "Why it fits today's story",
+          "p": [
+            "The Cambridge and Leiden history found that worry about sleep is an old companion of sleep problems. Orthosomnia is the measured, modern version: the same worry, now with a score attached every morning. It is also a neat case of a wider pattern, sometimes called Goodhart's law: when a measure becomes a target, it stops being a good measure."
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "t": "Quantified self",
+          "d": "tracking your own body and habits with devices and numbers, usually to improve them."
+        },
+        {
+          "t": "CBT-I",
+          "d": "cognitive behavioural therapy for insomnia, the first-line non-drug treatment, which works on sleep habits and on worried thinking about sleep."
+        },
+        {
+          "t": "Sleep effort",
+          "d": "the counterproductive striving to make sleep happen."
+        }
+      ],
+      "think": "Is there something in your own life that got harder once you started measuring it?",
+      "further": {
+        "n": "Baron and colleagues, 'Orthosomnia' (2017)",
+        "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263088",
+        "why": "Four pages, readable, with the three case stories"
+      },
+      "sources": [
+        {
+          "n": "The 2017 paper",
+          "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5263088"
+        },
+        {
+          "n": "Wikipedia on orthosomnia",
+          "u": "https://en.wikipedia.org/wiki/Orthosomnia"
+        },
+        {
+          "n": "ScienceDaily on the history of sleep",
+          "u": "https://www.sciencedaily.com/releases/2026/12/261209235634.htm"
+        }
+      ],
+      "note": "The material on sleep effort and Goodhart's law is from established research, summarised. General information, not medical advice."
+    },
+    "tech": {
+      "concept": "Lagrange points, and why Roman lives at L2",
+      "story": "Roman's first images",
+      "oneline": "Lagrange points are five places where a spacecraft can keep pace with Earth as it circles the Sun. Roman orbits the second one, about 1.5 million km out on the side of Earth facing away from the Sun.",
+      "factsTitle": "Roman at a glance",
+      "facts": [
+        {
+          "k": "Launched",
+          "v": "August 30, 2026, 7:26 AM EDT, on a SpaceX Falcon Heavy from Kennedy Space Center, Florida"
+        },
+        {
+          "k": "Orbit",
+          "v": "A loose ('quasi-halo') loop around Sun-Earth L2, about 1.5 million km (930,000 miles) from Earth"
+        },
+        {
+          "k": "Mirror",
+          "v": "2.4 m across, the same size as Hubble's"
+        },
+        {
+          "k": "Main camera",
+          "v": "Wide Field Instrument: 288 megapixels, near-infrared, 0.28 square degrees of sky per shot, about 100 times Hubble's view"
+        },
+        {
+          "k": "Second instrument",
+          "v": "Coronagraph, a test of blocking starlight to see planets about a billion times fainter than their stars"
+        },
+        {
+          "k": "Mission",
+          "v": "Five years, designed for five more; fuel for at least 22 years, according to project scientist Julie McEnery"
+        },
+        {
+          "k": "First images",
+          "v": "Released December 7, 2026; one mosaic of the Milky Way's core holds about 300 million stars"
+        },
+        {
+          "k": "Science starts",
+          "v": "January 2027, after commissioning ends"
+        },
+        {
+          "k": "Named for",
+          "v": "Nancy Grace Roman, NASA's first chief astronomer, often called the 'mother of Hubble'"
+        }
+      ],
+      "sections": [
+        {
+          "h": "Five balance points",
+          "p": [
+            "When a small object moves near two big ones, like a spacecraft near the Sun and Earth, there are five spots where their gravity and the object's orbital motion balance out, so it keeps the same position relative to both. Leonhard Euler found the three that lie on the Sun-Earth line in the 1760s; Joseph-Louis Lagrange found the other two in 1772, and all five now carry his name.",
+            "L1 sits between Earth and the Sun, a good place to watch the Sun (the SOHO observatory is there). L2 is the same distance out on the far side of Earth, home to Webb, Gaia, Euclid and now Roman. L3 hides behind the Sun. L4 and L5 sit 60 degrees ahead of and behind Earth on its orbit; Jupiter's versions of these collect thousands of 'Trojan' asteroids."
+          ]
+        },
+        {
+          "h": "Why L2 suits a telescope like Roman",
+          "p": [
+            "From L2, the Sun, Earth and Moon are always in roughly the same direction, so one sunshade can block all three and keep the telescope cold and steady. That matters for infrared light, which is heat, so a warm telescope would swamp the faint signals it is looking for. L2 is also clear of Earth's radiation belts, has a wide view of the sky, and stays in constant contact with antennas on Earth.",
+            "The catch is distance: about four times farther than the Moon, too far for astronauts to visit for repairs the way they serviced Hubble in low Earth orbit."
+          ]
+        },
+        {
+          "h": "Balancing on a saddle",
+          "p": [
+            "L1, L2 and L3 are unstable, a bit like a marble balanced on a saddle: drift a little and the drift grows. So spacecraft don't sit at L2 itself. They fly wide loops around it, called halo orbits, hundreds of thousands of kilometres across, with small thruster burns every few weeks to stay on track. That is why fuel, not hardware, usually sets the lifetime of an L2 mission, and why Roman's 22-year fuel margin is good news."
+          ]
+        },
+        {
+          "h": "Same mirror size, much wider view",
+          "p": [
+            "Roman's mirror is the size of Hubble's, so its pictures are about as sharp, but its camera takes in about 100 times more sky per shot. That turns it into a survey machine: NASA expects it to map over a billion galaxies, catch about 80,000 exploding white dwarfs used to measure cosmic distances, and find planets by microlensing.",
+            "The mirror has an unusual history. In 2012 the National Reconnaissance Office, the US spy-satellite agency, gave NASA two spare telescopes of exactly this size, and Roman was built around one of them."
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "t": "Halo orbit",
+          "d": "a looping path around a Lagrange point, used because sitting exactly at the point is unstable."
+        },
+        {
+          "t": "Microlensing",
+          "d": "when a star passes in front of a more distant one, its gravity bends and briefly brightens the light behind it; a planet around the nearer star adds a tell-tale blip, even for planets too faint to see."
+        },
+        {
+          "t": "Type Ia supernova",
+          "d": "an exploding white dwarf that peaks at a predictable brightness, so how bright it looks tells you how far away it is. They're how dark energy was discovered in 1998."
+        },
+        {
+          "t": "Coronagraph",
+          "d": "a device that blocks a star's light inside the telescope so that faint things next to it, like planets, show up."
+        }
+      ],
+      "further": {
+        "n": "NASA's Roman FAQ",
+        "u": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions",
+        "why": "Short answers on the instruments and the surveys"
+      },
+      "sources": [
+        {
+          "n": "NASA on the launch",
+          "u": "https://science.nasa.gov/blogs/roman/2026/08/30/nasas-roman-space-telescope-launches/"
+        },
+        {
+          "n": "The Planetary Society",
+          "u": "https://www.planetary.org/articles/the-nancy-grace-roman-space-telescope-launch"
+        },
+        {
+          "n": "NASA Roman FAQ",
+          "u": "https://science.nasa.gov/mission/roman-space-telescope/frequently-asked-questions"
+        },
+        {
+          "n": "ESA factsheet",
+          "u": "https://esa.int/Science_Exploration/Space_Science/Roman_factsheet"
+        },
+        {
+          "n": "Al Jazeera on the first images",
+          "u": "https://www.aljazeera.com/news/2026/12/8/nasa-reveals-breathtaking-first-images-from-roman-space-telescope"
+        }
+      ],
+      "note": "Lagrange-point background and the mirror's history are standard references, summarised. Mission figures are as NASA, ESA, The Planetary Society and Al Jazeera reported them; sources give the L2 distance as 1.5 or 1.6 million km."
+    },
+    "ideas": {
+      "concept": "Epistemic dependence",
+      "story": "the Riemann proof",
+      "oneline": "Most of what you know, you know because you trust someone who knows more. The philosopher John Hardwig argued in 1985 that relying on experts this way is often the rational thing to do.",
+      "sections": [
+        {
+          "h": "An honest list",
+          "p": [
+            "Hardwig's paper 'Epistemic Dependence' (Journal of Philosophy, 1985) opens with a confession: he believes all sorts of things for which he has no evidence of his own, such as that smoking causes lung cancer, or what his own irregular heartbeat means. The list, he says, is virtually endless. The question he asks is whether that makes him irrational."
+          ]
+        },
+        {
+          "h": "Sometimes the rational move is to defer",
+          "p": [
+            "His answer is no. For a non-expert, the best reason to believe something is often a good reason to trust the person who has the evidence. In his most quoted line, 'rationality sometimes consists in refusing to think for oneself', because a layperson who insisted on judging cancer research alone would end up believing worse things, not better ones.",
+            "Experts depend on each other too. Hardwig's example is a particle physics paper with 99 authors, built on about 50 person-years of data collection, where no single author could check every part. He concludes that either a person can know something without having the evidence, or a lot of knowledge belongs to communities rather than to individuals."
+          ]
+        },
+        {
+          "h": "The ideal it pushes against",
+          "p": [
+            "The Enlightenment prized thinking for yourself. In 1784 Kant gave enlightenment the motto Sapere aude, 'dare to know', or have the courage to use your own understanding. Hardwig doesn't reject that ideal; he points out that no one can live by it across everything they believe. The real skill is knowing whom to trust, about what, and why.",
+            "Later philosophers took up that skill directly. Alvin Goldman's 'Experts: Which Ones Should You Trust?' (2001) asks how a non-expert can choose between experts who disagree, using clues like track records, credentials and agreement among other experts."
+          ]
+        },
+        {
+          "h": "When the expert is a machine",
+          "p": [
+            "The Riemann proof stretches the idea. Almost no person can follow the proof, but a proof checker can, and anyone can rerun it. So the trust moves from a person to a process. Hardwig's question still applies: what makes this trust reasonable? Here, the checking is open and repeatable, which is stronger than trusting one expert's word. The risk is the habit it builds: trusting machine answers in general, including ones nobody can check."
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "t": "Epistemology",
+          "d": "the part of philosophy about knowledge: what it is, and how we get it."
+        },
+        {
+          "t": "Testimony",
+          "d": "in philosophy, anything you believe because someone told you, from a textbook to a friend's directions."
+        },
+        {
+          "t": "Epistemic autonomy",
+          "d": "thinking for yourself; the ideal that epistemic dependence qualifies."
+        }
+      ],
+      "think": "Pick one belief you hold firmly but couldn't check yourself. Who are you trusting for it, and what makes that trust reasonable?",
+      "further": {
+        "n": "Hardwig, 'Epistemic Dependence' (1985)",
+        "u": "https://dc2.philarchive.org/rec/HARED",
+        "why": "Fifteen pages, and unusually plain-spoken for philosophy"
+      },
+      "sources": [
+        {
+          "n": "Hardwig's paper on PhilArchive",
+          "u": "https://dc2.philarchive.org/rec/HARED"
+        },
+        {
+          "n": "IEEE Spectrum on the proof",
+          "u": "https://spectrum.ieee.org/riemann-ai-proof"
+        }
+      ],
+      "note": "Kant and Goldman are from established scholarship, summarised; Hardwig's quotes and examples are from his paper."
+    }
+  },
+  "words": [
+    {
+      "w": "hermeneutics",
+      "pos": "noun",
+      "story": "the Riemann proof",
+      "sense": "The study and practice of interpretation: how to draw meaning out of a text, a law, or, now, a machine's work.",
+      "ety": "From Greek hermēneutikos, 'of or for interpreting', from hermēneutēs, 'interpreter', from hermēneuein, 'to interpret' (first foreign languages, then 'to put into words'). English had hermeneutic, 'interpretive', by the 1670s and hermeneutics by 1737. The link to Hermes, messenger of the gods, is an old and appealing guess, but etymologists now call the origin of hermēneuein unknown.",
+      "hist": "For centuries it meant the rules for interpreting the Bible and the law. In the 1800s Friedrich Schleiermacher and Wilhelm Dilthey widened it into a theory of how anyone understands anyone, and in the 1900s Hans-Georg Gadamer made it central to philosophy. Anthropic co-founder Jack Clark's proposed 'machine hermeneutics' borrows the word for a new job: explaining what AI has found."
+    },
+    {
+      "w": "conjecture",
+      "pos": "noun and verb",
+      "story": "the Riemann proof",
+      "sense": "In mathematics, a statement believed true but not yet proven; in everyday use, a guess made on incomplete evidence.",
+      "ety": "From Latin coniectura, 'inference, interpretation, guess', from conicere, 'to throw together' (com-, 'together', plus iacere, 'to throw'). Literally a casting together of clues. It reached English through Old French in the late 1300s.",
+      "hist": "Its first English sense was reading signs, dreams and omens; it meant an unproven supposition by the 1520s. The Riemann hypothesis is a conjecture in all but name: in 1859 Riemann wrote that it was very likely true, and set the proof aside as unnecessary for his paper."
+    },
+    {
+      "w": "anomaly",
+      "pos": "noun",
+      "story": "November's 2°C record",
+      "sense": "Something that departs from what is normal or expected; in climate science, the difference between a measured temperature and a long-term average.",
+      "ety": "From Greek anōmalia, 'unevenness', from anōmalos, 'uneven, irregular': an- ('not') plus homalos ('even'), from homos ('same'). It came into English through Latin anomalia, meaning 'unevenness' in the 1570s and 'a departure from the rule' by the 1660s.",
+      "hist": "Climate reports speak in anomalies rather than raw temperatures because the change is what matters: Copernicus notes November 2026 was not the hottest month ever in absolute terms, but the furthest above its own normal. Thomas Kuhn's The Structure of Scientific Revolutions (1962) gave the word a second life: anomalies that pile up are what eventually overturn a scientific worldview."
+    }
+  ]
+}

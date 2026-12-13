@@ -1,0 +1,158 @@
+{
+  "date": "2026-12-12",
+  "refreshed": "Refreshed Saturday, December 12, 2026, 9:50 AM Toronto time",
+  "stories": [
+    {
+      "kind": "World",
+      "top": true,
+      "title": "Germany's far right takes power in a state for the first time since 1945",
+      "why": "The AfD's Ulrich Siegmund became premier of Saxony-Anhalt with at least five votes from other parties in a secret ballot. Germany's 'firewall', the mainstream parties' pact never to govern with the AfD, broke quietly, not through a coalition deal, which is how such taboos usually fall.",
+      "src": "Al Jazeera, Dec 8",
+      "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+    },
+    {
+      "kind": "World",
+      "title": "Russia and Ukraine back two holiday truces and a swap of 3,404 prisoners",
+      "why": "The pauses run Dec 31 to Jan 2 and Jan 6 to 8, announced the same day Russian drones killed at least 25 people on buses in Zaporizhzhia. Short truces don't end wars, but they test whether both sides can keep a promise long enough to talk.",
+      "src": "Al Jazeera, Dec 11",
+      "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire"
+    },
+    {
+      "kind": "Canada",
+      "title": "Canada gets its first intelligence strategy, and CSIS will spy abroad",
+      "why": "Ottawa commits $6 billion over 10 years to CSIS, Canada's security intelligence agency, and lets it gather intelligence overseas through agents and sources, on geopolitics and the economy. Canada has long leaned on allies for foreign intelligence; the government calls this 'strategic autonomy', meaning the ability to see and decide for itself.",
+      "src": "Prime Minister's Office, Dec 10",
+      "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/10/prime-minister-carney-launches-canadas-intelligence-strategy"
+    },
+    {
+      "kind": "AI and being human",
+      "title": "A 14-year Google engineer quits over the 'reckless pace' of AI",
+      "why": "Jeff Klingner says Google broke its promise not to build AI for autonomous weapons and is racing toward self-improving AI. Self-improving AI means AI used to build better AI. He joins a string of public departures from frontier labs (the companies building the most advanced AI), one of the few signals outsiders get about what happens inside them.",
+      "src": "TechCrunch, Dec 10",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+    },
+    {
+      "kind": "AI and being human",
+      "title": "Tidal starts removing music made wholly by AI",
+      "why": "Tidal says 43% of tracks delivered to it in the past 90 days were fully AI-generated, and 96% of tagged tracks had no streams at all. A platform drawing a line around 'human-made' is an early, practical answer to what we value in art once making it costs nothing.",
+      "src": "Tidal, Nov 25 (in force Dec 9)",
+      "url": "https://tidal.com/magazine/article/ai-music-is-banned/1-99745"
+    },
+    {
+      "kind": "Mind and society",
+      "title": "Readers rate AI's stories as more creative, but AI groups all drift the same way",
+      "why": "In a Cornell study in PNAS (a major US science journal), AI revisions scored higher on creativity, yet AI-only groups converged on similar stories while mixed human and AI groups kept the most variety. It puts numbers on a quiet worry: each piece can be good while the whole culture gets more alike.",
+      "src": "ScienceDaily, Dec 9",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm"
+    },
+    {
+      "kind": "Space",
+      "title": "Congress's space committees agree a NASA bill with a Moon outpost by 2030",
+      "why": "The deal keeps a 2028 crewed Moon return and directs NASA to finish the first outpost elements by the end of 2030, plus nuclear reactors for power and propulsion in space. It turns 'Moon Base' from concept art into a dated legal goal, framed openly as a race with China. The House and Senate still have to vote it through.",
+      "src": "House Science Committee, Dec 8",
+      "url": "https://science.house.gov/press-releases?id=E7BB5214-60C1-4258-8AD4-3B9A5AA12412"
+    }
+  ],
+  "deep": {
+    "kind": "Today's deep dive · World",
+    "title": "When a firewall breaks: Saxony-Anhalt in a longer story",
+    "lede": "On December 8, Ulrich Siegmund of the AfD, a party whose Saxony-Anhalt branch is officially classed as right-wing extremist by the state's domestic intelligence agency (the office that monitors threats to the constitution), was elected premier. He got 44 of 83 votes in a second round, five more than his party holds. The news isn't only who won. It's that a taboo held for decades gave way in a secret ballot.",
+    "timeline": [
+      {
+        "y": "1930",
+        "t": "Thuringia: Wilhelm Frick becomes the first Nazi minister in a German state government, running the police and the schools.",
+        "s": "Ousted in 1931 when the state parliament voted to remove him."
+      },
+      {
+        "y": "1949",
+        "t": "West Germany's Basic Law builds in a 'militant democracy': courts and agencies allowed to ban or watch parties that work against the constitution.",
+        "s": ""
+      },
+      {
+        "y": "2020",
+        "t": "Thuringia: a liberal premier (head of a state government) is elected with AfD votes. National outrage forces him out within days.",
+        "s": "The firewall held, at a cost."
+      },
+      {
+        "y": "2024",
+        "t": "The AfD comes first in a state election (Thuringia) for the first time, but no other party will govern with it.",
+        "s": ""
+      },
+      {
+        "y": "2026",
+        "t": "Saxony-Anhalt: an AfD landslide in September, then on December 8 a premier, with votes from outside the party.",
+        "s": "No retreat this time.",
+        "now": true
+      }
+    ],
+    "sections": [
+      {
+        "h": "The 1930 precedent is about levers, not labels",
+        "p": [
+          "The AfD is not the Nazi party, and 2026 is not 1930: there is no economic collapse on that scale, no street army, and a constitutional court far stronger than anything the Weimar Republic (Germany's 1919 to 1933 democracy) had. The useful comparison is narrower. When Wilhelm Frick joined Thuringia's government in 1930, he asked for two ministries: interior and education. In Germany's federal system, that is where a state government's power lives. He used them to reshape the police and the schools, and appointed a race theorist to a university chair, before the coalition fell apart a little over a year later.",
+          "Siegmund's stated priorities sit in the same two places. He has pledged 'citizen patrols' to support police, tougher deportation enforcement, and school history texts that play down the Third Reich. Whatever one expects of him, that is where to look: not at speeches, but at what happens inside police stations and classrooms."
+        ]
+      },
+      {
+        "h": "Taboos fall at the edges first",
+        "p": [
+          "Across Europe, cordons sanitaires around the far right (pacts among mainstream parties to keep a party out of power, explained in the lexicon below) have rarely ended in one dramatic national decision. They wear away at the margins: a local deal, a regional vote, an abstention. Austria's centre-right brought the far right into national government in 2000 and drew diplomatic sanctions from the rest of the EU for it; by the 2020s, similar parties had joined governments, or kept minority governments in power from outside, in Italy, Sweden, Finland and the Netherlands with far less outcry.",
+          "Germany's own test run was Thuringia in 2020, when a premier elected with AfD votes resigned within days under national pressure. That showed the firewall could hold if enforced from above. The difference in 2026 is the secret ballot: nobody has to own the crossing, so nobody can be made to undo it."
+        ]
+      },
+      {
+        "h": "The psychology: what people think others think",
+        "p": [
+          "Social scientists describe taboos like this as coordination problems: situations where each person does what they expect everyone else to do. The economist Timur Kuran called the result preference falsification: people hide views they think are unacceptable, so a norm can look stronger than it is, and then collapse quickly once a few people visibly break it. A 2020 study by Leonardo Bursztyn and colleagues found that after Donald Trump's 2016 win, Americans became more willing to voice xenophobic views in public. Private opinions hadn't moved much; the perceived norm had.",
+          "That is why the five votes matter more than the premiership. They tell every other politician in Germany what is now survivable."
+        ]
+      },
+      {
+        "h": "The social pattern: copying the far right doesn't shrink it",
+        "p": [
+          "A common mainstream response is to adopt a softer version of far-right positions, especially on migration, to win voters back. Comparative research on Western Europe, including a 2023 study by Werner Krause, Denis Cohen and Tarik Abou-Chadi, finds little evidence that this works, and some that it makes the original look respectable. An economist quoted by Al Jazeera made the same point about Merz's CDU this week.",
+          "Underneath sits a slower story. Since reunification, Saxony-Anhalt has lost roughly a quarter of its population as industry closed and young people, especially young women, moved west. Researchers link support for the radical right less to poverty itself than to a sense of decline and of being looked down on, which economics alone doesn't fix."
+        ]
+      }
+    ],
+    "watch": [
+      "Whether the 'citizen patrols' and the school history changes actually go ahead, and how courts respond. That is the 1930 test.",
+      "Whether Merz's CDU nationally disciplines anyone who helped, or quietly moves on. That shows whether the firewall still exists anywhere.",
+      "Whether President Steinmeier's reminder that the constitution binds every state becomes action through the courts or the domestic intelligence service."
+    ],
+    "read": "How to read it: not as a sudden lurch, but as the latest step in a slow loosening of a norm. Norms like this rarely break in one vote; they break when breaking them stops costing anything. The open question is whether, this time, it will cost something.",
+    "sources": [
+      {
+        "n": "Al Jazeera on the vote",
+        "u": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt"
+      }
+    ],
+    "note": "Historical and research points are from established scholarship, summarised; figures on today's vote are as Al Jazeera reported them."
+  },
+  "words": [
+    {
+      "w": "cordon sanitaire",
+      "pos": "noun",
+      "story": "Germany's far right",
+      "sense": "A barrier meant to stop something spreading; in politics, an agreement among parties never to cooperate with an extreme one.",
+      "ety": "French, literally 'sanitary line': cordon (a cord, a line of posts or troops) plus sanitaire (to do with health), from Latin sanitas, 'health'.",
+      "hist": "First used in 1821, when France sent about 30,000 troops to the Pyrenees, officially to keep yellow fever out of Spain, and many historians say also to keep out Spain's liberal revolution. After 1919 it named the ring of states meant to contain Bolshevik Russia. Belgian parties revived it in 1989 against the far-right Vlaams Blok; Germany's 'firewall' (Brandmauer) is the same idea."
+    },
+    {
+      "w": "taboo",
+      "pos": "noun and adjective",
+      "story": "Germany's far right",
+      "sense": "Something forbidden by custom rather than by law, so strongly that even mentioning it can be off limits.",
+      "ety": "From Tongan tapu (Hawaiian kapu), from a Proto-Oceanic root meaning both 'forbidden' and 'sacred'. The double sense is the point: what is set apart is both protected and dangerous.",
+      "hist": "Captain James Cook brought the word into English in 1777 after visiting Tonga, where it was explained to him as 'consecrated, inviolable, forbidden, unclean or cursed'. Freud's Totem and Taboo (1913) made it a word for the unspoken rules that hold a society together, which is what the deep dive is about."
+    },
+    {
+      "w": "truce",
+      "pos": "noun",
+      "story": "Russia and Ukraine",
+      "sense": "An agreed pause in fighting that does not settle the war itself.",
+      "ety": "From Middle English trewes, the plural of trewe, 'pledge, pact', from Old English trēow, 'faith, promise'. It shares a root with true and with German Treue, 'loyalty': a truce is literally a promise of good faith.",
+      "hist": "In the 11th century the Church's Truce of God tried to ban fighting on certain days of the week and in holy seasons. In 1914, soldiers on the Western Front made an unofficial Christmas truce that their commanders made sure never happened again. Holiday truces like this week's echo both."
+    }
+  ]
+}

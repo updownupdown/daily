@@ -1,0 +1,87 @@
+// Shared checks for day files. A day file is days/YYYY-MM-DD.json; see docs/FORMAT.md.
+import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
+
+export const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+export const KEEP_DAYS = 365;
+const MAX_BYTES = 250_000;
+
+const isStr = (v) => typeof v === 'string' && v.trim().length > 0;
+const isHttps = (v) => typeof v === 'string' && /^https:\/\/[^\s"'<>]+$/.test(v);
+
+/** Returns a list of problems with one day file (empty when it's fine). */
+export function checkDay(path) {
+  const errs = [];
+  const name = path.split('/').pop();
+  const date = name.replace(/\.json$/, '');
+  if (!DATE_RE.test(date)) return [`${name}: file name must be YYYY-MM-DD.json`];
+  if (statSync(path).size > MAX_BYTES) errs.push(`${name}: larger than ${MAX_BYTES} bytes`);
+  let d;
+  try {
+    d = JSON.parse(readFileSync(path, 'utf8'));
+  } catch (e) {
+    return [`${name}: not valid JSON (${e.message})`];
+  }
+  const need = (cond, msg) => cond || errs.push(`${name}: ${msg}`);
+  need(d.date === date, `"date" must be "${date}"`);
+  need(isStr(d.refreshed), '"refreshed" is missing');
+  need(Array.isArray(d.stories) && d.stories.length >= 3 && d.stories.length <= 9, '"stories" needs 3 to 9 items');
+  (d.stories || []).forEach((s, i) => {
+    for (const k of ['kind', 'title', 'why', 'src']) need(isStr(s[k]), `stories[${i}].${k} is missing`);
+    need(isHttps(s.url), `stories[${i}].url must be an https link`);
+  });
+  if (d.deep !== undefined) {
+    const x = d.deep;
+    for (const k of ['title', 'lede']) need(isStr(x[k]), `deep.${k} is missing`);
+    need(Array.isArray(x.sections) && x.sections.length > 0, 'deep.sections needs at least one section');
+    (x.sections || []).forEach((s, i) => need(isStr(s.h) && Array.isArray(s.p) && s.p.every(isStr), `deep.sections[${i}] needs h and p[]`));
+    (x.timeline || []).forEach((t, i) => need(isStr(t.y) && isStr(t.t), `deep.timeline[${i}] needs y and t`));
+    (x.sources || []).forEach((s, i) => need(isStr(s.n) && isHttps(s.u), `deep.sources[${i}] needs n and an https u`));
+  }
+  if (d.learn !== undefined) {
+    for (const [k, l] of Object.entries(d.learn)) {
+      need(['mind', 'tech', 'ideas'].includes(k), `learn.${k}: only mind, tech and ideas are allowed`);
+      for (const f of ['concept', 'oneline']) need(isStr(l[f]), `learn.${k}.${f} is missing`);
+      need(Array.isArray(l.sections) && l.sections.length > 0, `learn.${k}.sections needs at least one section`);
+      (l.sections || []).forEach((s, i) => need(isStr(s.h) && Array.isArray(s.p) && s.p.every(isStr), `learn.${k}.sections[${i}] needs h and p[]`));
+      (l.facts || []).forEach((f, i) => need(isStr(f.k) && isStr(f.v), `learn.${k}.facts[${i}] needs k and v`));
+      (l.terms || []).forEach((t, i) => need(isStr(t.t) && isStr(t.d), `learn.${k}.terms[${i}] needs t and d`));
+      (l.sources || []).forEach((s, i) => need(isStr(s.n) && isHttps(s.u), `learn.${k}.sources[${i}] needs n and an https u`));
+      if (l.further) need(isStr(l.further.n) && (!l.further.u || isHttps(l.further.u)), `learn.${k}.further needs n (and an https u if any)`);
+    }
+  }
+  if (d.words !== undefined) {
+    need(Array.isArray(d.words), '"words" must be a list');
+    (d.words || []).forEach((w, i) => {
+      for (const k of ['w', 'pos', 'sense', 'ety']) need(isStr(w[k]), `words[${i}].${k} is missing`);
+    });
+  }
+  return errs;
+}
+
+/** Day files in a folder, newest first. */
+export function listDays(dir) {
+  return readdirSync(dir)
+    .filter((f) => DATE_RE.test(f.replace(/\.json$/, '')) && f.endsWith('.json'))
+    .map((f) => f.replace(/\.json$/, ''))
+    .sort()
+    .reverse();
+}
+
+/** Dates older than a year before the newest day. */
+export function expired(dates) {
+  if (!dates.length) return [];
+  const newest = new Date(dates[0] + 'T12:00:00Z');
+  const cutoff = new Date(newest.getTime() - KEEP_DAYS * 86400000).toISOString().slice(0, 10);
+  return dates.filter((d) => d <= cutoff);
+}
+
+/** One line per day for the archive and the day-to-day arrows. */
+export function summarize(dir, date) {
+  const d = JSON.parse(readFileSync(join(dir, `${date}.json`), 'utf8'));
+  const top = (d.stories || []).find((s) => s.top) || (d.stories || [])[0];
+  const out = { date, top: d.deep?.title || top?.title || '' };
+  for (const k of ['mind', 'tech', 'ideas']) if (d.learn?.[k]) out[k] = d.learn[k].concept;
+  if (d.words?.length) out.words = d.words.map((w) => w.w);
+  return out;
+}

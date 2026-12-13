@@ -1,0 +1,56 @@
+#!/usr/bin/env node
+// Builds the published site into _site/ (run by .github/workflows/deploy.yml, or locally).
+// It copies the app, checks every day file, leaves out days older than a year, writes
+// days/index.json for the archive, and stamps a build id so the app can tell when it is out of date.
+// The build id depends only on the app's own files, so a new day doesn't count as an app update.
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { execSync } from 'node:child_process';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { checkDay, listDays, expired, summarize } from './lib.mjs';
+
+const root = join(dirname(fileURLToPath(import.meta.url)), '..');
+const out = join(root, '_site');
+const SHELL = ['index.html', 'manifest.webmanifest', 'sw.js', 'app', 'icons', 'fonts'];
+
+rmSync(out, { recursive: true, force: true });
+mkdirSync(join(out, 'days'), { recursive: true });
+for (const p of SHELL) cpSync(join(root, p), join(out, p), { recursive: true });
+writeFileSync(join(out, '.nojekyll'), '');
+
+// Days: check them all; a broken file fails the build so the live site keeps yesterday's good version.
+const dayDir = join(root, 'days');
+const all = listDays(dayDir);
+const errs = all.flatMap((d) => checkDay(join(dayDir, `${d}.json`)));
+if (errs.length) {
+  console.error(errs.join('\n'));
+  process.exit(1);
+}
+const old = new Set(expired(all));
+const keep = all.filter((d) => !old.has(d));
+for (const d of keep) cpSync(join(dayDir, `${d}.json`), join(out, 'days', `${d}.json`));
+const index = { latest: keep[0] || null, days: keep.map((d) => summarize(dayDir, d)) };
+writeFileSync(join(out, 'days', 'index.json'), JSON.stringify(index));
+
+// Build id: a hash of the app's own files.
+const hash = createHash('sha256');
+const walk = (p) => {
+  const full = join(root, p);
+  if (!existsSync(full)) return;
+  const st = execSync(`find "${full}" -type f | sort`).toString().trim().split('\n');
+  for (const f of st) hash.update(f.slice(root.length)).update(readFileSync(f));
+};
+SHELL.forEach(walk);
+const id = hash.digest('hex').slice(0, 12);
+let time = new Date().toISOString();
+try {
+  const t = execSync(`git -C "${root}" log -1 --format=%cI -- ${SHELL.join(' ')}`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+  if (t) time = new Date(t).toISOString();
+} catch {
+  /* not a git checkout */
+}
+writeFileSync(join(out, 'app', 'build.js'), `export const BUILD_ID = ${JSON.stringify(id)};\nexport const BUILD_TIME = ${JSON.stringify(time)};\n`);
+writeFileSync(join(out, 'sw.js'), readFileSync(join(root, 'sw.js'), 'utf8').replace('__BUILD_ID__', id));
+writeFileSync(join(out, 'version.json'), JSON.stringify({ id, time }));
+console.log(`Built _site: app ${id}, ${keep.length} day(s)${old.size ? `, ${old.size} older than a year left out` : ''}, newest ${index.latest}.`);
