@@ -1,0 +1,355 @@
+{
+ "date": "2026-12-10",
+ "refreshed": "Backfilled Sunday, December 13, 2026, from news reported on Thursday, December 10, so the archive has a full week.",
+ "stories": [
+  {
+   "kind": "World",
+   "top": true,
+   "title": "Germany will treat every adult as an organ donor unless they opt out",
+   "why": "The Bundestag passed the law 355 to 211, with 14 abstentions, in a free vote. About 8,200 people in Germany are waiting for an organ, and 633 died waiting last year. The change starts in 2030, but the Netherlands' experience suggests it may help less than hoped while families can still say no.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/politics/66969/germany-opt-out-organ-donation-law-2030"
+  },
+  {
+   "kind": "World",
+   "title": "The US Federal Reserve raises rates to fight 3.8% inflation",
+   "why": "The quarter-point hike, to 4.00 to 4.25%, came the same day the Bank of Canada raised its own rate, and puts the Fed at odds with President Trump, who wanted cuts. Higher US rates tend to lift the US dollar, which makes American goods dearer for Canadians.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/economy/66981/fed-rate-hike-4-25-trump-2026"
+  },
+  {
+   "kind": "AI and being human",
+   "title": "Nvidia cuts Jensen Huang's salary to $1",
+   "why": "The board called it a symbolic penalty after the controversy over his personal life, and Nvidia warned it may face large fines over shipments through Taiwan that may have broken US export rules. The world's most important AI chip company is now being run through a governance crisis.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/geopolitics/66973/jensen-huang-salary-cut-nvidia-taiwan-export-fines"
+  },
+  {
+   "kind": "World",
+   "title": "Putin gives no end date for the war in Ukraine",
+   "why": "At his annual news conference he called the capture of all of the Donbas region inevitable, a claim that reports from the front don't support. It came a day after a six-day local truce in Kherson ended in renewed fighting.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/war/66999/putin-ukraine-war-donbas-conference-2026"
+  },
+  {
+   "kind": "Mind and society",
+   "title": "A disputed Rembrandt sells for €22 million",
+   "why": "'Study of a Man with Uncombed Hair', a tronie (a study of a face or character type), sold at Sotheby's far above its estimate, though experts still disagree about whether Rembrandt painted it. Buyers paid for the name and the doubt together.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/life/67011/rembrandt-painting-22m-attribution-2026"
+  },
+  {
+   "kind": "World",
+   "title": "A jury convicts a man of starting the fire behind the Palisades Fire",
+   "why": "Jonathan Rinderknecht was found guilty on two arson charges. The January 2025 fire in Los Angeles destroyed more than 6,800 buildings and killed 12 people.",
+   "src": "Informed Clearly, Dec 10",
+   "url": "https://informedclearly.com/en/crime/66993/palisades-fire-arson-rinderknecht-convicted"
+  }
+ ],
+ "deep": {
+  "kind": "Today's deep dive · World",
+  "title": "The gift by default: organ donation in a longer story",
+  "lede": "Transplants went from impossible to routine in a single lifetime. The harder problem was never surgery; it has been finding enough organs, and deciding who gets to say yes.",
+  "timeline": [
+   {
+    "y": "1954",
+    "t": "Joseph Murray's team in Boston moves a kidney between identical twins, Ronald and Richard Herrick: the first lasting transplant.",
+    "s": ""
+   },
+   {
+    "y": "1967",
+    "t": "Christiaan Barnard performs the first human heart transplant, in Cape Town.",
+    "s": ""
+   },
+   {
+    "y": "1968",
+    "t": "A Harvard committee defines 'irreversible coma', the basis of brain death, which allows organs to be taken while the heart still beats.",
+    "s": ""
+   },
+   {
+    "y": "1983",
+    "t": "The drug ciclosporin is approved in the US, and transplanted organs start lasting far longer.",
+    "s": ""
+   },
+   {
+    "y": "1989",
+    "t": "Spain creates its national transplant organisation, with trained coordinators in hospitals. It soon leads the world in donation.",
+    "s": ""
+   },
+   {
+    "y": "2012",
+    "t": "A scandal over doctored waiting lists at several German hospitals shakes trust, and donations fall.",
+    "s": ""
+   },
+   {
+    "y": "2020",
+    "t": "Germany's Bundestag rejects an opt-out plan. England and the Netherlands switch to opt-out, and Nova Scotia becomes the first place in North America to follow, in 2021.",
+    "s": ""
+   },
+   {
+    "y": "2026",
+    "t": "Germany votes for opt-out, starting in 2030.",
+    "s": "",
+    "now": true
+   }
+  ],
+  "sections": [
+   {
+    "h": "Opt-in, opt-out and the soft middle",
+    "p": [
+     "Under opt-in, organs can be used only if the person said yes while alive. Under opt-out, consent is presumed unless the person registered a no.",
+     "In practice almost every opt-out country still asks the family, a 'soft' opt-out. Spain has had presumed consent in law since 1979, but its success is usually credited to organisation: specialists in every major hospital who spot possible donors and talk with families."
+    ]
+   },
+   {
+    "h": "Does switching work?",
+    "p": [
+     "Registration numbers change dramatically: in opt-out Austria nearly everyone counts as a donor, while in opt-in Germany only a minority signed up. Actual transplants change much less, because donation depends on deaths in intensive care, trained staff and families agreeing at a terrible moment.",
+     "Wales, which switched in 2015, saw consent rates rise but total donors move only modestly. The Dutch evaluation this year found a small rise. Nova Scotia's early results were encouraging, though it paired the law with more hospital staff, which makes the cause hard to separate."
+    ]
+   },
+   {
+    "h": "Why Germany took so long",
+    "p": [
+     "German debates about the body and the state are careful by habit, and the 2012 waiting-list scandal left real distrust. In January 2020 the Bundestag voted down an opt-out plan backed by then health minister Jens Spahn and chose better information instead. Donations barely moved, which is the argument that won this time."
+    ]
+   }
+  ],
+  "watch": [
+   "How Germany builds the objection register before 2030",
+   "Whether families keep a veto in practice",
+   "Other Canadian provinces weighing Nova Scotia's model"
+  ],
+  "read": "Opt-out is a change of question more than a change of hearts. Look at whether a country also adds coordinators and intensive-care capacity: that's usually where the extra transplants come from.",
+  "sources": [
+   {
+    "n": "Informed Clearly on the German law",
+    "u": "https://informedclearly.com/en/politics/66969/germany-opt-out-organ-donation-law-2030"
+   },
+   {
+    "n": "Wikipedia on organ donation",
+    "u": "https://en.wikipedia.org/wiki/Organ_donation"
+   },
+   {
+    "n": "Wikipedia on organ transplantation",
+    "u": "https://en.wikipedia.org/wiki/Organ_transplantation"
+   }
+  ],
+  "note": "History and evidence are summarised from established sources."
+ },
+ "learn": {
+  "mind": {
+   "concept": "The default effect",
+   "story": "Germany's organ donation law",
+   "oneline": "People tend to stick with whatever option is already chosen for them, so the default often decides the outcome more than anyone's preferences do.",
+   "sections": [
+    {
+     "h": "Do defaults save lives?",
+     "p": [
+      "That was the title of a famous 2003 paper by Eric Johnson and Daniel Goldstein. Comparing European countries, they found that those with opt-out systems had effective consent rates above 85%, often near 100%, while opt-in countries mostly sat between 4% and 28%. Neighbouring countries with similar cultures, like Austria and Germany, sat at opposite ends.",
+      "In an online experiment, 42% agreed to be donors when they had to opt in, and 82% when they had to opt out. Same question, same people, different default."
+     ]
+    },
+    {
+     "h": "Why defaults stick",
+     "p": [
+      "Three forces work together. Changing takes effort, even a little. A default looks like advice: if it's the standard, maybe it's the sensible choice. And once something feels like ours, giving it up feels like a loss.",
+      "The same effect has raised retirement savings where employers enrol workers automatically, a finding Brigitte Madrian and Dennis Shea reported in 2001 and that Richard Thaler and Cass Sunstein built into their book Nudge."
+     ]
+    },
+    {
+     "h": "The limits",
+     "p": [
+      "Defaults change what's written in a register more than what happens at a hospital bedside, as today's deep dive shows. And because they work quietly, they raise a fair question: who chose the default, and would you have chosen it?"
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Nudge",
+     "d": "a change in how choices are presented that steers people without forbidding anything."
+    },
+    {
+     "t": "Status quo bias",
+     "d": "preferring things to stay as they are."
+    },
+    {
+     "t": "Choice architecture",
+     "d": "the design of how options are laid out."
+    }
+   ],
+   "think": "Which of your own settings, accounts or habits are still on the default, and would you choose them today?",
+   "further": {
+    "n": "Wikipedia on the default effect",
+    "u": "https://en.wikipedia.org/wiki/Default_effect"
+   },
+   "sources": [
+    {
+     "n": "Wikipedia on the default effect",
+     "u": "https://en.wikipedia.org/wiki/Default_effect"
+    },
+    {
+     "n": "Informed Clearly on the German law",
+     "u": "https://informedclearly.com/en/politics/66969/germany-opt-out-organ-donation-law-2030"
+    }
+   ]
+  },
+  "tech": {
+   "concept": "How a central bank actually moves rates",
+   "story": "the Fed's hike",
+   "oneline": "The Fed doesn't set your mortgage rate. It sets a target for overnight lending between banks, and steers it mainly by what it pays banks on the money they keep with it.",
+   "factsTitle": "The Fed's machinery",
+   "facts": [
+    {
+     "k": "Decides",
+     "v": "The FOMC, 12 voting members"
+    },
+    {
+     "k": "Meets",
+     "v": "8 times a year"
+    },
+    {
+     "k": "Target",
+     "v": "Federal funds rate range"
+    },
+    {
+     "k": "Main tool",
+     "v": "Interest on reserves"
+    }
+   ],
+   "sections": [
+    {
+     "h": "The overnight rate",
+     "p": [
+      "Banks lend each other money overnight to balance their books. The interest on those loans is the federal funds rate, and the Fed's committee, the FOMC, sets a target range for it, now 4.00 to 4.25%.",
+      "Before 2008 the Fed hit its target by adding or draining money through buying and selling government bonds, which made reserves scarcer or more plentiful. After the financial crisis, reserves became abundant, and the Fed switched methods."
+     ]
+    },
+    {
+     "h": "The floor",
+     "p": [
+      "Today the Fed pays interest on the reserves banks hold with it. No bank will lend overnight for less than it can earn risk-free at the Fed, so that rate becomes a floor. A second facility, the overnight reverse repo, sets a floor for money funds and others that can't hold reserves. Raise those two rates and the whole overnight market moves up with them.",
+      "From there, rates ripple outward: to loans, savings accounts, bond yields and, more loosely, to long-term mortgage rates, which also depend on what markets expect next."
+     ]
+    },
+    {
+     "h": "Why Canadians feel it",
+     "p": [
+      "The Bank of Canada works almost the same way, with its own overnight target. When US rates rise faster than Canada's, money tends to flow toward the US dollar, which weakens the loonie and makes imports dearer. That's one reason the two banks often move together, as they did this week."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Reserves",
+     "d": "money banks hold in their accounts at the central bank."
+    },
+    {
+     "t": "FOMC",
+     "d": "the Federal Open Market Committee, which sets US interest rate policy."
+    },
+    {
+     "t": "Basis point",
+     "d": "one hundredth of a percentage point; this hike was 25."
+    }
+   ],
+   "think": "If a central bank's power rests on people believing it will act, how much of monetary policy is really about trust?",
+   "further": {
+    "n": "The Fed's explainer on its policy tools",
+    "u": "https://www.federalreserve.gov/monetarypolicy/policytools.htm"
+   },
+   "sources": [
+    {
+     "n": "Federal Reserve, policy tools",
+     "u": "https://www.federalreserve.gov/monetarypolicy/policytools.htm"
+    },
+    {
+     "n": "Informed Clearly on the hike",
+     "u": "https://informedclearly.com/en/economy/66981/fed-rate-hike-4-25-trump-2026"
+    }
+   ]
+  },
+  "ideas": {
+   "concept": "Does it matter who painted it?",
+   "story": "the disputed Rembrandt",
+   "oneline": "If a copy looks exactly like the original, why is one worth millions and the other almost nothing? Philosophers have argued that authenticity changes what we're actually looking at.",
+   "sections": [
+    {
+     "h": "The forger's challenge",
+     "p": [
+      "In the 1930s and 40s Han van Meegeren sold fake Vermeers to museums and to Hermann Göring. Charged after the war with selling a national treasure to the Nazis, he proved his innocence of that charge by painting a new 'Vermeer' in front of witnesses. Experts who had praised the paintings suddenly saw their flaws.",
+      "If no one could tell the difference before, what changed? Either the paintings were never as good as people thought, or something besides looks matters."
+     ]
+    },
+    {
+     "h": "Two answers",
+     "p": [
+      "Nelson Goodman argued in 1968 that knowing two pictures differ changes how you look: it trains the eye to find differences you couldn't see yet, so the two are never truly identical for an informed viewer.",
+      "Denis Dutton argued that art is a performance, an achievement by someone at a time. A forgery misrepresents the achievement, the way a record time set with a hidden motor isn't a race. On his view, what we value is partly the act behind the object."
+     ]
+    },
+    {
+     "h": "Why it fits today's story",
+     "p": [
+      "The €22 million paid for a painting experts can't agree on is a bet on the achievement, not the surface. It also echoes this week's arguments over AI music: if listeners can't hear the difference, many still care who, or what, did the making."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Attribution",
+     "d": "deciding who made a work of art."
+    },
+    {
+     "t": "Provenance",
+     "d": "the recorded history of who has owned a work."
+    },
+    {
+     "t": "Connoisseurship",
+     "d": "judging attribution by trained eye and style."
+    }
+   ],
+   "think": "If you found out a painting you loved was a copy, would you love it less, and should you?",
+   "further": {
+    "n": "Wikipedia on Han van Meegeren",
+    "u": "https://en.wikipedia.org/wiki/Han_van_Meegeren"
+   },
+   "sources": [
+    {
+     "n": "Wikipedia on Han van Meegeren",
+     "u": "https://en.wikipedia.org/wiki/Han_van_Meegeren"
+    },
+    {
+     "n": "Informed Clearly on the sale",
+     "u": "https://informedclearly.com/en/life/67011/rembrandt-painting-22m-attribution-2026"
+    }
+   ]
+  }
+ },
+ "words": [
+  {
+   "w": "tronie",
+   "pos": "noun",
+   "story": "the disputed Rembrandt",
+   "sense": "In Dutch Golden Age painting, a study of a face, expression or character type, not a portrait of a named sitter.",
+   "ety": "Dutch tronie, an old word for 'face' or 'mug', from Middle French trogne, 'face', a word of uncertain, possibly Celtic, origin.",
+   "hist": "Rembrandt, Vermeer and their contemporaries painted tronies of old men, soldiers in fanciful helmets and girls in turbans, and sold them on the open market. Vermeer's 'Girl with a Pearl Earring' is a tronie, not a portrait."
+  },
+  {
+   "w": "inflation",
+   "pos": "noun",
+   "story": "the Fed's hike",
+   "sense": "A general rise in prices, so that each dollar buys less.",
+   "ety": "From Latin inflatio, 'a puffing up', from inflare, 'to blow into': in-, 'into', and flare, 'to blow'.",
+   "hist": "For centuries it meant swelling with air or with pride. The money sense appeared in the US in the 1830s and spread during the American Civil War, first meaning too much paper money issued and only later the rising prices that follow."
+  },
+  {
+   "w": "donor",
+   "pos": "noun",
+   "story": "Germany's organ donation law",
+   "sense": "Someone who gives something, especially money, blood or an organ.",
+   "ety": "From Anglo-French donour, from Latin dōnātor, 'giver', from dōnāre, 'to give', from dōnum, 'gift'. Donation, pardon and condone come from the same family.",
+   "hist": "For centuries it was mainly a legal word for someone who grants property. Blood donor appears in the early 1900s and organ donor after the first transplants in the 1950s and 60s."
+  }
+ ]
+}

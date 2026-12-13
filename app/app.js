@@ -74,6 +74,7 @@ let CHECKING = false;
 let LAST_CHECK = 0;
 let rendered = null; // key of the day view on screen, "date/tab"
 let lastDayHash = '';
+let dayTitle = 'Daily';
 const dayCache = new Map();
 
 async function loadIndex() {
@@ -195,7 +196,10 @@ async function render() {
   closeSheet();
   lastDayHash = location.hash || '#/';
   const date = r.date || INDEX.latest;
-  if (rendered === `${date}/${r.tab}`) return; // back from a panel: keep the reading position
+  if (rendered === `${date}/${r.tab}`) {
+    document.title = dayTitle; // back from a panel: keep the reading position
+    return;
+  }
   return renderDay(date, r.tab);
 }
 
@@ -264,7 +268,8 @@ async function renderDay(date, tab) {
   if (!avail.includes(tab)) tab = 'today';
   setTabs(day, date, tab);
   rendered = `${date}/${tab}`;
-  document.title = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
+  dayTitle = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
+  document.title = dayTitle;
   if (tab === 'deep') return show(viewDeep(day));
   if (tab === 'words') return show(viewWords(day, date));
   if (tab === 'mind' || tab === 'tech' || tab === 'ideas') return show(viewLearn(day, date, tab));

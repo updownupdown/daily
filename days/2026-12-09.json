@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-09",
+ "refreshed": "Backfilled Sunday, December 13, 2026, from news reported on Wednesday, December 9, so the archive has a full week.",
+ "stories": [
+  {
+   "kind": "Science and space",
+   "top": true,
+   "title": "Europe probably won't freeze this century even if the Gulf Stream slows, a study finds",
+   "why": "Researchers led by René van Westen at Utrecht University, writing in Nature, found that warming from greenhouse gases would outweigh the cooling from a weaker Atlantic current over most of Europe before 2100. The UK and Ireland face the highest risk of noticeable cooling. It's partial reassurance: the study looked only at average temperatures, not storms, drought or sea level.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/environment/66945/gulf-stream-collapse-europe-cooling-2026"
+  },
+  {
+   "kind": "AI and being human",
+   "title": "Anthropic bars Claude from helping crack encryption",
+   "why": "The ban covers building tools or methods to break encryption and follows NSA warnings that AI could soon threaten widely used cryptography. Anthropic makes Claude, the AI that writes this page. It's an early case of an AI company drawing a line around a whole field of research rather than a single misuse.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/ai/66915/anthropic-ai-encryption-ban-2026"
+  },
+  {
+   "kind": "AI and being human",
+   "title": "The New York Times sues SpaceXSI over how its Grok chatbot was trained",
+   "why": "The paper says millions of its articles were used without permission and that the chatbot draws readers away from its site. It joins a growing line of lawsuits testing whether training AI on published work is fair use, the legal question that will shape who gets paid for what AI learns from.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/ai/66927/new-york-times-sues-spacexsi-grok-copyright"
+  },
+  {
+   "kind": "World",
+   "title": "Fighting returns to Kherson as a six-day ceasefire ends",
+   "why": "The truce let hundreds of people leave Oleshky, on the Russian-held side of the Dnipro River. Hours after it ended, a Russian drone hit a hospital, causing damage but no injuries. Short local truces can save lives without bringing peace any closer.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/war/66933/kherson-ceasefire-ends-drone-hospital-2026"
+  },
+  {
+   "kind": "World",
+   "title": "The UK and EU agree a draft deal to end post-Brexit food checks",
+   "why": "Checks on food and animal products crossing between Britain and the EU would end from early 2028. It's the biggest step yet in the two sides' 'reset', and a sign that some of Brexit's trade barriers are being quietly taken down.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/geopolitics/66957/uk-eu-brexit-food-checks-deal-2028"
+  },
+  {
+   "kind": "World",
+   "title": "John Bolton is sentenced to six months for keeping classified documents",
+   "why": "The former US national security adviser pleaded guilty to unlawfully keeping secret papers. Prison time for a senior former White House official is rare.",
+   "src": "Informed Clearly, Dec 9",
+   "url": "https://informedclearly.com/en/crime/66909/john-bolton-sentenced-classified-info-2026"
+  }
+ ],
+ "deep": {
+  "kind": "Today's deep dive · Science and space",
+  "title": "The Atlantic's heat pump: the Gulf Stream in a longer story",
+  "lede": "Europe owes its mild winters partly to a current that sailors noticed five centuries ago. Scientists have spent the last sixty years asking whether it could switch off.",
+  "timeline": [
+   {
+    "y": "12,900 years ago",
+    "t": "In the Younger Dryas, the North Atlantic falls back toward ice-age cold within decades, very likely after the ocean's overturning slowed.",
+    "s": ""
+   },
+   {
+    "y": "1513",
+    "t": "Ponce de León's ships are pushed backwards off Florida by a current stronger than the wind.",
+    "s": ""
+   },
+   {
+    "y": "1770",
+    "t": "Benjamin Franklin, then deputy postmaster for the colonies, publishes a chart of the Gulf Stream drawn with his cousin, the whaling captain Timothy Folger, to speed up mail ships.",
+    "s": ""
+   },
+   {
+    "y": "1961",
+    "t": "Henry Stommel shows that an ocean circulation driven by heat and salt can have two stable states, so in theory it could shut down.",
+    "s": ""
+   },
+   {
+    "y": "1987",
+    "t": "Wallace Broecker calls it the 'great ocean conveyor' and warns that the climate can change in sudden jumps.",
+    "s": ""
+   },
+   {
+    "y": "2004",
+    "t": "A line of moorings across the Atlantic, called RAPID, starts measuring the overturning directly.",
+    "s": ""
+   },
+   {
+    "y": "2023",
+    "t": "Peter and Susanne Ditlevsen estimate a collapse could come as soon as mid-century; many oceanographers doubt their method.",
+    "s": ""
+   },
+   {
+    "y": "2026",
+    "t": "Van Westen's team finds that, this century, warming would likely outweigh the cooling for most of Europe.",
+    "s": "",
+    "now": true
+   }
+  ],
+  "sections": [
+   {
+    "h": "The Gulf Stream and the AMOC aren't the same thing",
+    "p": [
+     "The Gulf Stream is a fast surface current driven mostly by wind and the Earth's spin. It won't stop while the winds blow.",
+     "What scientists worry about is the larger loop it feeds, the Atlantic meridional overturning circulation, or AMOC. Warm, salty water flows north, gives up its heat to the air, becomes cold and dense, and sinks in the Labrador and Nordic seas, then creeps back south at depth. Near Florida it carries more than a petawatt of heat northward, dozens of times humanity's total energy use."
+    ]
+   },
+   {
+    "h": "Why it could weaken",
+    "p": [
+     "The loop depends on water getting dense enough to sink. Melting Greenland ice and more rain both pour fresh water into the North Atlantic, making it lighter. The UN's climate panel judged in 2021 that the AMOC will very likely weaken this century, and had medium confidence that it won't collapse abruptly before 2100.",
+     "Records already show a 'cold blob' south of Greenland, one of the few patches of ocean that has cooled while the rest warmed."
+    ]
+   },
+   {
+    "h": "What the new study says, and doesn't",
+    "p": [
+     "Van Westen's team didn't predict how much the current will slow. They tested many combinations of slowdown and warming and asked when Europe would end up colder than before the industrial era. For most of the continent, before 2100, the answer was: rarely. Their earlier work found strong cooling remains possible over several centuries.",
+     "Averages hide a lot. A weaker AMOC is also expected to raise sea levels along North America's east coast, Atlantic Canada included, and to shift rain and storm tracks, none of which this study measured."
+    ]
+   }
+  ],
+  "watch": [
+   "New readings from the RAPID array, which come out every year or two",
+   "Whether other modelling groups reach the same result",
+   "Sea level trends on the Atlantic coast of Canada and the US"
+  ],
+  "read": "When you see 'Gulf Stream collapse', ask which loop they mean and over what time. 'Weaker this century' and 'collapsed this century' are very different claims, and studies often differ on the second, not the first.",
+  "sources": [
+   {
+    "n": "Informed Clearly on the study",
+    "u": "https://informedclearly.com/en/environment/66945/gulf-stream-collapse-europe-cooling-2026"
+   },
+   {
+    "n": "Wikipedia on the AMOC",
+    "u": "https://en.wikipedia.org/wiki/Atlantic_meridional_overturning_circulation"
+   },
+   {
+    "n": "The RAPID project",
+    "u": "https://rapid.ac.uk/"
+   }
+  ],
+  "note": "The study is described as reported; the paper itself wasn't linked. History and background are from established research, summarised."
+ },
+ "learn": {
+  "mind": {
+   "concept": "Perceptual set",
+   "story": "the French hunting case",
+   "oneline": "We see partly what we expect to see. Expectation, context and desire prime the brain to read unclear input one way, and the reading can feel completely certain.",
+   "sections": [
+    {
+     "h": "The classic demonstration",
+     "p": [
+      "In 1955 Jerome Bruner and Leigh Minturn showed people an ambiguous shape that could be read as the letter B or the number 13. Shown among letters, people saw B. Shown among numbers, they saw 13. The shape never changed; the context did.",
+      "Perception isn't a camera. The brain constantly predicts what's out there and uses the senses to check and correct those predictions. Most of the time that makes us fast and accurate. When input is poor, the prediction can win."
+     ]
+    },
+    {
+     "h": "Seeing the deer",
+     "p": [
+      "Hunting safety courses have a name for one of the worst outcomes: misidentification. A hunter who has waited for hours, expecting game, sees movement in brush and 'sees' an animal. Low light, fatigue and excitement all make the expectation stronger and the check weaker.",
+      "That's why the rules are blunt: identify your target fully, and what's beyond it, before you shoot, and wear bright orange so you can't be mistaken for anything else."
+     ]
+    },
+    {
+     "h": "Beyond the forest",
+     "p": [
+      "The same mechanism shows up in eyewitness errors, in doctors anchoring on a first diagnosis, and in reading an ambiguous text message as hostile when you're already worried. Knowing it doesn't switch it off, but slowing down at the moment of certainty helps."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Top-down processing",
+     "d": "perception shaped by what we already know and expect."
+    },
+    {
+     "t": "Bottom-up processing",
+     "d": "perception built up from raw sensory input."
+    },
+    {
+     "t": "Predictive processing",
+     "d": "the theory that the brain is constantly guessing and correcting what it senses."
+    }
+   ],
+   "think": "When were you last completely sure of something you saw, and wrong?",
+   "further": {
+    "n": "Wikipedia on perceptual set",
+    "u": "https://en.wikipedia.org/wiki/Perceptual_set"
+   },
+   "sources": [
+    {
+     "n": "Wikipedia on perceptual set",
+     "u": "https://en.wikipedia.org/wiki/Perceptual_set"
+    },
+    {
+     "n": "Informed Clearly on the French case",
+     "u": "https://informedclearly.com/en/crime/66919/french-hunter-boar-shooting-jail"
+    }
+   ]
+  },
+  "tech": {
+   "concept": "Memorization in language models",
+   "story": "the Times lawsuit over Grok",
+   "oneline": "Language models mostly learn patterns, but they can also store and repeat passages from their training data word for word, especially text they saw many times.",
+   "sections": [
+    {
+     "h": "Learning versus storing",
+     "p": [
+      "A language model is trained to predict the next word across billions of pages. Most of what it absorbs is general: grammar, facts, styles, how arguments go. But nothing stops it from storing exact sequences, and for text it has seen often, exact recall is sometimes the easiest way to predict well.",
+      "In 2021 Nicholas Carlini and colleagues showed they could pull hundreds of verbatim passages out of GPT-2, including names and addresses that appeared in its training data."
+     ]
+    },
+    {
+     "h": "Why repetition matters",
+     "p": [
+      "Memorization rises sharply with how many times a passage appears. Popular news articles get copied and quoted across the web, so a model may see the same story dozens of times. Removing duplicates from training data, as Google researchers showed in 2022, cuts memorization and tends to make models better too.",
+      "AI companies also add filters that catch long verbatim output. Lawsuits, like the Times's case against OpenAI in 2023, have shown examples of near-word-for-word articles anyway."
+     ]
+    },
+    {
+     "h": "Why it matters for the lawsuits",
+     "p": [
+      "If a model only learned patterns, training looks more like reading. If it can reproduce the articles, it looks more like copying. Courts are now being asked where that line falls, and the technical answer is that it falls in different places for different texts."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Training data",
+     "d": "the text a model learns from."
+    },
+    {
+     "t": "Regurgitation",
+     "d": "a model repeating training text verbatim."
+    },
+    {
+     "t": "Deduplication",
+     "d": "removing repeated copies of the same text before training."
+    }
+   ],
+   "think": "Is a model that can recite an article but rarely does more like a library or more like a student?",
+   "further": {
+    "n": "Carlini and others, 'Extracting Training Data from Large Language Models' (2021)",
+    "u": "https://arxiv.org/abs/2012.07805",
+    "why": "The paper that put the problem on the map"
+   },
+   "sources": [
+    {
+     "n": "The 2021 paper",
+     "u": "https://arxiv.org/abs/2012.07805"
+    },
+    {
+     "n": "Informed Clearly on the lawsuit",
+     "u": "https://informedclearly.com/en/ai/66927/new-york-times-sues-spacexsi-grok-copyright"
+    }
+   ]
+  },
+  "ideas": {
+   "concept": "The idea-expression distinction",
+   "story": "the Times lawsuit over Grok",
+   "oneline": "Copyright protects how something is expressed, never the ideas or facts inside it. Anyone may use the idea; only the author controls the words.",
+   "sections": [
+    {
+     "h": "The principle",
+     "p": [
+      "In 1879, in Baker v. Selden, the US Supreme Court ruled that a man who wrote a book explaining a bookkeeping system owned the book, not the system. Others could use the method and even print their own forms.",
+      "In 1991, in Feist v. Rural, it ruled that a phone book's facts couldn't be owned at all: copyright needs some creativity, and facts have none. Canada's Supreme Court took a middle path in 2004, in CCH Canadian v. Law Society of Upper Canada, requiring 'skill and judgment', and calling fair dealing a user's right, not just a loophole."
+     ]
+    },
+    {
+     "h": "Why the line exists",
+     "p": [
+      "If ideas could be owned, knowledge would stall: no one could explain gravity without paying Newton's estate. Protecting only the expression rewards authors for their particular work while leaving the ideas free for everyone to build on.",
+      "The line is fuzzy in practice. A plot, a character or a detailed structure can be more than an idea and less than exact words, and courts have argued about the middle for a century."
+     ]
+    },
+    {
+     "h": "The AI question",
+     "p": [
+      "Training an AI on articles copies the words, at least briefly, but what the model keeps is mostly patterns and facts, the parts copyright leaves free. Publishers argue the copying itself is the harm, and that a chatbot that answers instead of linking replaces their work. Each new lawsuit is, underneath, an argument about where expression ends and idea begins."
+     ]
+    }
+   ],
+   "terms": [
+    {
+     "t": "Fair use",
+     "d": "the US doctrine allowing some unlicensed uses, judged case by case."
+    },
+    {
+     "t": "Fair dealing",
+     "d": "Canada's narrower version, tied to listed purposes like research, criticism and news."
+    },
+    {
+     "t": "Transformative use",
+     "d": "a use that adds new purpose or meaning, which weighs toward fair use."
+    }
+   ],
+   "think": "If you learned everything you know from reading other people's work, what do you owe them?",
+   "further": {
+    "n": "Wikipedia on the idea-expression distinction",
+    "u": "https://en.wikipedia.org/wiki/Idea%E2%80%93expression_distinction"
+   },
+   "sources": [
+    {
+     "n": "Wikipedia on the idea-expression distinction",
+     "u": "https://en.wikipedia.org/wiki/Idea%E2%80%93expression_distinction"
+    },
+    {
+     "n": "Wikipedia on CCH Canadian v Law Society of Upper Canada",
+     "u": "https://en.wikipedia.org/wiki/CCH_Canadian_Ltd_v_Law_Society_of_Upper_Canada"
+    }
+   ],
+   "note": "A general explanation, not legal advice."
+  }
+ },
+ "words": [
+  {
+   "w": "gulf",
+   "pos": "noun",
+   "story": "the Gulf Stream study",
+   "sense": "A large inlet of the sea, partly enclosed by land; also a wide gap, as between people or views.",
+   "ety": "From Old French golfe, from Italian golfo, from Late Latin colfus, from Greek kolpos, 'bosom, lap', and so 'a bay', the sea held in the land's lap.",
+   "hist": "The figurative sense of a deep divide comes partly from the Bible's 'great gulf fixed' between the rich man and Lazarus. The Gulf Stream is named for the Gulf of Mexico, where it was once thought to begin."
+  },
+  {
+   "w": "plagiarism",
+   "pos": "noun",
+   "story": "the Times lawsuit over Grok",
+   "sense": "Passing off someone else's words or ideas as your own.",
+   "ety": "From Latin plagiarius, 'kidnapper', from plagium, 'kidnapping'. The Roman poet Martial, in the first century, called a rival who recited his poems as his own a plagiarius, a stealer of his children.",
+   "hist": "English took up plagiary in the late 1500s and plagiarism in the 1620s. Plagiarism is an ethical idea, not a legal one: you can plagiarise something out of copyright, and copy legally without plagiarising if you credit it."
+  },
+  {
+   "w": "sentence",
+   "pos": "noun",
+   "story": "John Bolton's prison term",
+   "sense": "A punishment set by a court; also a group of words that makes a complete statement.",
+   "ety": "From Latin sententia, 'opinion, judgement, way of thinking', from sentire, 'to feel, to think'. Sense, sentiment and sentient share the same root.",
+   "hist": "Both meanings grow from 'an opinion pronounced'. A judge's sentence is the court's considered opinion; a grammatical sentence was first a complete thought, before it became a unit of grammar."
+  }
+ ]
+}
