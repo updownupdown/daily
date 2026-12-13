@@ -9,6 +9,31 @@ const loadRate = () => {
   return RATES.includes(r) ? r : 1;
 };
 
+// Resume: where reading stopped, kept only for the calendar day (Toronto time) it was saved on.
+const RESUME_KEY = 'daily.resume';
+const calDay = () => {
+  const p = Object.fromEntries(
+    new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Toronto', year: 'numeric', month: '2-digit', day: '2-digit' })
+      .formatToParts(new Date())
+      .map((x) => [x.type, x.value])
+  );
+  return `${p.year}-${p.month}-${p.day}`;
+};
+/** The saved spot, if it was saved today; anything older is dropped. */
+export function savedSpot() {
+  try {
+    const r = JSON.parse(localStorage.getItem(RESUME_KEY) || 'null');
+    if (r && r.on === calDay() && r.date) return r;
+    localStorage.removeItem(RESUME_KEY);
+  } catch {}
+  return null;
+}
+const forgetSpot = () => {
+  try {
+    localStorage.removeItem(RESUME_KEY);
+  } catch {}
+};
+
 export class Player {
   constructor(onChange) {
     this.onChange = onChange;
@@ -41,11 +66,30 @@ export class Player {
   emit() {
     this.onChange?.(this);
     this.updateSession();
+    this.saveSpot();
+  }
+
+  saveSpot() {
+    if (!this.active || !this.mode || this.loading) return;
+    if (this.finished) return forgetSpot();
+    const spot = {
+      on: calDay(),
+      date: this.date,
+      mode: this.mode,
+      idx: this.idx,
+      seg: this.segIdx,
+      t: this.mode === 'audio' && this.audio ? Math.round(this.audio.currentTime * 10) / 10 : 0,
+    };
+    try {
+      localStorage.setItem(RESUME_KEY, JSON.stringify(spot));
+    } catch {}
   }
 
   /** Start reading `day` from the first part of `tab`. `hasAudio` says whether recorded audio is listed. */
-  async start(date, day, tab, hasAudio) {
+  async start(date, day, tab, hasAudio, opts = {}) {
+    const resume = opts.resume || null; // a saved spot to open at, paused
     this.stop(true);
+    this.autoplay = !resume;
     this.date = date;
     this.day = day;
     this.loading = true;
@@ -68,17 +112,23 @@ export class Player {
       a.src = `./audio/${date}.ogg`;
       a.playbackRate = this.rate;
       const first = Math.max(0, this.parts.findIndex((p) => p.tab === tab));
-      this.idx = first;
-      const seekTo = this.parts[first]?.t || 0;
+      this.idx = resume?.mode === 'audio' ? Math.min(this.parts.length - 1, resume.idx || 0) : first;
+      const seekTo = resume?.mode === 'audio' ? resume.t || 0 : this.parts[first]?.t || 0;
       const go = () => {
         if (seekTo) a.currentTime = seekTo;
-        this.play();
+        if (resume) {
+          this.loading = false;
+          this.onTime();
+          this.emit();
+        } else this.play();
       };
       if (a.readyState >= 1) go();
       else a.addEventListener('loadedmetadata', go, { once: true });
       a.load?.();
       // Ask to play straight away too, so it counts as part of the tap on Android.
-      a.play().catch(() => {});
+      if (!resume) a.play().catch(() => {});
+    } else if (resume) {
+      this.useVoice(script, Math.min(script.length - 1, resume.mode === 'voice' ? resume.idx || 0 : from), { paused: true, seg: resume.mode === 'voice' ? resume.seg || 0 : 0 });
     } else {
       this.useVoice(script, from);
     }
@@ -120,7 +170,7 @@ export class Player {
       let from = script.findIndex((p) => p.label === label);
       if (from < 0) from = Math.max(0, script.findIndex((p) => p.tab === tab));
       a.removeAttribute('src');
-      this.useVoice(script, from);
+      this.useVoice(script, from, { paused: !this.playing && !this.autoplay });
     });
     this.audio = a;
     return a;
@@ -141,7 +191,8 @@ export class Player {
   }
 
   /* ---------- the phone's own voice ---------- */
-  useVoice(script, from) {
+  // (chime() below plays the same soft cue sounds as the recording)
+  useVoice(script, from, { paused = false, seg = 0 } = {}) {
     if (!('speechSynthesis' in window)) {
       this.error = "This browser can't read aloud.";
       this.loading = false;
@@ -153,9 +204,10 @@ export class Player {
     this.voiceSegs = script;
     this.parts = script.map((p) => ({ tab: p.tab, label: p.label }));
     this.idx = from;
-    this.segIdx = 0;
+    this.segIdx = seg;
     this.loading = false;
-    this.play();
+    if (paused) this.emit();
+    else this.play();
   }
 
   pickVoice() {
@@ -179,11 +231,18 @@ export class Player {
       this.emit();
       return this.speakNext();
     }
-    const u = new SpeechSynthesisUtterance(part.segs[this.segIdx]);
+    const seg = part.segs[this.segIdx];
+    const text = typeof seg === 'string' ? seg : seg.t;
+    const style = typeof seg === 'string' ? '' : seg.s || '';
+    if (this.segIdx === 0 && part.cue) chime(part.cue);
+    const u = new SpeechSynthesisUtterance(text);
     const v = this.pickVoice();
     if (v) u.voice = v;
     u.lang = v?.lang || 'en-CA';
-    u.rate = this.rate;
+    // Same reading styles as the recording: headings slower, sources and brackets softer and quicker.
+    const [rate, vol] = { head: [0.94, 1], src: [1.05, 0.75], aside: [1.05, 0.8] }[style] || [1, 1];
+    u.rate = this.rate * rate;
+    u.volume = vol;
     const token = (this._tok = (this._tok || 0) + 1);
     u.onend = () => {
       if (token !== this._tok) return;
@@ -201,6 +260,7 @@ export class Player {
   /* ---------- controls ---------- */
   play() {
     if (!this.active) return;
+    this.autoplay = true;
     if (this.mode === 'audio') {
       if (this.finished) {
         this.finished = false;
@@ -292,6 +352,7 @@ export class Player {
       speechSynthesis.cancel();
     }
     this.reset();
+    if (!quiet) forgetSpot(); // closing the player means done for now
     if ('mediaSession' in navigator) navigator.mediaSession.playbackState = 'none';
     if (!quiet) this.emit();
   }
@@ -349,4 +410,30 @@ export class Player {
       } catch {}
     }
   }
+}
+
+
+/** The recording's cue sounds, for the phone's voice: two soft notes for a new section, one for a story. */
+let audioCtx = null;
+function chime(kind) {
+  try {
+    audioCtx ||= new (window.AudioContext || window.webkitAudioContext)();
+    if (audioCtx.state === 'suspended') audioCtx.resume();
+    const notes = kind === 'section' ? [[0, 659.25], [0.16, 880]] : [[0, 783.99]];
+    const level = kind === 'section' ? 0.16 : 0.09;
+    const t0 = audioCtx.currentTime + 0.02;
+    for (const [at, f] of notes) {
+      for (const [mult, amp] of [[1, 1], [2, 0.18], [3, 0.06]]) {
+        const o = audioCtx.createOscillator();
+        const g = audioCtx.createGain();
+        o.frequency.value = f * mult;
+        g.gain.setValueAtTime(0, t0 + at);
+        g.gain.linearRampToValueAtTime(level * amp, t0 + at + 0.012);
+        g.gain.exponentialRampToValueAtTime(0.0001, t0 + at + 0.9);
+        o.connect(g).connect(audioCtx.destination);
+        o.start(t0 + at);
+        o.stop(t0 + at + 0.95);
+      }
+    }
+  } catch {}
 }

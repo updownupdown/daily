@@ -1,7 +1,7 @@
 import { BUILD_ID, BUILD_TIME } from './build.js';
 import * as WXM from './weather.js';
 import * as WK from './wiki.js';
-import { Player } from './player.js';
+import { Player, savedSpot } from './player.js';
 import { tabName } from './speech.js';
 
 /* ---------------- helpers ---------------- */
@@ -171,14 +171,22 @@ function setStatus(date) {
 
 /* ---------------- theme ---------------- */
 const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+/** Colour the phone's status bar. A fresh tag is swapped in, which Android picks up more reliably than an edit. */
+function setThemeColor(color) {
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.remove());
+  const m = document.createElement('meta');
+  m.name = 'theme-color';
+  m.id = 'theme-color';
+  m.content = color;
+  document.head.appendChild(m);
+}
 function applyTheme(pref) {
   const d = document.documentElement;
   pref = pref === 'light' || pref === 'dark' ? pref : 'system';
   d.dataset.theme = pref;
   const dark = pref === 'dark' || (pref === 'system' && darkQuery.matches);
   d.dataset.mode = dark ? 'dark' : 'light';
-  const meta = $('theme-color');
-  if (meta) meta.content = dark ? '#121417' : '#ffffff';
+  setThemeColor(dark ? '#121417' : '#ffffff');
   redrawWeather();
 }
 darkQuery.addEventListener?.('change', () => applyTheme(document.documentElement.dataset.theme));
@@ -579,6 +587,23 @@ function drawPlList() {
     );
 }
 const PL = new Player(() => drawPlayer());
+/** Bring back the reader where it stopped, paused, if that was earlier today. */
+async function restoreSpot() {
+  const spot = savedSpot();
+  if (!spot || PL.active || !INDEX?.days?.some((d) => d.date === spot.date)) return;
+  let day = null;
+  try {
+    day = await loadDay(spot.date);
+  } catch {
+    return;
+  }
+  if (!day || PL.active) return;
+  PL.start(spot.date, day, 'today', !!audioSecs(spot.date), { resume: spot });
+}
+/** On a new day the old spot is gone: close a paused reader so today's brief takes over. */
+function dropStaleSpot() {
+  if (PL.active && !PL.playing && !savedSpot()) PL.stop();
+}
 function mountPlayer() {
   const el = document.createElement('div');
   el.className = 'player';
@@ -691,7 +716,10 @@ function openSheet(kind, arg = '') {
     sheetOpen = kind;
     sheetArg = arg;
     document.body.classList.add('modal-open');
-    if (kind === 'archive') fillArchive();
+    if (kind === 'archive') {
+      ARCH_WEEK = '';
+      fillArchive();
+    }
     else if (kind === 'weather') fillWeather();
     else if (kind === 'wiki') fillWiki(arg);
     else fillSettings();
@@ -796,40 +824,99 @@ document.addEventListener('keydown', (e) => {
   }
 });
 
+/** Monday of the week that holds `iso`, as YYYY-MM-DD. */
+function weekOf(iso) {
+  const d = parseDate(iso);
+  d.setDate(d.getDate() - ((d.getDay() + 6) % 7));
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function addDays(iso, n) {
+  const d = parseDate(iso);
+  d.setDate(d.getDate() + n);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function weekLabel(mon) {
+  const sun = addDays(mon, 6);
+  const sameMonth = mon.slice(0, 7) === sun.slice(0, 7);
+  const a = fmt(mon, { month: 'short', day: 'numeric' });
+  const b = fmt(sun, sameMonth ? { day: 'numeric' } : { month: 'short', day: 'numeric' });
+  const yr = sun.slice(0, 4) !== todayTO().slice(0, 4) ? `, ${sun.slice(0, 4)}` : '';
+  return `${a} to ${b}${yr}`;
+}
+let ARCH_WEEK = '';
 function fillArchive() {
+  const keepQ = document.getElementById('q')?.value || '';
   const items = INDEX.days;
   const current = (rendered || '').split('/')[0];
+  const weeks = [...new Set(items.map((d) => weekOf(d.date)))]; // newest first
+  if (!ARCH_WEEK || !weeks.includes(ARCH_WEEK)) ARCH_WEEK = weekOf(current || INDEX.latest || todayTO());
+  if (!weeks.includes(ARCH_WEEK)) ARCH_WEEK = weeks[0] || '';
   $('sheet-body').innerHTML = `
-    <label class="search-box">${svg(ICON.search, 2)}<input class="search" id="q" type="search" placeholder="Search headlines, concepts and words" aria-label="Search the archive" autocomplete="off"></label>
+    <div class="weekbar" id="weekbar">
+      <button class="icon-btn" id="wk-prev" type="button" aria-label="Earlier week">${svg(ICON.prev, 2.2)}</button>
+      <div class="wk-mid"><b id="wk-label"></b><span id="wk-sub"></span></div>
+      <button class="icon-btn" id="wk-next" type="button" aria-label="Later week">${svg(ICON.next, 2.2)}</button>
+    </div>
+    <label class="search-box">${svg(ICON.search, 2)}<input class="search" id="q" type="search" placeholder="Search every week" aria-label="Search the archive" autocomplete="off"></label>
     <div id="list"></div>
     <p class="note">Days stay here for one year. ${items.length} ${items.length === 1 ? 'day' : 'days'} so far.</p>`;
-  const draw = (q) => {
-    q = q.trim().toLowerCase();
-    const hits = items.filter((d) => !q || JSON.stringify(d).toLowerCase().includes(q));
-    let out = '';
-    let month = '';
-    for (const d of hits) {
-      const m = fmt(d.date, { month: 'long', year: 'numeric' });
-      if (m !== month) {
-        if (month) out += '</ul>';
-        out += `<h2 class="month">${esc(m)}</h2><ul class="days">`;
-        month = m;
-      }
-      const chips = [
-        d.mind && `<span class="chip" data-k="mind">${esc(d.mind)}</span>`,
-        d.tech && `<span class="chip" data-k="tech">${esc(d.tech)}</span>`,
-        d.ideas && `<span class="chip" data-k="ideas">${esc(d.ideas)}</span>`,
-        ...(d.words || []).map((w) => `<span class="chip" data-k="words">${esc(w)}</span>`),
-      ].filter(Boolean);
-      out += `<li><a href="${dayHref(d.date)}"${d.date === current ? ' aria-current="page"' : ''}><span class="d"><b>${esc(fmt(d.date, { day: 'numeric' }))}</b>${esc(
-        fmt(d.date, { weekday: 'short' })
-      )}</span><span><span class="t">${esc(d.top || 'The brief')}</span>${chips.length ? `<span class="chips">${chips.join('')}</span>` : ''}</span></a></li>`;
-    }
-    if (month) out += '</ul>';
-    $('list').innerHTML = out || `<p class="empty">Nothing matches.</p>`;
+  const row = (d) => {
+    const chips = [
+      d.mind && `<span class="chip" data-k="mind">${esc(d.mind)}</span>`,
+      d.tech && `<span class="chip" data-k="tech">${esc(d.tech)}</span>`,
+      d.ideas && `<span class="chip" data-k="ideas">${esc(d.ideas)}</span>`,
+      ...(d.words || []).map((w) => `<span class="chip" data-k="words">${esc(w)}</span>`),
+    ].filter(Boolean);
+    return `<li><a href="${dayHref(d.date)}"${d.date === current ? ' aria-current="page"' : ''}><span class="d"><b>${esc(fmt(d.date, { day: 'numeric' }))}</b>${esc(
+      fmt(d.date, { weekday: 'short' })
+    )}</span><span><span class="t">${esc(d.top || 'The brief')}</span>${chips.length ? `<span class="chips">${chips.join('')}</span>` : ''}</span></a></li>`;
   };
-  draw('');
-  $('q').addEventListener('input', (e) => draw(e.target.value));
+  const draw = () => {
+    const q = $('q').value.trim().toLowerCase();
+    const bar = $('weekbar');
+    bar.classList.toggle('off', !!q);
+    if (q) {
+      // A search looks through every week and groups what it finds by week.
+      const hits = items.filter((d) => JSON.stringify(d).toLowerCase().includes(q));
+      let out = '';
+      let wk = '';
+      for (const d of hits) {
+        const w = weekOf(d.date);
+        if (w !== wk) {
+          if (wk) out += '</ul>';
+          out += `<h2 class="month">${esc(weekLabel(w))}</h2><ul class="days">`;
+          wk = w;
+        }
+        out += row(d);
+      }
+      if (wk) out += '</ul>';
+      $('list').innerHTML = out || `<p class="empty">Nothing matches.</p>`;
+      $('wk-sub').textContent = `${hits.length} ${hits.length === 1 ? 'day matches' : 'days match'}`;
+      return;
+    }
+    const i = weeks.indexOf(ARCH_WEEK);
+    const thisWeek = weekOf(todayTO());
+    $('wk-label').textContent = weekLabel(ARCH_WEEK);
+    const n = items.filter((d) => weekOf(d.date) === ARCH_WEEK).length;
+    $('wk-sub').textContent = `${ARCH_WEEK === thisWeek ? 'This week' : ARCH_WEEK === addDays(thisWeek, -7) ? 'Last week' : 'Week'} · ${n} ${n === 1 ? 'day' : 'days'}`;
+    $('wk-prev').disabled = i < 0 || i >= weeks.length - 1;
+    $('wk-next').disabled = i <= 0;
+    const days = items.filter((d) => weekOf(d.date) === ARCH_WEEK);
+    $('list').innerHTML = days.length ? `<ul class="days">${days.map(row).join('')}</ul>` : `<p class="empty">No briefs this week.</p>`;
+  };
+  const go = (step) => {
+    const i = weeks.indexOf(ARCH_WEEK);
+    const j = i + step;
+    if (j < 0 || j >= weeks.length) return;
+    ARCH_WEEK = weeks[j];
+    draw();
+    $('sheet-body').scrollTop = 0;
+  };
+  $('wk-prev').addEventListener('click', () => go(1));
+  $('wk-next').addEventListener('click', () => go(-1));
+  $('q').value = keepQ;
+  $('q').addEventListener('input', draw);
+  draw();
 }
 
 function buildLabel() {
@@ -1206,14 +1293,18 @@ async function start() {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
   fullCheck({ launch: true });
+  restoreSpot();
 
   // Phones keep the app asleep in memory overnight, so look again whenever it comes back,
   // and every few minutes while it stays open.
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible' && Date.now() - LAST_CHECK > 20 * 1000) fullCheck();
+    if (document.visibilityState !== 'visible') return;
+    dropStaleSpot();
+    if (Date.now() - LAST_CHECK > 20 * 1000) fullCheck();
   });
   addEventListener('online', () => fullCheck());
   setInterval(() => {
+    dropStaleSpot();
     if (document.visibilityState === 'visible') fullCheck();
   }, RECHECK_MS);
 }

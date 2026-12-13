@@ -2,7 +2,7 @@
 // player's chapter list) and by scripts/speech.mjs, which feeds the same script to the
 // voice model that makes each day's audio. No DOM here, so Node can import it.
 
-export const SPEECH_VERSION = 1; // bump when the script's shape or wording rules change, so audio is remade
+export const SPEECH_VERSION = 2; // bump when the script's shape or wording rules change (audio is remade from AUDIO_REMAKE_FROM on)
 export const TAB_ORDER = ['today', 'deep', 'mind', 'words', 'tech', 'ideas'];
 const TAB_NAME = { today: 'Today', deep: 'Deep dive', mind: 'Mind', words: 'Words', tech: 'Tech', ideas: 'Ideas' };
 export const tabName = (t) => TAB_NAME[t] || t;
@@ -53,30 +53,77 @@ export function spokenDate(iso) {
 }
 
 /**
+ * Splits text at its parentheses and brackets so they can be read as an aside: a touch quieter
+ * and quicker, with short breaths around them. Short ones (one or two words, like "(WHO)") just
+ * become commas. Returns [{ t, s, tight }] where s is the style and tight means "no full pause before".
+ */
+function withAsides(text, style) {
+  const out = [];
+  const re = /\s*[(\[]([^()\[\]]{1,240})[)\]]\s*/g;
+  let last = 0;
+  let m;
+  const push = (t, s, tight) => {
+    t = t.trim().replace(/^[,;:]\s*/, '');
+    if (t) out.push({ t, s, tight });
+  };
+  while ((m = re.exec(text))) {
+    const inner = m[1].trim();
+    const before = text.slice(last, m.index);
+    const words = inner.split(/\s+/).length;
+    if (words <= 2) {
+      // Keep it in the flow, set off by commas.
+      const after = text.slice(m.index + m[0].length);
+      const tail = /^[.,;:!?]/.test(after) ? '' : ',';
+      text = `${before}, ${inner}${tail} ${after}`;
+      re.lastIndex = before.length + inner.length + 3;
+      continue;
+    }
+    push(/[.,;:!?]$/.test(before.trim()) || !before.trim() ? before : `${before},`, style, out.length > 0);
+    const rest = text.slice(m.index + m[0].length);
+    push(/[.!?]$/.test(inner) ? inner : `${inner}${/^\s*[.!?]/.test(rest) ? '' : ','}`, 'aside', out.length > 0);
+    last = m.index + m[0].length;
+  }
+  push(text.slice(last), style, out.length > 0);
+  return out.map((x) => ({ ...x, t: x.t.replace(/\s+([,.;:!?])/g, '$1').replace(/,,+/g, ',').replace(/^[,.]\s*/, '') })).filter((x) => /\w/.test(x.t));
+}
+
+/**
  * The day as a list of parts, each a place the player can jump to.
- * part = { tab, label, segs: [text, ...] } ; segs are read with short pauses between them.
+ * part = { tab, label, cue, segs: [{ t, s, tight }] }
+ *   cue: 'section' before the first part of a section, 'item' before each news story
+ *   s:   '' plain, 'head' a heading (a little slower, more room after), 'src' where a story is
+ *        from (a little quieter), 'aside' words in brackets (quieter and quicker)
  */
 export function buildScript(day) {
   const parts = [];
-  const add = (tab, label, segs) => {
-    const clean = segs.map(speakable).filter(Boolean);
-    if (clean.length) parts.push({ tab, label: String(label || tabName(tab)), segs: clean });
+  const H = (t) => ({ t, s: 'head' });
+  const SRC = (t) => ({ t, s: 'src' });
+  const add = (tab, label, segs, cue = '') => {
+    const clean = [];
+    for (const seg of segs) {
+      const o = typeof seg === 'string' ? { t: seg, s: '' } : seg;
+      const text = speakable(o.t);
+      if (!text) continue;
+      const pieces = o.s === 'src' ? [{ t: text, s: 'src' }] : withAsides(text, o.s);
+      pieces.forEach((p, i) => clean.push({ t: p.t, s: p.s, ...(i && p.tight ? { tight: true } : {}) }));
+    }
+    if (clean.length) parts.push({ tab, label: String(label || tabName(tab)), cue, segs: clean });
   };
   const has = { deep: !!day.deep, mind: !!day.learn?.mind, tech: !!day.learn?.tech, ideas: !!day.learn?.ideas, words: day.words?.length > 0 };
 
   // Today
-  add('today', 'Daily', [`Daily, for ${spokenDate(day.date)}.`, day.intro || '']);
+  add('today', 'Daily', [H(`Daily, for ${spokenDate(day.date)}.`), day.intro || '']);
   for (const s of day.stories || []) {
     const src = sourceName(s.src);
-    add('today', s.title, [s.title, src ? `From ${src}.` : '', s.why]);
+    add('today', s.title, [H(s.title), src ? SRC(`From ${src}.`) : '', s.why], 'item');
   }
 
   // Deep dive
   if (has.deep) {
     const d = day.deep;
-    add('deep', d.title, ['The deep dive.', d.title, d.lede]);
-    for (const sec of d.sections || []) add('deep', sec.h, [sec.h, ...(sec.p || [])]);
-    if (d.watch?.length) add('deep', 'What to watch', ['What to watch.', ...d.watch]);
+    add('deep', d.title, [H('Deep dive section.'), H(d.title), d.lede], 'section');
+    for (const sec of d.sections || []) add('deep', sec.h, [H(sec.h), ...(sec.p || [])]);
+    if (d.watch?.length) add('deep', 'What to watch', [H('What to watch.'), ...d.watch]);
     if (d.read) add('deep', 'How to read it', [d.read]);
   }
 
@@ -85,21 +132,24 @@ export function buildScript(day) {
     if (!has[tab]) continue;
     if (tab === 'words') {
       day.words.forEach((w, i) => {
-        add('words', w.w, [i === 0 ? 'Words from the news.' : '', `${w.w}, ${w.pos}.`, w.sense, w.ety ? `Origin. ${w.ety}` : '', w.hist ? `History. ${w.hist}` : '']);
+        add('words', w.w, [i === 0 ? H('Words section.') : '', H(`${w.w}, ${w.pos}.`), w.sense, w.ety ? `Origin. ${w.ety}` : '', w.hist ? `History. ${w.hist}` : ''], i === 0 ? 'section' : 'item');
       });
       continue;
     }
     const l = day.learn[tab];
-    add(tab, l.concept, [`${tabName(tab)}.`, l.concept, l.oneline || '']);
-    if (l.facts?.length) add(tab, l.factsTitle || 'Key facts', [l.factsTitle || 'Key facts.', ...l.facts.map((f) => `${f.k}: ${f.v}`)]);
-    for (const sec of l.sections || []) add(tab, sec.h, [sec.h, ...(sec.p || [])]);
-    if (l.terms?.length) add(tab, 'Terms', ['Terms.', ...l.terms.map((t) => `${t.t}. ${t.d}`)]);
-    if (l.think) add(tab, 'A question to sit with', ['A question to sit with.', l.think]);
+    add(tab, l.concept, [H(`${tabName(tab)} section.`), H(l.concept), l.oneline || ''], 'section');
+    if (l.facts?.length) add(tab, l.factsTitle || 'Key facts', [H(l.factsTitle || 'Key facts.'), ...l.facts.map((f) => `${f.k}: ${f.v}`)]);
+    for (const sec of l.sections || []) add(tab, sec.h, [H(sec.h), ...(sec.p || [])]);
+    if (l.terms?.length) add(tab, 'Terms', [H('Terms.'), ...l.terms.map((t) => `${t.t}. ${t.d}`)]);
+    if (l.think) add(tab, 'A question to sit with', [H('A question to sit with.'), l.think]);
   }
 
-  add(parts.at(-1)?.tab || 'today', 'The end', ["That's Daily for today."]);
+  add(parts.at(-1)?.tab || 'today', 'The end', ["That's Daily for today."], 'section');
   return parts;
 }
 
+/** Recorded audio made before this date keeps its old reading; from this date on it's remade when the script changes. */
+export const AUDIO_REMAKE_FROM = '2026-12-13';
+
 /** Pauses, in seconds, used when the audio is made (the phone's voice uses its own). */
-export const PAUSE = { seg: 0.4, part: 0.9, tab: 1.4 };
+export const PAUSE = { seg: 0.4, tight: 0.14, head: 0.55, part: 0.9, tab: 1.4 };

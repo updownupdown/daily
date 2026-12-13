@@ -57,8 +57,8 @@ export function tcol(v) {
 }
 // Background behind each hour, by what the sky is doing. Night is a darker band on top.
 const BG = {
-  light: { sun: '#fcefc4', part: '#e6eef8', cloud: '#e3e5e9', fog: '#ebe8e0', drizzle: '#d9e5f4', rain: '#cfdff6', snow: '#e6e5f8', storm: '#e1d6f2' },
-  dark: { sun: '#3b3220', part: '#22303e', cloud: '#2a2d32', fog: '#33312b', drizzle: '#20304a', rain: '#1c2f52', snow: '#2e2d47', storm: '#33284c' },
+  light: { sun: '#fdf6df', part: '#f1f6fb', cloud: '#f0f1f3', fog: '#f4f2ee', drizzle: '#eaf1f9', rain: '#e5edfa', snow: '#f1f1fb', storm: '#eee8f8' },
+  dark: { sun: '#2d2921', part: '#1f2831', cloud: '#23262b', fog: '#282827', drizzle: '#1e2838', rain: '#1c273c', snow: '#252636', storm: '#282439' },
 };
 export const LEGEND = [['sun', 'Sunny'], ['part', 'Mixed'], ['cloud', 'Cloudy'], ['rain', 'Rain'], ['snow', 'Snow'], ['night', 'Night']];
 const NIGHT = { light: 'rgba(22, 32, 66, 0.26)', dark: 'rgba(0, 0, 0, 0.5)' };
@@ -351,10 +351,10 @@ export function lanesSvg(m, w, { big = false } = {}) {
   const rH = 15 * s;
   const wY = rTop + rH + 13 * s;
   const plotBot = wY + 11 * s;
-  const labY = plotBot + 15.5;
-  const h = labY + 4;
+  const labY = plotBot + 16.5;
+  const h = labY + 5;
   const ty = (v) => tTop + ((hi - v) / (hi - lo)) * (tBot - tTop);
-  const fs = big ? 13.5 : 12.5;
+  const fs = big ? 14.5 : 13.5;
   const bg = BG[th];
   let out = `<svg class="lanes" width="${w}" height="${h.toFixed(0)}" viewBox="0 0 ${w} ${h.toFixed(0)}" aria-hidden="true"><defs>
     <linearGradient id="${id}t" x1="0" x2="1">${hrs.map((x, i) => `<stop offset="${((i + 0.5) / n).toFixed(3)}" stop-color="${tcol(x.temp)}"/>`).join('')}</linearGradient>
@@ -427,15 +427,16 @@ export function lanesSvg(m, w, { big = false } = {}) {
   const sunX = suns.map((e) => e.x * cw);
   timeLabels(m, cw).forEach(([k, l]) => {
     const x = k * cw;
-    if (k && sunX.some((sx) => Math.abs(sx - x) < 50)) return;
+    if (k && sunX.some((sx) => Math.abs(sx - x) < 56)) return;
+    if (k && x < 62) return; // too close to the Now label
     out += `<text class="wt-mute-t" x="${k ? x.toFixed(1) : 0}" y="${labY.toFixed(1)}" font-size="${fs}" text-anchor="${k ? 'middle' : 'start'}">${esc(l)}</text>`;
   });
   suns.forEach((e) => {
     const x = e.x * cw;
     if (x < 30) return;
     const tx = `${clock12(e.t, { short: true })}`;
-    const anchorEnd = x > w - 46;
-    out += `<g style="color:${SUNLINE[th]}">${wxIn(e.k === 'rise' ? 'sunrise' : 'sunset', anchorEnd ? x - 46 : x - 24, labY - 4.5, 14, 1.9)}</g><text class="wt-sun" x="${(anchorEnd ? x - 37 : x - 15).toFixed(1)}" y="${labY.toFixed(1)}" font-size="${fs}" fill="${SUNLINE[th]}">${esc(tx)}</text>`;
+    const anchorEnd = x > w - 50;
+    out += `<g style="color:${SUNLINE[th]}">${wxIn(e.k === 'rise' ? 'sunrise' : 'sunset', anchorEnd ? x - 50 : x - 25, labY - 5, 15, 1.9)}</g><text class="wt-sun" x="${(anchorEnd ? x - 40 : x - 15).toFixed(1)}" y="${labY.toFixed(1)}" font-size="${fs}" fill="${SUNLINE[th]}">${esc(tx)}</text>`;
   });
   return out + '</svg>';
 }
