@@ -186,7 +186,7 @@ function applyTheme(pref) {
   d.dataset.theme = pref;
   const dark = pref === 'dark' || (pref === 'system' && darkQuery.matches);
   d.dataset.mode = dark ? 'dark' : 'light';
-  setThemeColor(dark ? '#121417' : '#ffffff');
+  setThemeColor(dark ? '#121417' : '#f2f3f5');
   redrawWeather();
 }
 darkQuery.addEventListener?.('change', () => applyTheme(document.documentElement.dataset.theme));

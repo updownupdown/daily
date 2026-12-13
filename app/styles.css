@@ -21,15 +21,15 @@
 
 :root {
   color-scheme: light;
-  --bg: #ffffff;
+  --bg: #f2f3f5;
   --card: #ffffff;
-  --bar: #ffffff;
+  --bar: #fbfbfc;
   --ink: #1b1d21;
-  --mute: #5b6169;
+  --mute: #596069;
   --faint: #8a8f97;
-  --rule: #e5e7eb;
+  --rule: #e0e3e8;
   --rule-strong: #1b1d21;
-  --chip: #f2f3f5;
+  --chip: #e6e8ec;
   --accent: #1d4ed8;
   --ok: #2f7d4f;
   --warn: #b45309;
