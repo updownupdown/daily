@@ -708,7 +708,15 @@ function slotWidth(el) {
 function drawBar() {
   const slot = $('wx-slot');
   if (!slot || !WX_LAST) return;
+  const was = slot.querySelector('.wx-scroll')?.scrollLeft || 0;
   slot.innerHTML = WXM.barHtml(WX_LAST, slotWidth(slot)) + askLine();
+  const sc = slot.querySelector('.wx-scroll');
+  if (sc) {
+    const hint = () => sc.classList.toggle('more', sc.scrollLeft + sc.clientWidth < sc.scrollWidth - 4);
+    sc.scrollLeft = was;
+    sc.addEventListener('scroll', hint, { passive: true });
+    hint();
+  }
   wireAsk(slot);
 }
 function askLine() {

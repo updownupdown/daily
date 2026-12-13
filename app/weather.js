@@ -27,6 +27,7 @@ const WX = {
   drop: '<path d="M12 3.2s6 6.4 6 10.8a6 6 0 0 1-12 0c0-4.4 6-10.8 6-10.8z"/>',
   flake: '<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/><path d="M9.6 4.6 12 6l2.4-1.4M9.6 19.4 12 18l2.4 1.4"/>',
   sunrise: '<path d="M3.5 18.5h17M7 15a5 5 0 0 1 10 0"/><path d="M12 3.5v5M9.6 6 12 3.5 14.4 6"/><path d="M4.6 11.2l1.2 1M19.4 11.2l-1.2 1"/>',
+  sunset: '<path d="M3.5 18.5h17M7 15a5 5 0 0 1 10 0"/><path d="M12 3.5v5M9.6 6 12 8.5 14.4 6"/><path d="M4.6 11.2l1.2 1M19.4 11.2l-1.2 1"/>',
   bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.7.6 1.1 1.4 1.1 2.2h5c0-.8.4-1.6 1.1-2.2A6 6 0 0 0 12 3z"/>',
   pin: '<path d="M12 21s-6.5-6.1-6.5-11a6.5 6.5 0 0 1 13 0c0 4.9-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
   humid: '<path d="M12 3.2s6 6.4 6 10.8a6 6 0 0 1-12 0c0-4.4 6-10.8 6-10.8z"/><path d="M9.5 15.5a2.6 2.6 0 0 0 2.5 2"/>',
@@ -60,7 +61,8 @@ const BG = {
   dark: { sun: '#3b3220', part: '#22303e', cloud: '#2a2d32', fog: '#33312b', drizzle: '#20304a', rain: '#1c2f52', snow: '#2e2d47', storm: '#33284c' },
 };
 export const LEGEND = [['sun', 'Sunny'], ['part', 'Mixed'], ['cloud', 'Cloudy'], ['rain', 'Rain'], ['snow', 'Snow'], ['night', 'Night']];
-const NIGHT = { light: 'rgba(22, 32, 66, 0.14)', dark: 'rgba(0, 0, 0, 0.34)' };
+const NIGHT = { light: 'rgba(22, 32, 66, 0.26)', dark: 'rgba(0, 0, 0, 0.5)' };
+const SUNLINE = { light: '#d08a17', dark: '#f2b94b' };
 const PRC = { light: '#3f78d6', dark: '#8db2f2' };
 const mode = () => (document.documentElement.dataset.mode === 'dark' ? 'dark' : 'light');
 
@@ -288,13 +290,45 @@ function windArrow(x, y, from, size, sw = 1.6) {
   const r = (from + 180) % 360; // points where the wind blows to
   return `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r})"><path d="M0 ${size / 2} V${-size / 2} M${-size * 0.32} ${-size * 0.16} L0 ${-size / 2} L${size * 0.32} ${-size * 0.16}" fill="none" stroke="currentColor" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round"/></g>`;
 }
+const hoursBetween = (a, b) => (Date.parse(b + 'Z') - Date.parse(a + 'Z')) / 3.6e6;
+/** Sunrise and sunset inside the chart's window, as hours from its start. */
+function sunEvents(m) {
+  const t0 = m.hrs[0].t;
+  const n = m.hrs.length;
+  const ev = [];
+  for (const d of m.days) {
+    for (const [k, t] of [['rise', d.rise], ['set', d.set]]) {
+      if (!t) continue;
+      const x = hoursBetween(t0, t);
+      if (x > 0 && x < n) ev.push({ k, x, t });
+    }
+  }
+  return ev.sort((a, b) => a.x - b.x);
+}
+/** Stretches of night inside the window, from the real sunset and sunrise times. */
+function nightSpans(m) {
+  const n = m.hrs.length;
+  const ev = sunEvents(m);
+  const spans = [];
+  let from = m.hrs[0].day ? null : 0;
+  for (const e of ev) {
+    if (e.k === 'set') from = e.x;
+    else if (from !== null) {
+      spans.push([from, e.x]);
+      from = null;
+    } else spans.push([0, e.x]);
+  }
+  if (from !== null) spans.push([from, n]);
+  return spans;
+}
 function timeLabels(m, cw) {
   const out = [[0, 'Now']];
   m.hrs.forEach((h, i) => {
     if (!i) return;
     const hh = hourOf(h.t);
-    if (hh % 6 || i * cw < 46) return;
-    out.push([i, hh === 0 ? dayName(h.t) : hh === 12 ? 'Noon' : hh === 6 ? '6 AM' : '6 PM']);
+    const step = cw * 3 >= 56 ? 3 : 6;
+    if (hh % step || i * cw < 46) return;
+    out.push([i, hh === 0 ? dayName(h.t) : hh === 12 ? 'Noon' : `${hh % 12} ${hh < 12 ? 'AM' : 'PM'}`]);
   });
   return out;
 }
@@ -327,18 +361,21 @@ export function lanesSvg(m, w, { big = false } = {}) {
     <linearGradient id="${id}b" x1="0" x2="1">${hrs.map((x, i) => `<stop offset="${((i + 0.5) / n).toFixed(3)}" stop-color="${bg[bgKind(x.k)]}"/>`).join('')}</linearGradient>
     <clipPath id="${id}c"><rect x="0" y="0" width="${w}" height="${plotBot.toFixed(1)}" rx="10"/></clipPath>
   </defs><g clip-path="url(#${id}c)"><rect x="0" y="0" width="${w}" height="${plotBot.toFixed(1)}" fill="url(#${id}b)"/>`;
-  // Night: one darker band per stretch of dark hours, with soft edges at dusk and dawn.
-  let i = 0;
-  while (i < n) {
-    if (hrs[i].day) {
-      i++;
-      continue;
-    }
-    let j = i;
-    while (j < n && !hrs[j].day) j++;
-    out += `<rect x="${(i * cw).toFixed(1)}" y="0" width="${((j - i) * cw).toFixed(1)}" height="${plotBot.toFixed(1)}" fill="${NIGHT[th]}"/>`;
-    i = j;
-  }
+  // Night: a darker band from sunset to sunrise, fading in over the half hour around each.
+  const fade = 0.5 * cw;
+  nightSpans(m).forEach(([a, b], k) => {
+    const x0 = a * cw;
+    const x1 = b * cw;
+    const l = a > 0 ? fade : 0;
+    const r = b < n ? fade : 0;
+    out += `<linearGradient id="${id}n${k}" gradientUnits="userSpaceOnUse" x1="${(x0 - l).toFixed(1)}" x2="${(x1 + r).toFixed(1)}"><stop offset="0" stop-color="${NIGHT[th]}" stop-opacity="${l ? 0 : 1}"/><stop offset="${(2 * l / (x1 - x0 + l + r)).toFixed(3)}" stop-color="${NIGHT[th]}"/><stop offset="${(1 - 2 * r / (x1 - x0 + l + r)).toFixed(3)}" stop-color="${NIGHT[th]}"/><stop offset="1" stop-color="${NIGHT[th]}" stop-opacity="${r ? 0 : 1}"/></linearGradient>`;
+    out += `<rect x="${(x0 - l).toFixed(1)}" y="0" width="${(x1 - x0 + l + r).toFixed(1)}" height="${plotBot.toFixed(1)}" fill="url(#${id}n${k})"/>`;
+  });
+  // sunrise and sunset lines
+  const suns = sunEvents(m);
+  suns.forEach((e) => {
+    out += `<line x1="${(e.x * cw).toFixed(1)}" x2="${(e.x * cw).toFixed(1)}" y1="0" y2="${plotBot.toFixed(1)}" stroke="${SUNLINE[th]}" stroke-width="1.5" opacity="0.9"/>`;
+  });
   out += '</g>';
   // conditions every 3 hours
   for (let k = 0; k < n; k += 3) out += wxIn(hrs[k].k, (k + 1.5) * cw, iconY, 17 * s, 1.9);
@@ -387,8 +424,18 @@ export function lanesSvg(m, w, { big = false } = {}) {
     const x = (k + 0.5) * cw;
     out += `<g class="wt-mute">${windArrow(x - 8, wY - 1, hrs[k].dir, 10 * s, 1.6)}</g><text class="wt-mute-t" x="${(x + 1).toFixed(1)}" y="${(wY + 3).toFixed(1)}" font-size="${fs}">${Math.round(hrs[k].wind)}</text>`;
   }
+  const sunX = suns.map((e) => e.x * cw);
   timeLabels(m, cw).forEach(([k, l]) => {
-    out += `<text class="wt-mute-t" x="${k ? (k * cw).toFixed(1) : 0}" y="${labY.toFixed(1)}" font-size="${fs}" text-anchor="${k ? 'middle' : 'start'}">${esc(l)}</text>`;
+    const x = k * cw;
+    if (k && sunX.some((sx) => Math.abs(sx - x) < 44)) return;
+    out += `<text class="wt-mute-t" x="${k ? x.toFixed(1) : 0}" y="${labY.toFixed(1)}" font-size="${fs}" text-anchor="${k ? 'middle' : 'start'}">${esc(l)}</text>`;
+  });
+  suns.forEach((e) => {
+    const x = e.x * cw;
+    if (x < 30) return;
+    const tx = `${clock12(e.t, { short: true })}`;
+    const anchorEnd = x > w - 40;
+    out += `<g style="color:${SUNLINE[th]}">${wxIn(e.k === 'rise' ? 'sunrise' : 'sunset', anchorEnd ? x - 40 : x - 22, labY - 4, 13, 1.9)}</g><text class="wt-sun" x="${(anchorEnd ? x - 32 : x - 14).toFixed(1)}" y="${labY.toFixed(1)}" font-size="${fs}" fill="${SUNLINE[th]}">${esc(tx)}</text>`;
   });
   return out + '</svg>';
 }
@@ -399,7 +446,7 @@ export function barHtml(m, w) {
   const label = `Weather in ${m.loc.name}: ${deg(m.cur.temp)}, ${words(m.cur.code)}, high ${deg(t.hi)}, low ${deg(t.lo)}. Opens the forecast.`;
   return `<a class="wxbar" href="#/weather" aria-label="${esc(label)}">
     <span class="wx-top">${wxIcon(m.cur.k, 22, 2)}<span class="wx-now" style="color:${tcol(m.cur.temp)}">${deg(m.cur.temp)}</span><span class="wx-cond">${esc(words(m.cur.code))}</span><span class="wx-hl">${deg(t.hi)} / ${deg(t.lo)}</span></span>
-    ${lanesSvg(m, w)}
+    <span class="wx-scroll" data-noswipe>${lanesSvg(m, w * 2)}</span>
   </a>`;
 }
 

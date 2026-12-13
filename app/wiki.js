@@ -56,7 +56,7 @@ export function linkTerms(root, list) {
       b.className = 'wk';
       b.dataset.wiki = item.w;
       b.setAttribute('aria-label', `${rest.nodeValue}, open the Wikipedia article`);
-      b.innerHTML = `${esc(rest.nodeValue)}<span class="wk-w" aria-hidden="true">W</span>`;
+      b.textContent = rest.nodeValue;
       rest.replaceWith(b);
       made++;
       node = after;
@@ -131,21 +131,41 @@ export async function article(title) {
   return job;
 }
 
-/** The panel body for an article. */
+/** The panel body: Wikipedia's own summary set apart at the top, then each section as an accordion. */
 export function articleHtml(a) {
-  const first = a.sections[0] && !a.sections[0].h ? a.sections[0] : null;
-  const rest = first ? a.sections.slice(1) : a.sections;
-  const lead = first ? first.p : a.lead ? [a.lead] : [];
-  const body = rest
-    .filter((s) => s.p.length || rest.some((t) => t.level > s.level))
-    .map((s) => `<h${Math.min(s.level + 1, 4)} class="wk-h">${esc(s.h)}</h${Math.min(s.level + 1, 4)}>${s.p.map((p) => `<p>${esc(p)}</p>`).join('')}`)
+  const P = (arr) => arr.map((p) => `<p>${esc(p)}</p>`).join('');
+  const squash = (t) => t.replace(/\s+/g, ' ').trim();
+  const leadSec = a.sections[0] && !a.sections[0].h ? a.sections[0] : null;
+  const leadParas = leadSec ? leadSec.p : [];
+  const summary = a.lead ? [a.lead] : leadParas.slice(0, 1);
+  const sumText = squash(summary.join(' '));
+  const moreLead = leadParas.filter((p) => !sumText.includes(squash(p)));
+
+  // group the rest by top-level section, keeping subsections inside
+  const groups = [];
+  if (moreLead.length) groups.push({ h: 'Introduction', body: P(moreLead) });
+  let g = null;
+  for (const sec of leadSec ? a.sections.slice(1) : a.sections) {
+    if (sec.level <= 2 || !g) {
+      g = { h: sec.h, body: P(sec.p) };
+      groups.push(g);
+    } else {
+      g.body += `<h4 class="wk-sub">${esc(sec.h)}</h4>${P(sec.p)}`;
+    }
+  }
+  const acc = groups
+    .filter((x) => x.body)
+    .map((x) => `<details class="wk-acc"><summary>${esc(x.h)}</summary><div class="prose">${x.body}</div></details>`)
     .join('');
   return `
     <article class="wk-art">
-      ${a.thumb ? `<img class="wk-thumb" src="${esc(a.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
-      ${a.desc ? `<p class="wk-desc">${esc(a.desc)}</p>` : ''}
-      <div class="wk-lead prose">${lead.map((p) => `<p>${esc(p)}</p>`).join('')}</div>
-      ${body ? `<div class="wk-body prose">${body}</div>` : ''}
+      <section class="wk-sum prose" aria-label="Summary">
+        ${a.thumb ? `<img class="wk-thumb" src="${esc(a.thumb)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
+        <span class="wk-k">Summary</span>
+        ${a.desc ? `<p class="wk-desc">${esc(a.desc)}</p>` : ''}
+        ${P(summary)}
+      </section>
+      ${acc}
       <p class="wk-credit">From Wikipedia, the free encyclopedia, under CC BY-SA 4.0. <a href="${esc(a.url)}" target="_blank" rel="noopener">Open on Wikipedia</a></p>
     </article>`;
 }
