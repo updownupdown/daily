@@ -607,11 +607,17 @@ async function reloadToUpdate() {
  * On launch a new app version reloads at once (once per version, so it can never loop).
  * Later, while reading, it asks first with a small notice.
  */
+// Changes whenever a day is added, removed or republished, not only when the newest day changes.
+function indexSig() {
+  return INDEX.days.map((d) => d.date + (d.published || '')).join('|');
+}
+
 async function fullCheck({ launch = false, fromSettings = false } = {}) {
   CHECKING = true;
   const r = route();
   if (r.view === 'day' || rendered) setStatus((rendered || '').split('/')[0] || INDEX.latest);
   const before = INDEX.latest;
+  const sigBefore = indexSig();
   const [app] = await Promise.all([appState(), loadIndex()]);
   CHECKING = false;
 
@@ -648,7 +654,7 @@ async function fullCheck({ launch = false, fromSettings = false } = {}) {
   } else if (viewing) {
     setDayNav(viewing);
   }
-  if (sheetOpen === 'archive' && INDEX.latest !== before) fillArchive();
+  if (sheetOpen === 'archive' && indexSig() !== sigBefore) fillArchive();
   return { app: app.state };
 }
 
