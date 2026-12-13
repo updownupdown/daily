@@ -9,7 +9,7 @@ A calm daily news brief, built as an installable web app.
 
 Live at https://updownupdown.github.io/daily/
 
-New days are published by adding one file to `days/`. See [docs/FORMAT.md](docs/FORMAT.md).
+A new day is published each morning by 5 AM Toronto time, by adding one file to `days/`. The app checks for it, and for a newer app version, each time it opens. See [docs/FORMAT.md](docs/FORMAT.md).
 
 ## Local preview
 

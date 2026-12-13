@@ -1,11 +1,11 @@
 <!doctype html>
-<html lang="en" data-size="medium">
+<html lang="en" data-size="medium" data-theme="system" data-mode="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Daily</title>
 <meta name="description" content="A calm daily news brief with a deep dive and short lessons on the mind, words, technology and ideas.">
-<meta name="theme-color" content="#fbfaf7">
+<meta name="theme-color" content="#fbfaf7" id="theme-color">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Daily">
@@ -16,28 +16,42 @@
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <link rel="preload" href="./fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./app/styles.css">
-<script>try{var s=localStorage.getItem('daily.size');if(s)document.documentElement.dataset.size=s}catch(e){}</script>
+<script>
+(function () {
+  var d = document.documentElement, s, t;
+  try { s = localStorage.getItem('daily.size'); t = localStorage.getItem('daily.theme'); } catch (e) {}
+  if (s) d.dataset.size = s;
+  t = t === 'light' || t === 'dark' ? t : 'system';
+  d.dataset.theme = t;
+  var dark = t === 'dark' || (t === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+  d.dataset.mode = dark ? 'dark' : 'light';
+  var m = document.getElementById('theme-color');
+  if (m) m.content = dark ? '#121417' : '#fbfaf7';
+})();
+</script>
 </head>
 <body>
 <header class="top">
   <div class="wrap">
     <div class="bar">
-      <a class="brand" href="#/" aria-label="Daily, today">
-        <svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#0f2744"/><path d="M146 300a110 110 0 0 1 220 0z" fill="#f4c46a"/><rect x="104" y="318" width="304" height="20" rx="10" fill="#eef2f7"/><rect x="148" y="362" width="216" height="16" rx="8" fill="#9cc3ff"/></svg>
-        Daily
-      </a>
       <nav class="daynav" aria-label="Days">
-        <button class="icon-btn" id="prev" type="button" aria-label="Previous day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
-        <span class="label" id="daylabel"></span>
-        <button class="icon-btn" id="next" type="button" aria-label="Next day"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></button>
-        <a class="icon-btn" id="archive-link" href="#/archive" aria-label="Archive"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></svg></a>
-        <a class="icon-btn" id="settings-link" href="#/settings" aria-label="Settings"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></a>
+        <button class="icon-btn" id="prev" type="button" aria-label="Previous day"></button>
+        <div class="dayinfo">
+          <span class="when" id="when"></span>
+          <span class="status" id="status" data-tone="busy" role="status">Checking</span>
+        </div>
+        <button class="icon-btn" id="next" type="button" aria-label="Next day"></button>
       </nav>
+      <div class="tools">
+        <a class="icon-btn" id="archive-link" href="#/archive" aria-label="Archive"></a>
+        <a class="icon-btn" id="settings-link" href="#/settings" aria-label="Settings"></a>
+      </div>
     </div>
-    <div class="tabs" id="tabs" role="tablist" aria-label="Sections"></div>
   </div>
 </header>
 <main id="main" tabindex="-1"><p class="wrap empty">Loading…</p></main>
+<nav class="tabbar" id="tabbar" aria-label="Sections" hidden><div class="inner" id="tabs"></div></nav>
+<div id="sheet-root"></div>
 <script type="module" src="./app/app.js"></script>
 </body>
 </html>

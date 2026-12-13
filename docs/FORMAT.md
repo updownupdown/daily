@@ -1,6 +1,6 @@
 # Day file format
 
-Each day is one file: `days/YYYY-MM-DD.json` (the date in Toronto time). Nothing else needs to change to publish a day. The archive list, the app version and the site are rebuilt on every push.
+Each day is one file: `days/YYYY-MM-DD.json` (the date in Toronto time). It should be live by 5 AM Toronto time: the app shows "Today's brief isn't in yet" after 5 AM until it is. Nothing else needs to change to publish a day. The archive list, the app version and the site are rebuilt on every push.
 
 ## Publishing a new day
 

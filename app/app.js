@@ -6,6 +6,26 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const safeUrl = (u) => (/^https:\/\//.test(u || '') ? esc(u) : '#');
 const link = (u, text) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
+const TZ = 'America/Toronto';
+const PUBLISH_HOUR = 5; // a new day lands by 5 AM Toronto time
+const RECHECK_MS = 5 * 60 * 1000;
+
+const svg = (body, w = 1.9) =>
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+const ICON = {
+  today: '<path d="M4 5h12v14H6a2 2 0 0 1-2-2z"/><path d="M16 9h4v8a2 2 0 0 1-2 2h-2"/><path d="M7 9h6M7 12h6M7 15h4"/>',
+  deep: '<path d="M12 3 3 8l9 5 9-5z"/><path d="m3 12.5 9 5 9-5"/><path d="m3 17 9 5 9-5"/>',
+  mind: '<path d="M9 21v-3H7a2 2 0 0 1-2-2v-3l-2-1 2-3.2A7 7 0 0 1 19 10c0 2.4-.9 4-2 5.2V21"/>',
+  words: '<path d="M5 20 12 4l7 16M8 14.5h8"/>',
+  tech: '<circle cx="12" cy="12" r="1.8"/><ellipse cx="12" cy="12" rx="9" ry="3.8"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.8" transform="rotate(120 12 12)"/>',
+  ideas: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.4c.8.8 1 1.6 1 2.6h6c0-1 .2-1.8 1-2.6A6 6 0 0 0 12 3z"/>',
+  archive: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/>',
+  settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  close: '<path d="M6 6l12 12M18 6 6 18"/>',
+  search: '<circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/>',
+  prev: '<path d="m15 6-6 6 6 6"/>',
+  next: '<path d="m9 6 6 6-6 6"/>',
+};
 
 const TABS = [
   { id: 'today', label: 'Today' },
@@ -21,26 +41,60 @@ function parseDate(iso) {
   const [y, m, d] = iso.split('-').map(Number);
   return new Date(y, m - 1, d, 12);
 }
-const fmt = (iso, opts) => parseDate(iso).toLocaleDateString('en-CA', opts);
+const fmt = (iso, opts) => parseDate(iso).toLocaleDateString('en-US', opts);
 const longDate = (iso) => fmt(iso, { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
 const shortDate = (iso) => fmt(iso, { weekday: 'short', month: 'short', day: 'numeric' });
+const midDate = (iso) => fmt(iso, { weekday: 'long', month: 'long', day: 'numeric' });
+
+/** The date and hour right now in Toronto, whatever the device's own time zone. */
+function torontoNow() {
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' })
+      .formatToParts(new Date())
+      .map((p) => [p.type, p.value])
+  );
+  return { date: `${parts.year}-${parts.month}-${parts.day}`, hour: Number(parts.hour) };
+}
+const todayTO = () => torontoNow().date;
+const clock = (iso) => {
+  const d = new Date(iso);
+  return Number.isNaN(d.getTime()) ? '' : d.toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+};
 
 async function getJSON(path) {
-  const res = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-cache' });
+  const res = await fetch(`${path}?t=${Date.now()}`, { cache: 'no-store' });
   if (!res.ok) throw new Error(`${path}: ${res.status}`);
   return res.json();
 }
 
 /* ---------------- state ---------------- */
-let INDEX = null; // { latest, days: [{date, top, deep, mind, tech, ideas, words}] }
+let INDEX = { latest: null, days: [] }; // { latest, days: [{date, top, mind, tech, ideas, words, published}] }
+let ONLINE_INDEX = false; // did the last index load come from the network?
+let CHECKING = false;
+let LAST_CHECK = 0;
+let rendered = null; // key of the day view on screen, "date/tab"
+let lastDayHash = '';
 const dayCache = new Map();
 
 async function loadIndex() {
   try {
-    INDEX = await getJSON('./days/index.json');
+    const fresh = await getJSON('./days/index.json');
+    if (fresh?.latest && fresh.latest !== INDEX.latest) dayCache.delete(fresh.latest);
+    INDEX = fresh;
+    ONLINE_INDEX = true;
   } catch {
-    INDEX = INDEX || { latest: null, days: [] };
+    ONLINE_INDEX = false;
+    if (!INDEX.days.length) {
+      // Offline first launch: the service worker may still hold the last copy.
+      try {
+        const res = await fetch('./days/index.json');
+        if (res.ok) INDEX = await res.json();
+      } catch {
+        /* nothing saved yet */
+      }
+    }
   }
+  LAST_CHECK = Date.now();
   return INDEX;
 }
 async function loadDay(date) {
@@ -59,6 +113,68 @@ function tabsFor(day) {
   });
 }
 
+/* ---------------- freshness ---------------- */
+/** Where the newest brief stands against Toronto's clock. */
+function freshness() {
+  const now = torontoNow();
+  const latest = INDEX.latest;
+  if (latest && latest >= now.date) return { state: 'current', now };
+  if (now.hour < PUBLISH_HOUR) return { state: 'early', now }; // yesterday's brief is still the newest one due
+  return { state: 'late', now };
+}
+
+function setStatus(date) {
+  const el = $('status');
+  if (!date) return;
+  const latest = INDEX.latest;
+  let text;
+  let tone;
+  if (CHECKING) {
+    text = 'Checking for news';
+    tone = 'busy';
+  } else if (date !== latest) {
+    text = date > latest ? 'Not published' : 'From the archive';
+    tone = 'none';
+  } else if (!ONLINE_INDEX) {
+    text = 'Offline · saved copy';
+    tone = 'warn';
+  } else {
+    const f = freshness().state;
+    if (f === 'current') {
+      text = "Today's brief · up to date";
+      tone = 'ok';
+    } else if (f === 'early') {
+      text = 'Up to date · next at 5 AM';
+      tone = 'ok';
+    } else {
+      text = "Today's brief isn't in yet";
+      tone = 'warn';
+    }
+  }
+  el.textContent = text;
+  el.dataset.tone = tone;
+}
+
+/* ---------------- theme ---------------- */
+const darkQuery = matchMedia('(prefers-color-scheme: dark)');
+function applyTheme(pref) {
+  const d = document.documentElement;
+  pref = pref === 'light' || pref === 'dark' ? pref : 'system';
+  d.dataset.theme = pref;
+  const dark = pref === 'dark' || (pref === 'system' && darkQuery.matches);
+  d.dataset.mode = dark ? 'dark' : 'light';
+  const meta = $('theme-color');
+  if (meta) meta.content = dark ? '#121417' : '#fbfaf7';
+}
+darkQuery.addEventListener?.('change', () => applyTheme(document.documentElement.dataset.theme));
+function store(key, value) {
+  try {
+    localStorage.setItem(key, value);
+  } catch {
+    /* private mode */
+  }
+}
+
 /* ---------------- routing ---------------- */
 function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
@@ -72,11 +188,15 @@ const dayHref = (date, tab = 'today') => `#/${date}${tab === 'today' ? '' : '/' 
 
 async function render() {
   const r = route();
-  $('archive-link').classList.toggle('on', r.view === 'archive');
-  $('settings-link').classList.toggle('on', r.view === 'settings');
-  if (r.view === 'archive') return renderArchive();
-  if (r.view === 'settings') return renderSettings();
-  return renderDay(r.date || INDEX.latest, r.tab);
+  if (r.view === 'archive' || r.view === 'settings') {
+    if (!rendered) await renderDay(INDEX.latest, 'today');
+    return openSheet(r.view);
+  }
+  closeSheet();
+  lastDayHash = location.hash || '#/';
+  const date = r.date || INDEX.latest;
+  if (rendered === `${date}/${r.tab}`) return; // back from a panel: keep the reading position
+  return renderDay(date, r.tab);
 }
 
 function setDayNav(date) {
@@ -91,35 +211,44 @@ function setDayNav(date) {
   next.disabled = !newer;
   prev.onclick = () => older && (location.hash = dayHref(older, tab));
   next.onclick = () => newer && (location.hash = dayHref(newer, tab));
-  $('daylabel').textContent = date ? (date === INDEX.latest ? 'Today' : shortDate(date)) : '';
+  prev.setAttribute('aria-label', older ? `Previous day, ${midDate(older)}` : 'No earlier day');
+  next.setAttribute('aria-label', newer ? `Next day, ${midDate(newer)}` : 'No later day');
+  $('when').innerHTML = date ? `<span class="short">${esc(shortDate(date))}</span><span class="long">${esc(midDate(date))}</span>` : 'Daily';
+  setStatus(date);
 }
 
 function setTabs(day, date, current) {
-  const el = $('tabs');
+  const bar = $('tabbar');
   if (!day) {
-    el.innerHTML = '';
-    el.hidden = true;
+    bar.hidden = true;
     return;
   }
-  el.hidden = false;
-  el.innerHTML = tabsFor(day)
-    .map((t) => `<button class="tab" role="tab" type="button" data-tab="${t.id}" aria-selected="${t.id === current}">${esc(t.label)}</button>`)
-    .join('');
-  el.querySelectorAll('.tab').forEach((b) => b.addEventListener('click', () => (location.hash = dayHref(date, b.dataset.tab))));
-  el.querySelector('[aria-selected="true"]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+  const avail = new Set(tabsFor(day).map((t) => t.id));
+  bar.hidden = false;
+  $('tabs').innerHTML = TABS.map(
+    (t) =>
+      `<button class="tb" type="button" data-tab="${t.id}" style="--c:var(--t-${t.id})" aria-label="${esc(t.label)}"${t.id === current ? ' aria-current="page"' : ''}${
+        avail.has(t.id) ? '' : ' disabled'
+      }>${svg(ICON[t.id], 1.9)}<span class="lbl">${esc(t.label)}</span></button>`
+  ).join('');
+  $('tabs')
+    .querySelectorAll('.tb:not(:disabled)')
+    .forEach((b) => b.addEventListener('click', () => (location.hash = dayHref(date, b.dataset.tab))));
 }
 
 function show(html) {
-  const main = $('main');
-  main.innerHTML = `<div class="view">${html}</div>`;
+  $('main').innerHTML = `<div class="view">${html}</div>`;
   window.scrollTo(0, 0);
 }
 
 /* ---------------- day views ---------------- */
 async function renderDay(date, tab) {
   if (!date) {
+    rendered = null;
     setTabs(null);
     setDayNav(null);
+    $('status').textContent = ONLINE_INDEX ? 'No days yet' : 'Offline';
+    $('status').dataset.tone = 'none';
     return show(`<div class="wrap empty">No days published yet.</div>`);
   }
   setDayNav(date);
@@ -127,12 +256,14 @@ async function renderDay(date, tab) {
   try {
     day = await loadDay(date);
   } catch {
+    rendered = null;
     setTabs(null);
     return show(`<div class="wrap empty">That day isn't available${navigator.onLine ? '' : ' offline'}. <a href="#/archive">Open the archive</a>.</div>`);
   }
   const avail = tabsFor(day).map((t) => t.id);
   if (!avail.includes(tab)) tab = 'today';
   setTabs(day, date, tab);
+  rendered = `${date}/${tab}`;
   document.title = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
   if (tab === 'deep') return show(viewDeep(day));
   if (tab === 'words') return show(viewWords(day, date));
@@ -180,7 +311,7 @@ function viewToday(day, date) {
     : '';
   return `<div class="wrap">
     <p class="dateline">${esc(longDate(date))}</p>
-    <h1 class="headline">${date === INDEX.latest ? "Today's brief" : 'The brief'}</h1>
+    <h1 class="headline">${date === todayTO() ? "Today's brief" : 'The brief'}</h1>
     ${day.intro ? `<p class="intro">${esc(day.intro)}</p>` : ''}
     <ol class="stories">${stories}</ol>
     ${deeper}
@@ -247,19 +378,74 @@ function viewWords(day) {
   </div>`;
 }
 
-/* ---------------- archive ---------------- */
-function renderArchive() {
-  setTabs(null);
-  setDayNav(null);
-  document.title = 'Archive · Daily';
+
+/* ---------------- panels (Archive, Settings) ---------------- */
+let sheetOpen = null;
+let sheetReturnFocus = null;
+function openSheet(kind) {
+  const title = kind === 'archive' ? 'Archive' : 'Settings';
+  document.title = `${title} · Daily`;
+  const root = $('sheet-root');
+  if (sheetOpen !== kind) {
+    if (!sheetOpen) sheetReturnFocus = document.activeElement;
+    root.innerHTML = `<div class="scrim" data-close></div>
+    <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
+      <header class="sheet-head">
+        <span class="ico">${svg(ICON[kind], 1.9)}</span>
+        <h1 id="sheet-title">${title}</h1>
+        <button class="icon-btn" type="button" data-close aria-label="Close">${svg(ICON.close, 2)}</button>
+      </header>
+      <div class="sheet-body" id="sheet-body"></div>
+    </section>`;
+    root.querySelectorAll('[data-close]').forEach((el) => el.addEventListener('click', closeSheetNav));
+    sheetOpen = kind;
+    document.body.classList.add('modal-open');
+    if (kind === 'archive') fillArchive();
+    else fillSettings();
+    root.querySelector('.sheet-head .icon-btn').focus({ preventScroll: true });
+  }
+  $('archive-link').setAttribute('aria-expanded', String(kind === 'archive'));
+  $('settings-link').setAttribute('aria-expanded', String(kind === 'settings'));
+}
+function closeSheet() {
+  if (!sheetOpen) return;
+  $('sheet-root').innerHTML = '';
+  sheetOpen = null;
+  document.body.classList.remove('modal-open');
+  $('archive-link').setAttribute('aria-expanded', 'false');
+  $('settings-link').setAttribute('aria-expanded', 'false');
+  sheetReturnFocus?.focus?.({ preventScroll: true });
+  sheetReturnFocus = null;
+}
+function closeSheetNav() {
+  location.hash = lastDayHash || '#/';
+}
+document.addEventListener('keydown', (e) => {
+  if (!sheetOpen) return;
+  if (e.key === 'Escape') return closeSheetNav();
+  if (e.key === 'Tab') {
+    // keep focus inside the panel
+    const f = [...document.querySelectorAll('.sheet button:not([disabled]), .sheet a[href], .sheet input')];
+    if (!f.length) return;
+    const first = f[0];
+    const last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+});
+
+function fillArchive() {
   const items = INDEX.days;
-  const html = `<div class="wrap">
-    <h1 class="headline">Archive</h1>
-    <input class="search" id="q" type="search" placeholder="Search headlines, concepts and words" aria-label="Search the archive" autocomplete="off">
+  const current = (rendered || '').split('/')[0];
+  $('sheet-body').innerHTML = `
+    <label class="search-box">${svg(ICON.search, 2)}<input class="search" id="q" type="search" placeholder="Search headlines, concepts and words" aria-label="Search the archive" autocomplete="off"></label>
     <div id="list"></div>
-    <p class="note">Days stay here for one year. ${items.length} ${items.length === 1 ? 'day' : 'days'} so far.</p>
-  </div>`;
-  show(html);
+    <p class="note">Days stay here for one year. ${items.length} ${items.length === 1 ? 'day' : 'days'} so far.</p>`;
   const draw = (q) => {
     q = q.trim().toLowerCase();
     const hits = items.filter((d) => !q || JSON.stringify(d).toLowerCase().includes(q));
@@ -278,7 +464,9 @@ function renderArchive() {
         d.ideas && `<span class="chip" data-k="ideas">${esc(d.ideas)}</span>`,
         ...(d.words || []).map((w) => `<span class="chip" data-k="words">${esc(w)}</span>`),
       ].filter(Boolean);
-      out += `<li><a href="${dayHref(d.date)}"><span class="d"><b>${esc(fmt(d.date, { day: 'numeric' }))}</b>${esc(fmt(d.date, { weekday: 'short' }))}</span><span><span class="t">${esc(d.top || 'The brief')}</span>${chips.length ? `<span class="chips">${chips.join('')}</span>` : ''}</span></a></li>`;
+      out += `<li><a href="${dayHref(d.date)}"${d.date === current ? ' aria-current="page"' : ''}><span class="d"><b>${esc(fmt(d.date, { day: 'numeric' }))}</b>${esc(
+        fmt(d.date, { weekday: 'short' })
+      )}</span><span><span class="t">${esc(d.top || 'The brief')}</span>${chips.length ? `<span class="chips">${chips.join('')}</span>` : ''}</span></a></li>`;
     }
     if (month) out += '</ul>';
     $('list').innerHTML = out || `<p class="empty">Nothing matches.</p>`;
@@ -287,15 +475,105 @@ function renderArchive() {
   $('q').addEventListener('input', (e) => draw(e.target.value));
 }
 
-/* ---------------- settings and updates ---------------- */
 function buildLabel() {
   const d = new Date(BUILD_TIME);
-  if (!BUILD_TIME || Number.isNaN(d.getTime())) return 'Development build';
-  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: 'numeric', minute: '2-digit' });
+  if (!BUILD_TIME || Number.isNaN(d.getTime())) return 'a development build';
+  return d.toLocaleString('en-US', { timeZone: TZ, month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
 }
 
-async function checkForUpdate() {
-  if (BUILD_ID === 'dev') return 'current';
+function seg(id, value, options) {
+  return `<div class="seg" id="${id}" role="group">${options
+    .map(([v, label]) => `<button type="button" data-v="${v}" aria-pressed="${v === value}">${label}</button>`)
+    .join('')}</div>`;
+}
+function wireSeg(id, onPick) {
+  $(id)
+    .querySelectorAll('button')
+    .forEach((b) =>
+      b.addEventListener('click', () => {
+        onPick(b.dataset.v);
+        $(id)
+          .querySelectorAll('button')
+          .forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      })
+    );
+}
+
+/** Two lines for Settings: is the newest brief in, and is the app itself current? */
+function briefLine() {
+  const latest = INDEX.latest;
+  const entry = INDEX.days.find((d) => d.date === latest);
+  const at = entry?.published ? clock(entry.published) : '';
+  const f = freshness();
+  if (!ONLINE_INDEX) return { tone: 'warn', text: "Couldn't reach the site", small: latest ? `Showing the saved brief from ${midDate(latest)}.` : '' };
+  if (f.state === 'current') return { tone: 'ok', text: "Today's brief is in", small: `${midDate(latest)}${at ? `, published at ${at}` : ''}.` };
+  if (f.state === 'early') return { tone: 'ok', text: 'Up to date', small: `The newest brief is ${midDate(latest)}. The next one lands by 5 AM.` };
+  return { tone: 'warn', text: "Today's brief isn't in yet", small: `It usually lands by 5 AM. The newest is ${latest ? midDate(latest) : 'none yet'}.` };
+}
+function appLine(state) {
+  if (state === 'available') return { tone: 'busy', text: 'Updating the app', small: 'A newer version is ready. Reloading.' };
+  if (state === 'offline') return { tone: 'warn', text: 'App version unknown', small: `Couldn't check. This is the version from ${buildLabel()}.` };
+  return { tone: 'ok', text: 'App is up to date', small: `Version from ${buildLabel()}.` };
+}
+const checkRow = (l) => `<div class="check"><span class="status" data-tone="${l.tone}"><span>${esc(l.text)}<small>${esc(l.small)}</small></span></span></div>`;
+
+function fillSettings() {
+  const d = document.documentElement;
+  $('sheet-body').innerHTML = `
+    <div class="setting">
+      <strong>Appearance</strong>
+      ${seg('theme', d.dataset.theme || 'system', [
+        ['light', 'Light'],
+        ['dark', 'Dark'],
+        ['system', 'System'],
+      ])}
+    </div>
+    <div class="setting">
+      <strong>Text size</strong>
+      <span class="sub">For the stories and the long reads.</span>
+      ${seg('size', d.dataset.size || 'medium', [
+        ['small', 'Small'],
+        ['medium', 'Medium'],
+        ['large', 'Large'],
+      ])}
+    </div>
+    <div class="setting">
+      <strong>Updates</strong>
+      <span class="sub">A new brief lands every morning by 5 AM Toronto time. The app checks each time you open it.</span>
+      <div class="checks" id="checks">${checkRow(briefLine())}${checkRow(appLine('current'))}</div>
+      <button class="btn" id="check" type="button">Check now</button>
+    </div>
+    <div class="setting">
+      <strong>Archive</strong>
+      <span class="sub">Days stay for one year, then drop off. ${INDEX.days.length} ${INDEX.days.length === 1 ? 'day' : 'days'} so far.</span>
+      <a class="btn" href="#/archive">Open the archive</a>
+    </div>`;
+  wireSeg('theme', (v) => {
+    applyTheme(v);
+    store('daily.theme', v);
+  });
+  wireSeg('size', (v) => {
+    d.dataset.size = v;
+    store('daily.size', v);
+  });
+  const btn = $('check');
+  const run = async () => {
+    btn.disabled = true;
+    btn.textContent = 'Checking…';
+    const { app, reloading } = await fullCheck({ fromSettings: true });
+    if (!$('checks')) return;
+    $('checks').innerHTML = checkRow(briefLine()) + checkRow(appLine(reloading ? 'available' : app === 'available' ? 'offline' : app));
+    if (reloading) return;
+    btn.textContent = 'Check now';
+    btn.disabled = false;
+  };
+  btn.addEventListener('click', run);
+  run();
+}
+
+/* ---------------- update checks ---------------- */
+async function appState() {
+  if (BUILD_ID === 'dev') return { state: 'current' };
   try {
     const reg = await navigator.serviceWorker?.getRegistration();
     reg?.update().catch(() => {});
@@ -304,9 +582,9 @@ async function checkForUpdate() {
   }
   try {
     const live = await getJSON('./version.json');
-    return typeof live.id === 'string' && live.id !== BUILD_ID ? 'available' : 'current';
+    return typeof live.id === 'string' && live.id !== BUILD_ID ? { state: 'available', id: live.id } : { state: 'current' };
   } catch {
-    return 'offline';
+    return { state: 'offline' };
   }
 }
 async function reloadToUpdate() {
@@ -318,100 +596,100 @@ async function reloadToUpdate() {
   }
   location.reload();
 }
-async function checkOnLaunch() {
-  if ((await checkForUpdate()) !== 'available' || document.querySelector('.toast')) return;
-  toast('A new version of Daily is ready.', 'Reload', reloadToUpdate);
+
+/**
+ * Check the app version and the newest brief together.
+ * On launch a new app version reloads at once (once per version, so it can never loop).
+ * Later, while reading, it asks first with a small notice.
+ */
+async function fullCheck({ launch = false, fromSettings = false } = {}) {
+  CHECKING = true;
+  const r = route();
+  if (r.view === 'day' || rendered) setStatus((rendered || '').split('/')[0] || INDEX.latest);
+  const before = INDEX.latest;
+  const [app] = await Promise.all([appState(), loadIndex()]);
+  CHECKING = false;
+
+  if (app.state === 'available') {
+    let tried = '';
+    try {
+      tried = sessionStorage.getItem('daily.reloadedFor') || '';
+    } catch {
+      /* ignore */
+    }
+    if (tried !== app.id && (launch || fromSettings)) {
+      try {
+        sessionStorage.setItem('daily.reloadedFor', app.id);
+      } catch {
+        /* ignore */
+      }
+      reloadToUpdate();
+      return { app: 'available', reloading: true };
+    }
+    if (!launch && !fromSettings && !document.querySelector('.toast')) toast('A new version of Daily is ready.', 'Reload', reloadToUpdate);
+  }
+
+  // A new day arrived while the app was open or asleep.
+  const now = route();
+  const viewing = (rendered || '').split('/')[0];
+  if (INDEX.latest && INDEX.latest !== before && before) {
+    if (now.view === 'day' && !now.date) {
+      rendered = null;
+      await renderDay(INDEX.latest, 'today');
+      toast("Today's brief is here.", null, null, 5000);
+    } else if (!document.querySelector('.toast')) {
+      toast("Today's brief is here.", 'Open', () => (location.hash = '#/'), 15000);
+    }
+  } else if (viewing) {
+    setDayNav(viewing);
+  }
+  if (sheetOpen === 'archive' && INDEX.latest !== before) fillArchive();
+  return { app: app.state };
 }
-function toast(text, action, fn) {
+
+function toast(text, action, fn, ttl) {
+  document.querySelector('.toast')?.remove();
   const t = document.createElement('div');
   t.className = 'toast';
   t.setAttribute('role', 'status');
-  t.innerHTML = `<span>${esc(text)}</span><button type="button">${esc(action)}</button>`;
-  t.querySelector('button').addEventListener('click', () => {
+  t.innerHTML = `<span>${esc(text)}</span>${action ? `<button type="button">${esc(action)}</button>` : ''}`;
+  t.querySelector('button')?.addEventListener('click', () => {
     t.querySelector('button').disabled = true;
     fn();
     if (action !== 'Reload') t.remove();
   });
   document.body.append(t);
+  if (ttl) setTimeout(() => t.remove(), ttl);
   return t;
-}
-
-function renderSettings() {
-  setTabs(null);
-  setDayNav(null);
-  document.title = 'Settings · Daily';
-  const size = document.documentElement.dataset.size || 'medium';
-  show(`<div class="wrap">
-    <h1 class="headline">Settings</h1>
-    <div class="setting">
-      <div class="txt"><strong>Text size</strong><span>For the stories and the long reads.</span></div>
-      <div class="seg" id="size">${['small', 'medium', 'large'].map((s) => `<button type="button" data-s="${s}" aria-pressed="${s === size}">${s[0].toUpperCase() + s.slice(1)}</button>`).join('')}</div>
-    </div>
-    <div class="setting">
-      <div class="txt"><strong>Updates</strong><span id="upd">Version from ${esc(buildLabel())}.</span></div>
-      <button class="btn" id="check" type="button">Check for updates</button>
-    </div>
-    <div class="setting">
-      <div class="txt"><strong>New days</strong><span>A new brief is published every morning at 6 AM Toronto time. Opening the app shows it.</span></div>
-    </div>
-    <div class="setting">
-      <div class="txt"><strong>Archive</strong><span>Days stay for one year, then drop off.</span></div>
-      <a class="btn" href="#/archive" style="text-decoration:none">Open</a>
-    </div>
-  </div>`);
-  $('size').querySelectorAll('button').forEach((b) =>
-    b.addEventListener('click', () => {
-      document.documentElement.dataset.size = b.dataset.s;
-      try {
-        localStorage.setItem('daily.size', b.dataset.s);
-      } catch {
-        /* ignore */
-      }
-      $('size').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    })
-  );
-  const btn = $('check');
-  btn.addEventListener('click', async () => {
-    btn.disabled = true;
-    btn.textContent = 'Checking…';
-    const state = await checkForUpdate();
-    if (state === 'available') {
-      $('upd').textContent = 'A new version is ready. Reloading…';
-      btn.textContent = 'Reloading…';
-      await reloadToUpdate();
-      return;
-    }
-    $('upd').textContent = state === 'offline' ? "Couldn't reach the site. Check your connection." : `You're up to date. Version from ${buildLabel()}.`;
-    btn.textContent = 'Check for updates';
-    btn.disabled = false;
-  });
 }
 
 /* ---------------- start ---------------- */
 async function start() {
+  $('prev').innerHTML = svg(ICON.prev, 2.2);
+  $('next').innerHTML = svg(ICON.next, 2.2);
+  $('archive-link').innerHTML = svg(ICON.archive, 1.9);
+  $('settings-link').innerHTML = svg(ICON.settings, 1.9);
+  $('archive-link').setAttribute('aria-haspopup', 'dialog');
+  $('settings-link').setAttribute('aria-haspopup', 'dialog');
+
+  CHECKING = true;
   await loadIndex();
+  CHECKING = false;
   addEventListener('hashchange', render);
   await render();
   if ('serviceWorker' in navigator && BUILD_ID !== 'dev') {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
   }
-  checkOnLaunch();
-  // When the app comes back to the front (it may have sat open overnight), look for a new day.
-  document.addEventListener('visibilitychange', async () => {
-    if (document.visibilityState !== 'visible') return;
-    const before = INDEX.latest;
-    await loadIndex();
-    if (INDEX.latest && INDEX.latest !== before) {
-      const r = route();
-      if (r.view === 'day' && (!r.date || r.date === before)) {
-        if (!r.date) render();
-        else if (!document.querySelector('.toast')) {
-          const t = toast("Today's brief is here.", 'Open', () => (location.hash = '#/'));
-          setTimeout(() => t.remove(), 12000);
-        }
-      }
-    }
-    checkOnLaunch();
+  fullCheck({ launch: true });
+
+  // Phones keep the app asleep in memory overnight, so look again whenever it comes back,
+  // and every few minutes while it stays open.
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible' && Date.now() - LAST_CHECK > 20 * 1000) fullCheck();
   });
+  addEventListener('online', () => fullCheck());
+  setInterval(() => {
+    if (document.visibilityState === 'visible') fullCheck();
+  }, RECHECK_MS);
 }
 start();

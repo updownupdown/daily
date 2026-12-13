@@ -30,7 +30,16 @@ if (errs.length) {
 const old = new Set(expired(all));
 const keep = all.filter((d) => !old.has(d));
 for (const d of keep) cpSync(join(dayDir, `${d}.json`), join(out, 'days', `${d}.json`));
-const index = { latest: keep[0] || null, days: keep.map((d) => summarize(dayDir, d)) };
+// When each day went up: the time of the last commit that touched its file (the app shows it in Settings).
+const published = (d) => {
+  try {
+    const t = execSync(`git -C "${root}" log -1 --format=%cI -- days/${d}.json`, { stdio: ['ignore', 'pipe', 'ignore'] }).toString().trim();
+    return t ? new Date(t).toISOString() : undefined;
+  } catch {
+    return undefined;
+  }
+};
+const index = { latest: keep[0] || null, days: keep.map((d) => ({ ...summarize(dayDir, d), published: published(d) })) };
 writeFileSync(join(out, 'days', 'index.json'), JSON.stringify(index));
 
 // Build id: a hash of the app's own files.
