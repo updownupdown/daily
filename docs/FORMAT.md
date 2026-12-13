@@ -28,6 +28,7 @@ Top level:
 | `deep` | no | The daily deep dive |
 | `learn` | no | Concept drills: any of `mind`, `tech`, `ideas` |
 | `words` | no | Words with their meaning and origin |
+| `weather` | no | Today's weather explainer for Kitchener (see below) |
 
 A tab only shows when its content is present.
 
@@ -80,6 +81,28 @@ Mind is psychology, Tech is technical and technological, Ideas is conceptual and
 ```json
 { "w": "anomaly", "pos": "noun", "story": "November's 2°C record", "sense": "...", "ety": "...", "hist": "optional" }
 ```
+
+### `weather`
+
+The app draws the forecast itself from Open-Meteo, live, all day, so the day file holds no forecast numbers. It only adds one short explainer: the most unusual thing about today's weather in Kitchener, Ontario, and the idea behind it. Examples: a warm sector ahead of a low, lake-effect snow, a temperature inversion, freezing rain, fog after a clear night, a big pressure drop, humidex, wind chill, El Niño's effect on the season.
+
+How to pick it:
+
+1. Read today's forecast for Kitchener-Waterloo from Environment Canada: https://weather.gc.ca/en/location/index.html?coords=43.46%2C-80.6 (the hourly page is https://weather.gc.ca/en/forecast/hourly/index.html?coords=43.46%2C-80.6). Open-Meteo's own forecast is fine too, if you can reach it.
+2. Find the one data point that stands out most: far from normal for the date, a sharp change through the day, an unusual kind of precipitation, strong gusts, fog, a large humidex or wind chill, or a notable pattern in the coming days.
+3. Explain the weather concept behind it in plain words. Use only numbers the forecast gives, in Celsius and km/h. Don't invent a normal or a record; if you give one, say where it comes from or keep it approximate ("usually near 0°").
+
+```json
+"weather": {
+  "place": "Kitchener, Ontario",
+  "title": "The warm sector",
+  "basis": "One line: the data point, e.g. A high of 8° on a southwest wind gusting to 50 km/h.",
+  "text": ["First paragraph: what the concept is and why it's happening today.", "Optional second paragraph.", "Optional third: what comes next."],
+  "source": { "n": "Environment Canada, Waterloo forecast", "u": "https://weather.gc.ca/en/location/index.html?coords=43.46%2C-80.6" }
+}
+```
+
+`text` has 1 to 4 short paragraphs (aim for 2 or 3, about 120 words in all). The app shows the first one and a Read more for the rest. `basis` and `source` are optional.
 
 ## Limits
 

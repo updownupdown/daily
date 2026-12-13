@@ -411,5 +411,19 @@
       "ety": "From Greek anōmalia, 'unevenness', from anōmalos, 'uneven, irregular': an- ('not') plus homalos ('even'), from homos ('same'). It came into English through Latin anomalia, meaning 'unevenness' in the 1570s and 'a departure from the rule' by the 1660s.",
       "hist": "Climate reports speak in anomalies rather than raw temperatures because the change is what matters: Copernicus notes November 2026 was not the hottest month ever in absolute terms, but the furthest above its own normal. Thomas Kuhn's The Structure of Scientific Revolutions (1962) gave the word a second life: anomalies that pile up are what eventually overturn a scientific worldview."
     }
-  ]
+  ],
+  "weather": {
+    "place": "Kitchener, Ontario",
+    "title": "The warm sector",
+    "basis": "A high of 8° on a southwest wind gusting to 50 km/h, when a mid-December day here usually tops out near 0°.",
+    "text": [
+      "Today's mild air comes from the warm side of a low pressure system passing to the north. Wind turns counterclockwise around a low, so on its southern side it blows from the southwest and pulls air up from the Ohio Valley. Forecasters call this wedge of air, between the low's warm front and the cold front trailing behind it, the warm sector.",
+      "It's also why the day is breezy. Pressure falls quickly toward the low, and a steep drop over a short distance drives a stronger wind. This morning's showers mark the moist air riding north with it.",
+      "The mild spell is short. Rain is due Monday, and by Wednesday Environment Canada expects flurries or snow squalls with a high of −2°."
+    ],
+    "source": {
+      "n": "Environment Canada, Waterloo forecast",
+      "u": "https://weather.gc.ca/en/location/index.html?coords=43.46%2C-80.6"
+    }
+  }
 }

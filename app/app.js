@@ -1,4 +1,5 @@
 import { BUILD_ID, BUILD_TIME } from './build.js';
+import * as WXM from './weather.js';
 
 /* ---------------- helpers ---------------- */
 const $ = (id) => document.getElementById(id);
@@ -166,6 +167,7 @@ function applyTheme(pref) {
   d.dataset.mode = dark ? 'dark' : 'light';
   const meta = $('theme-color');
   if (meta) meta.content = dark ? '#121417' : '#fbfaf7';
+  redrawWeather();
 }
 darkQuery.addEventListener?.('change', () => applyTheme(document.documentElement.dataset.theme));
 function store(key, value) {
@@ -181,6 +183,7 @@ function route() {
   const parts = location.hash.replace(/^#\/?/, '').split('/').filter(Boolean);
   if (parts[0] === 'archive') return { view: 'archive' };
   if (parts[0] === 'settings') return { view: 'settings' };
+  if (parts[0] === 'weather') return { view: 'weather' };
   const date = DATE_RE.test(parts[0] || '') ? parts[0] : null;
   const tab = date ? parts[1] || 'today' : 'today';
   return { view: 'day', date, tab };
@@ -189,7 +192,7 @@ const dayHref = (date, tab = 'today') => `#/${date}${tab === 'today' ? '' : '/' 
 
 async function render() {
   const r = route();
-  if (r.view === 'archive' || r.view === 'settings') {
+  if (r.view === 'archive' || r.view === 'settings' || r.view === 'weather') {
     if (!rendered) await renderDay(INDEX.latest, 'today');
     return openSheet(r.view);
   }
@@ -274,6 +277,7 @@ async function renderDay(date, tab) {
   if (tab === 'words') return show(viewWords(day, date));
   if (tab === 'mind' || tab === 'tech' || tab === 'ideas') return show(viewLearn(day, date, tab));
   show(viewToday(day, date));
+  if (date === INDEX.latest) mountWeather();
   document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => (location.hash = dayHref(date, b.dataset.go))));
 }
 
@@ -315,6 +319,7 @@ function viewToday(day, date) {
         .join('')}</div></section>`
     : '';
   return `<div class="wrap">
+    ${date === INDEX.latest ? '<div class="wx-slot" id="wx-slot"></div>' : ''}
     <p class="dateline">${esc(longDate(date))}</p>
     <h1 class="headline">${date === todayTO() ? "Today's brief" : 'The brief'}</h1>
     ${day.intro ? `<p class="intro">${esc(day.intro)}</p>` : ''}
@@ -388,7 +393,7 @@ function viewWords(day) {
 let sheetOpen = null;
 let sheetReturnFocus = null;
 function openSheet(kind) {
-  const title = kind === 'archive' ? 'Archive' : 'Settings';
+  const title = { archive: 'Archive', settings: 'Settings', weather: 'Weather' }[kind];
   document.title = `${title} · Daily`;
   const root = $('sheet-root');
   if (sheetOpen !== kind) {
@@ -396,8 +401,8 @@ function openSheet(kind) {
     root.innerHTML = `<div class="scrim" data-close></div>
     <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
       <header class="sheet-head">
-        <span class="ico">${svg(ICON[kind], 1.9)}</span>
-        <h1 id="sheet-title">${title}</h1>
+        <span class="ico" id="sheet-ico">${kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : svg(ICON[kind], 1.9)}</span>
+        <span class="sheet-titles"><h1 id="sheet-title">${title}</h1>${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
         <button class="icon-btn" type="button" data-close aria-label="Close">${svg(ICON.close, 2)}</button>
       </header>
       <div class="sheet-body" id="sheet-body"></div>
@@ -406,6 +411,7 @@ function openSheet(kind) {
     sheetOpen = kind;
     document.body.classList.add('modal-open');
     if (kind === 'archive') fillArchive();
+    else if (kind === 'weather') fillWeather();
     else fillSettings();
     root.querySelector('.sheet-head .icon-btn').focus({ preventScroll: true });
   }
@@ -543,6 +549,14 @@ function fillSettings() {
       ])}
     </div>
     <div class="setting">
+      <strong>Weather location</strong>
+      <span class="sub" id="loc-sub">${esc(locLine())}</span>
+      ${seg('loc', WXM.getLoc().auto ? 'mine' : 'kitchener', [
+        ['kitchener', 'Kitchener'],
+        ['mine', 'My location'],
+      ])}
+    </div>
+    <div class="setting">
       <strong>Updates</strong>
       <span class="sub">A new brief lands every morning by 5 AM Toronto time. The app checks each time you open it.</span>
       <div class="checks" id="checks">${checkRow(briefLine())}${checkRow(appLine('current'))}</div>
@@ -561,6 +575,7 @@ function fillSettings() {
     d.dataset.size = v;
     store('daily.size', v);
   });
+  wireSeg('loc', (v) => pickLocation(v, $('loc-sub')));
   const btn = $('check');
   const run = async () => {
     btn.disabled = true;
@@ -574,6 +589,140 @@ function fillSettings() {
   };
   btn.addEventListener('click', run);
   run();
+}
+
+/* ---------------- weather ---------------- */
+let WX_LAST = null; // the last forecast model drawn
+let wxObserver = null;
+function locLine() {
+  const l = WXM.getLoc();
+  return l.auto ? `Forecast for ${l.name}, from this device's location.` : 'Forecast for Kitchener, Ontario. Pick My location to use where you are.';
+}
+async function pickLocation(v, subEl) {
+  if (v === 'kitchener') {
+    WXM.keepKitchener();
+    if (subEl) subEl.textContent = locLine();
+    await refreshWeather({ force: true });
+    return true;
+  }
+  if (subEl) subEl.textContent = 'Asking for your location…';
+  try {
+    await WXM.useMyLocation();
+    if (subEl) subEl.textContent = locLine();
+    await refreshWeather({ force: true });
+    return true;
+  } catch (e) {
+    if (subEl) subEl.textContent = `${e.message} Still using ${WXM.getLoc().name}.`;
+    const segEl = $('loc');
+    segEl?.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String((b.dataset.v === 'mine') === !!WXM.getLoc().auto)));
+    return false;
+  }
+}
+function slotWidth(el) {
+  return Math.max(260, Math.floor(el.clientWidth - 28)); // the bar's padding and border
+}
+function drawBar() {
+  const slot = $('wx-slot');
+  if (!slot || !WX_LAST) return;
+  slot.innerHTML = WXM.barHtml(WX_LAST, slotWidth(slot)) + askLine();
+  wireAsk(slot);
+}
+function askLine() {
+  if (WXM.askedLoc()) return '';
+  return `<div class="wx-ask"><span>Showing Kitchener. Use where you are instead?</span><span class="wx-ask-b"><button type="button" data-ask="mine">Use my location</button><button type="button" data-ask="kitchener">Keep Kitchener</button></span></div>`;
+}
+function wireAsk(slot) {
+  slot.querySelectorAll('[data-ask]').forEach((b) =>
+    b.addEventListener('click', async () => {
+      const line = slot.querySelector('.wx-ask span');
+      if (b.dataset.ask === 'mine' && line) line.textContent = 'Asking for your location…';
+      const ok = await pickLocation(b.dataset.ask, null);
+      if (!ok) {
+        WXM.keepKitchener();
+        drawBar();
+        toast("Couldn't get your location, so it's Kitchener for now. You can change it in Settings.", null, null, 6000);
+      }
+    })
+  );
+}
+async function mountWeather() {
+  const slot = $('wx-slot');
+  if (!slot) return;
+  if (WX_LAST) drawBar();
+  else slot.innerHTML = '<div class="wxbar wx-wait" aria-hidden="true"></div>';
+  wxObserver?.disconnect();
+  let lastW = slot.clientWidth;
+  wxObserver = new ResizeObserver(() => {
+    if (Math.abs(slot.clientWidth - lastW) < 4) return;
+    lastW = slot.clientWidth;
+    drawBar();
+  });
+  wxObserver.observe(slot);
+  await refreshWeather();
+}
+async function refreshWeather({ force = false } = {}) {
+  try {
+    const fc = await WXM.getForecast({ force });
+    WX_LAST = WXM.model(fc);
+  } catch {
+    const slot = $('wx-slot');
+    if (slot && !WX_LAST) slot.innerHTML = `<p class="wx-off">The forecast isn't available right now${navigator.onLine ? '' : ' offline'}.</p>`;
+    return;
+  }
+  redrawWeather();
+}
+function redrawWeather() {
+  if (!WX_LAST) return;
+  drawBar();
+  if (sheetOpen === 'weather') fillWeather();
+}
+async function fillWeather() {
+  const body = $('sheet-body');
+  if (!WX_LAST) {
+    body.innerHTML = '<p class="empty">Loading the forecast…</p>';
+    await refreshWeather();
+    if (!WX_LAST) {
+      body.innerHTML = `<p class="empty">The forecast isn't available right now${navigator.onLine ? '' : ' offline'}.</p>`;
+      return;
+    }
+  }
+  let expl = null;
+  const today = todayTO();
+  if (INDEX.days.some((d) => d.date === today)) {
+    try {
+      expl = (await loadDay(today)).weather || null;
+    } catch {
+      /* no explainer */
+    }
+  }
+  if (sheetOpen !== 'weather') return;
+  const keepScroll = body.scrollTop;
+  const open = !!body.querySelector('.wx-more:not([hidden])');
+  body.innerHTML = WXM.panelHtml(WX_LAST, Math.max(260, body.clientWidth - 68), expl);
+  body.scrollTop = keepScroll;
+  $('sheet-ico').innerHTML = WXM.wxIcon(WX_LAST.cur.k, 26, 1.9);
+  $('sheet-sub').textContent = `${WX_LAST.loc.name} · ${fmt(today, { weekday: 'long' })}`;
+  const more = body.querySelector('.wx-more');
+  const read = body.querySelector('.wx-read');
+  const setOpen = (o) => {
+    if (!more) return;
+    more.hidden = !o;
+    read.setAttribute('aria-expanded', String(o));
+    read.textContent = o ? 'Show less' : 'Read more';
+  };
+  setOpen(open);
+  read?.addEventListener('click', () => setOpen(more.hidden));
+  body.querySelector('[data-wx-loc]')?.addEventListener('click', async (e) => {
+    const b = e.currentTarget;
+    b.disabled = true;
+    b.textContent = b.dataset.wxLoc === 'mine' ? 'Asking…' : 'Switching…';
+    const ok = await pickLocation(b.dataset.wxLoc, null);
+    if (!ok) {
+      b.disabled = false;
+      b.textContent = 'Use my location';
+      toast("Couldn't get your location. Check that this site may use it.", null, null, 6000);
+    }
+  });
 }
 
 /* ---------------- update checks ---------------- */
@@ -655,6 +804,7 @@ async function fullCheck({ launch = false, fromSettings = false } = {}) {
     setDayNav(viewing);
   }
   if (sheetOpen === 'archive' && indexSig() !== sigBefore) fillArchive();
+  refreshWeather();
   return { app: app.state };
 }
 

@@ -50,6 +50,14 @@ export function checkDay(path) {
       if (l.further) need(isStr(l.further.n) && (!l.further.u || isHttps(l.further.u)), `learn.${k}.further needs n (and an https u if any)`);
     }
   }
+  if (d.weather !== undefined) {
+    const w = d.weather;
+    need(isStr(w.place), 'weather.place is missing');
+    need(isStr(w.title), 'weather.title is missing');
+    need(Array.isArray(w.text) && w.text.length >= 1 && w.text.length <= 4 && w.text.every(isStr), 'weather.text needs 1 to 4 paragraphs');
+    if (w.basis !== undefined) need(isStr(w.basis), 'weather.basis must be text');
+    if (w.source !== undefined) need(isStr(w.source.n) && isHttps(w.source.u), 'weather.source needs n and an https u');
+  }
   if (d.words !== undefined) {
     need(Array.isArray(d.words), '"words" must be a list');
     (d.words || []).forEach((w, i) => {

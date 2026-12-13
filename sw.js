@@ -4,7 +4,7 @@ const BUILD = '__BUILD_ID__';
 const SHELL = `daily-shell-${BUILD}`;
 const DAYS = 'daily-days';
 const SHELL_FILES = [
-  './', './index.html', './manifest.webmanifest', './app/app.js', './app/build.js', './app/styles.css',
+  './', './index.html', './manifest.webmanifest', './app/app.js', './app/weather.js', './app/build.js', './app/styles.css',
   './icons/icon.svg', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',
   './fonts/outfit-latin-wght-normal.woff2', './fonts/outfit-latin-ext-wght-normal.woff2',
   './fonts/newsreader-latin-wght-normal.woff2', './fonts/newsreader-latin-ext-wght-normal.woff2',
