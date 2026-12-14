@@ -1,5 +1,5 @@
 /* Wikipedia links: the day file names terms, the app finds them in the text,
-   marks the first use of each with a W, and reads the article from Wikipedia's
+   marks the first use of each with a dotted underline, and reads the article from Wikipedia's
    free public API when tapped. No AI runs for this after the 5 AM brief. */
 
 const esc = (s) =>
@@ -134,12 +134,20 @@ export async function article(title) {
 /** The panel body: Wikipedia's own summary set apart at the top, then each section as an accordion. */
 export function articleHtml(a) {
   const P = (arr) => arr.map((p) => `<p>${esc(p)}</p>`).join('');
-  const squash = (t) => t.replace(/\s+/g, ' ').trim();
   const leadSec = a.sections[0] && !a.sections[0].h ? a.sections[0] : null;
   const leadParas = leadSec ? leadSec.p : [];
   const summary = a.lead ? [a.lead] : leadParas.slice(0, 1);
-  const sumText = squash(summary.join(' '));
-  const moreLead = leadParas.filter((p) => !sumText.includes(squash(p)));
+  // Wikipedia's summary is its first paragraph(s) with brackets and pronunciations taken out,
+  // so a plain text match misses it. Treat an intro paragraph as already shown when most of
+  // its words are in the summary.
+  const words = (t) => (t.toLowerCase().match(/[\p{L}\p{N}]+/gu) || []);
+  const sumWords = new Set(words(summary.join(' ')));
+  const shown = (p) => {
+    const w = words(p);
+    if (!w.length) return true;
+    return w.filter((x) => sumWords.has(x)).length / w.length >= 0.7;
+  };
+  const moreLead = leadParas.filter((p) => !shown(p));
 
   // group the rest by top-level section, keeping subsections inside
   const groups = [];
