@@ -19,6 +19,9 @@ export const SAY = {
   IEEE: 'I triple E',
   PNAS: 'P N A S',
   'CBT-I': 'C B T I',
+  TNT: 'T N T',
+  ANFO: 'AN foe',
+  'Kamoʻoalewa': 'Kah mo oh ah lay vah',
 };
 
 /**
