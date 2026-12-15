@@ -162,30 +162,31 @@
    "of": 334
   },
   "tech": {
-   "concept": "Lithium iron phosphate battery",
-   "wiki": "Lithium iron phosphate battery",
-   "oneline": "The lithium iron phosphate battery (LiFePO4 battery) or LFP battery (lithium ferrophosphate) is a type of lithium-ion battery using  lithium iron phosphate (LiFePO4) as the cathode material, and a graphitic carbon electrode with a metallic backing as the anode.",
-   "desc": "Type of rechargeable battery without cobalt",
+   "concept": "Data science",
+   "wiki": "Data science",
+   "oneline": "Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms, coding (like Python, SQL, and R), and systems to extract or extrapolate knowledge from potentially noisy, structured, or unstructured data.",
+   "desc": "Field of study to extract knowledge from data",
    "p": [
-    "The lithium iron phosphate battery (LiFePO4 battery) or LFP battery (lithium ferrophosphate) is a type of lithium-ion battery using  lithium iron phosphate (LiFePO4) as the cathode material, and a graphitic carbon electrode with a metallic backing as the anode. Because of their low cost, high safety, low toxicity, long cycle life and other factors, LFP batteries are finding a number of roles in vehicle use, utility-scale stationary applications, and backup power. As of September 2022, LFP type battery market share for EVs reached 31%, and of that, 68% were from EV makers Tesla and BYD alone.",
-    "In 2022, Chinese manufacturers held a near-monopoly of LFP battery type production. With patents having started to expire in 2022 and the increased demand for cheaper EV batteries, LFP type production is expected to rise further and surpass lithium nickel manganese cobalt oxides (NMC) type batteries.",
-    "The specific energy of LFP batteries is lower than that of other common lithium-ion battery types such as nickel manganese cobalt (NMC) and nickel cobalt aluminum (NCA). As of 2024, the specific energy of CATL's LFP battery is claimed to be 205 watt-hours per kilogram (Wh/kg) on the cell level. BYD's LFP battery specific energy is 150 Wh/kg. The best NMC batteries exhibit specific energy values of over 300 Wh/kg."
+    "Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms, coding (like Python, SQL, and R), and systems to extract or extrapolate knowledge from potentially noisy, structured, or unstructured data. A data scientist is a professional who creates programming code and combines it with statistical knowledge to summarize data."
    ],
    "deck": "List of emerging technologies",
-   "n": 790,
-   "of": 796
+   "n": 170,
+   "of": 796,
+   "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
   },
   "ideas": {
-   "concept": "Navel",
-   "wiki": "Navel",
-   "oneline": "The navel (clinically known as the umbilicus; pl.: umbilici or umbilicuses; also known as the belly button or tummy button) is a protruding, flat, or hollowed area on the abdomen at the attachment site of the umbilical cord.",
-   "desc": "Scarred area on the abdomen after detachment of the umbilical cord",
+   "concept": "Perception",
+   "wiki": "Perception",
+   "oneline": "Perception (from Latin  perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment.",
+   "desc": "Interpretation of sensory information",
    "p": [
-    "The navel (clinically known as the umbilicus; pl.: umbilici or umbilicuses; also known as the belly button or tummy button) is a protruding, flat, or hollowed area on the abdomen at the attachment site of the umbilical cord."
+    "Perception (from Latin  perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves.",
+    "Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception.",
+    "Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception."
    ],
    "deck": "Glossary of philosophy",
    "n": 789,
-   "of": 795
+   "of": 794
   }
  },
  "words": [
