@@ -1,25 +1,5 @@
 [
  {
-  "n": "CBC",
-  "s": "top",
-  "u": "https://www.cbc.ca/webfeed/rss/rss-topstories"
- },
- {
-  "n": "CBC",
-  "s": "canada",
-  "u": "https://www.cbc.ca/webfeed/rss/rss-canada"
- },
- {
-  "n": "CBC",
-  "s": "world",
-  "u": "https://www.cbc.ca/webfeed/rss/rss-world"
- },
- {
-  "n": "CBC",
-  "s": "tech",
-  "u": "https://www.cbc.ca/webfeed/rss/rss-technology"
- },
- {
   "n": "Globe and Mail",
   "s": "canada",
   "u": "https://www.theglobeandmail.com/arc/outboundfeeds/rss/category/canada/"
@@ -58,11 +38,6 @@
   "n": "Ars Technica",
   "s": "tech",
   "u": "https://feeds.arstechnica.com/arstechnica/index"
- },
- {
-  "n": "New Scientist",
-  "s": "science",
-  "u": "https://www.newscientist.com/feed/home/"
  },
  {
   "n": "Deutsche Welle",
