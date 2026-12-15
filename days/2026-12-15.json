@@ -1,7 +1,7 @@
 {
  "v": 2,
  "date": "2026-12-15",
- "refreshed": "Gathered at 7:02 AM from 10 news outlets, Wikipedia and Etymon.",
+ "refreshed": "Gathered at 7:04 AM from 10 news outlets, Wikipedia and Etymon.",
  "sections": [
   "top",
   "world",
@@ -124,13 +124,6 @@
      "t": "2026-12-14T19:04:49.000Z"
     },
     {
-     "n": "BBC",
-     "u": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-     "h": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-     "l": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-     "t": "2026-12-15T04:14:31.000Z"
-    },
-    {
      "n": "Deutsche Welle",
      "u": "https://www.dw.com/en/brazil-indigenous-amazonian-leader-raoni-metuktire-dies/a-80224308?maca=en-rss-en-all-1573-rdf",
      "h": "Brazil: Indigenous Amazonian leader Raoni Metuktire dies",
@@ -143,6 +136,13 @@
      "h": "Brazil mourns Amazon defender Chief Raoni ahead of village burial",
      "l": "Brazil is in mourning for Raoni Metuktire, the Kayapo leader who spent five decades fighting to protect the Amazon and its Indigenous peoples.",
      "t": "2026-12-14T19:17:28.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "h": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "l": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+     "t": "2026-12-15T04:14:31.000Z"
     }
    ],
    "count": 4,
@@ -161,6 +161,43 @@
   },
   {
    "id": "s4",
+   "title": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+   "sec": "world",
+   "score": 9.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
+     "h": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+     "l": "Around two dozen employees will receive at least US$100,000",
+     "t": "2026-12-14T16:59:44.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "h": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "l": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+     "t": "2026-12-14T23:27:58.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+     "h": "Legendary investor Warren Buffett’s will revealed",
+     "l": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
+     "t": "2026-12-15T05:58:40.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Warren Buffett",
+     "d": "American investor and philanthropist (1930–2026)",
+     "x": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time."
+    }
+   ]
+  },
+  {
+   "id": "s5",
    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
    "sec": "world",
    "score": 9.5,
@@ -197,41 +234,6 @@
    ]
   },
   {
-   "id": "s5",
-   "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
-   "sec": "world",
-   "score": 8,
-   "sources": [
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
-     "h": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
-     "l": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
-     "t": "2026-12-15T11:48:47.000Z"
-    },
-    {
-     "n": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-     "h": "What's at stake as Trump and Xi meet for the fourth time this year?",
-     "l": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
-     "t": "2026-12-15T08:47:52.000Z"
-    }
-   ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Donald Trump",
-     "d": "President of the United States (2017–2021; since 2025)",
-     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
-    },
-    {
-     "t": "Xi",
-     "d": "Topics referred to by the same term",
-     "x": "Xi is the 14th letter of the Greek alphabet."
-    }
-   ]
-  },
-  {
    "id": "s6",
    "title": "Serbian explosives factory blast threatens Europe's tight TNT supply",
    "sec": "world",
@@ -252,20 +254,13 @@
      "t": "2026-12-14T20:58:33.000Z"
     }
    ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Serbian",
-     "d": "Topics referred to by the same term",
-     "x": "Serbian may refer to:"
-    }
-   ]
+   "count": 2
   },
   {
    "id": "s7",
    "title": "Colombia cuts diplomatic ties with Cuba and Nicaragua",
    "sec": "world",
-   "score": 7.1,
+   "score": 7,
    "sources": [
     {
      "n": "Deutsche Welle",
@@ -312,14 +307,7 @@
      "t": "2026-12-15T01:38:39.000Z"
     }
    ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Porter",
-     "d": "Topics referred to by the same term",
-     "x": "Porter may refer to:"
-    }
-   ]
+   "count": 2
   },
   {
    "id": "s9",
@@ -348,7 +336,7 @@
    "id": "s10",
    "title": "Venezuela’s Rodriguez pardons 1,200 people in major amnesty push",
    "sec": "world",
-   "score": 6.4,
+   "score": 6.3,
    "sources": [
     {
      "n": "France 24",
@@ -369,39 +357,9 @@
   },
   {
    "id": "s11",
-   "title": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-   "sec": "world",
-   "score": 6.4,
-   "sources": [
-    {
-     "n": "Globe and Mail",
-     "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
-     "h": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-     "l": "Around two dozen employees will receive at least US$100,000",
-     "t": "2026-12-14T16:59:44.000Z"
-    },
-    {
-     "n": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-     "h": "Billionaire Warren Buffett leaves millions for longtime employees",
-     "l": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-     "t": "2026-12-14T23:27:58.000Z"
-    }
-   ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Warren Buffett",
-     "d": "American investor and philanthropist (1930–2026)",
-     "x": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time."
-    }
-   ]
-  },
-  {
-   "id": "s12",
    "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
    "sec": "world",
-   "score": 5.9,
+   "score": 6.1,
    "sources": [
     {
      "n": "Al Jazeera",
@@ -428,7 +386,7 @@
    ]
   },
   {
-   "id": "s13",
+   "id": "s12",
    "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
    "sec": "canada",
    "score": 5.8,
@@ -448,17 +406,10 @@
      "t": "2026-12-14T18:07:03.000Z"
     }
    ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Brooklyn Avenue",
-     "d": "Topics referred to by the same term",
-     "x": "Brooklyn Avenue may refer to:"
-    }
-   ]
+   "count": 2
   },
   {
-   "id": "s14",
+   "id": "s13",
    "title": "Canadian pilot who dropped leaflets over Cuba arrested while walking dog on highway",
    "sec": "canada",
    "score": 5.6,
@@ -481,7 +432,7 @@
    "count": 2
   },
   {
-   "id": "s15",
+   "id": "s14",
    "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
    "sec": "tech",
    "score": 5,
@@ -497,7 +448,7 @@
    "count": 1
   },
   {
-   "id": "s16",
+   "id": "s15",
    "title": "A timeline of cyberattacks and data breaches that hit Canadians in 2026",
    "sec": "canada",
    "score": 4.9,
@@ -513,7 +464,7 @@
    "count": 1
   },
   {
-   "id": "s17",
+   "id": "s16",
    "title": "After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
    "sec": "canada",
    "score": 4.9,
@@ -526,17 +477,10 @@
      "t": "2026-12-15T11:00:00.000Z"
     }
    ],
-   "count": 1,
-   "bg": [
-    {
-     "t": "Paul Wong",
-     "d": "Topics referred to by the same term",
-     "x": "Paul Wong may refer to:"
-    }
-   ]
+   "count": 1
   },
   {
-   "id": "s18",
+   "id": "s17",
    "title": "Dangerous AI incident could be weeks away, warns PM",
    "sec": "tech",
    "score": 4.9,
@@ -552,7 +496,7 @@
    "count": 1
   },
   {
-   "id": "s19",
+   "id": "s18",
    "title": "In 2026, AI entertainment was still too sloppy for its own good",
    "sec": "tech",
    "score": 4.8,
@@ -568,7 +512,7 @@
    "count": 1
   },
   {
-   "id": "s20",
+   "id": "s19",
    "title": "OPP investigating MAID deaths reported by provincial coroner’s office",
    "sec": "canada",
    "score": 4.7,
@@ -584,7 +528,7 @@
    "count": 1
   },
   {
-   "id": "s21",
+   "id": "s20",
    "title": "Karan Johar on ending 'Koffee', single parenting and AI",
    "sec": "tech",
    "score": 4.6,
@@ -600,7 +544,7 @@
    "count": 1
   },
   {
-   "id": "s22",
+   "id": "s21",
    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
    "sec": "tech",
    "score": 4.6,
@@ -616,7 +560,7 @@
    "count": 1
   },
   {
-   "id": "s23",
+   "id": "s22",
    "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
    "sec": "science",
    "score": 4.2,
@@ -632,7 +576,7 @@
    "count": 1
   },
   {
-   "id": "s24",
+   "id": "s23",
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "sec": "tech",
    "score": 3.8,
@@ -648,7 +592,7 @@
    "count": 1
   },
   {
-   "id": "s25",
+   "id": "s24",
    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
    "sec": "science",
    "score": 3.5,
@@ -664,7 +608,7 @@
    "count": 1
   },
   {
-   "id": "s26",
+   "id": "s25",
    "title": "First area opens in nature reserve expansion project",
    "sec": "science",
    "score": 3.5,
@@ -680,7 +624,7 @@
    "count": 1
   },
   {
-   "id": "s27",
+   "id": "s26",
    "title": "One of the biggest assumptions about dark matter may be wrong",
    "sec": "science",
    "score": 3.4,
@@ -696,7 +640,7 @@
    "count": 1
   },
   {
-   "id": "s28",
+   "id": "s27",
    "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
    "sec": "science",
    "score": 3.3,
@@ -712,7 +656,7 @@
    "count": 1
   },
   {
-   "id": "s29",
+   "id": "s28",
    "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
    "sec": "science",
    "score": 2.9,
@@ -832,36 +776,16 @@
    "w": "G20"
   },
   {
-   "t": "Xi",
-   "w": "Xi"
-  },
-  {
-   "t": "Serbian",
-   "w": "Serbian"
+   "t": "Warren Buffett",
+   "w": "Warren Buffett"
   },
   {
    "t": "Nicaragua",
    "w": "Nicaragua"
   },
   {
-   "t": "Porter",
-   "w": "Porter"
-  },
-  {
-   "t": "Warren Buffett",
-   "w": "Warren Buffett"
-  },
-  {
    "t": "West Bengal",
    "w": "West Bengal"
-  },
-  {
-   "t": "Brooklyn Avenue",
-   "w": "Brooklyn Avenue"
-  },
-  {
-   "t": "Paul Wong",
-   "w": "Paul Wong"
   }
  ]
 }
