@@ -9,24 +9,30 @@ import { api, intros } from './wp.mjs';
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const SOURCES = {
-  mind: ['List of cognitive biases', 'List of psychological effects', 'List of memory biases', 'Outline of psychology'],
+  mind: ['List of cognitive biases', 'List of psychological effects', 'Outline of psychology'],
   tech: ['List of emerging technologies', 'Outline of computer science', 'List of unsolved problems in physics', 'Outline of technology'],
   ideas: ['Glossary of philosophy', 'List of fallacies', 'List of paradoxes', 'List of thought experiments'],
 };
 // Short descriptions that mark a person, a work, a place or an organisation rather than a concept.
-const NOT_CONCEPT = /\b(born|died|\d{3,4}s?\b|philosopher|psychologist|psychiatrist|scientist|physicist|economist|mathematician|writer|author|novelist|poet|politician|company|corporation|journal|magazine|university|college|institute|organi[sz]ation|society|association|book|novel|film|album|song|band|television|series|city|town|country|village|river|state of|programming language|software|website|video game|list of|wikimedia)\b/i;
+const NOT_CONCEPT = /\b(born|died|\d{3,4}s?\b|philosopher|psychologist|psychiatrist|scientist|physicist|economist|mathematician|writer|author|novelist|poet|politician|company|corporation|publisher|press|foundation|museum|agency|brand|manufacturer|newspaper|award|prize|conference|war|battle|journal|magazine|university|college|institute|organi[sz]ation|society|association|book|novel|film|album|song|band|television|series|city|town|country|village|river|state of|programming language|software|website|video game|list of|wikimedia)\b/i;
 const NOT_TITLE = /^(List of|Outline of|Index of|Glossary of|Timeline of|History of|Category:|Portal:|Template:|Wikipedia:|Help:|File:)|\(disambiguation\)|\d{4}/;
 
+// The articles a list links to in its own body, read from the wikitext, so the navigation boxes
+// and "See also" sections at the bottom of the page don't bring in unrelated articles.
+const TAIL = /^==\s*(See also|References|Notes|Footnotes|External links|Further reading|Bibliography|Sources|Citations|Works cited)\s*==/im;
 async function linksOf(title) {
+  const r = await api({ action: 'parse', page: title, prop: 'wikitext', redirects: '1' });
+  let text = r?.parse?.wikitext || '';
+  const cut = text.search(TAIL);
+  if (cut > 0) text = text.slice(0, cut);
+  text = text.replace(/<ref[^>]*\/>/g, '').replace(/<ref[\s\S]*?<\/ref>/g, '').replace(/<!--[\s\S]*?-->/g, '');
   const out = [];
-  let cont = {};
-  for (let i = 0; i < 20; i++) {
-    const r = await api({ action: 'query', prop: 'links', plnamespace: '0', pllimit: 'max', redirects: '1', titles: title, ...cont });
-    for (const p of r?.query?.pages || []) for (const l of p.links || []) out.push(l.title);
-    if (!r?.continue) break;
-    cont = r.continue;
+  for (const m of text.matchAll(/\[\[([^\]|#]+)(?:#[^\]|]*)?(?:\|[^\]]*)?\]\]/g)) {
+    const t = m[1].replace(/_/g, ' ').trim();
+    if (!t || t.includes(':')) continue;
+    out.push(t[0].toUpperCase() + t.slice(1));
   }
-  return out;
+  return [...new Set(out)];
 }
 
 // A seeded shuffle, so the order is fixed and the same on every rebuild.

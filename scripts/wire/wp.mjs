@@ -4,11 +4,22 @@ const API = 'https://en.wikipedia.org/w/api.php';
 const REST = 'https://en.wikipedia.org/api/rest_v1';
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
-export async function getJSON(url, tries = 3) {
+// One request at a time, a short gap between them, and a proper wait when Wikipedia says to slow down.
+let last = 0;
+export async function getJSON(url, tries = 5) {
   for (let i = 1; ; i++) {
+    const gap = 250 - (Date.now() - last);
+    if (gap > 0) await sleep(gap);
+    last = Date.now();
     try {
       const res = await fetch(url, { headers: { 'User-Agent': UA, 'Api-User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(20000) });
       if (res.status === 404) return null;
+      if (res.status === 429 || res.status === 503) {
+        const wait = Math.min(60, Number(res.headers.get('retry-after')) || 5 * i);
+        if (i >= tries) throw new Error(`${res.status} ${url}`);
+        await sleep(wait * 1000);
+        continue;
+      }
       if (!res.ok) throw new Error(`${res.status} ${url}`);
       return await res.json();
     } catch (e) {
