@@ -6,7 +6,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync, appendFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { parseFeed, group, words, names, clip, plain } from './text.mjs';
+import { parseFeed, group, words, names, phrases, clip, plain } from './text.mjs';
 import { featured, intros, search, links, getJSON, articleUrl } from './wp.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
@@ -37,16 +37,19 @@ const recent = readdirSync(daysDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.te
 
 /* ---------------- 1. news feeds ---------------- */
 const FEEDS = JSON.parse(readFileSync(join(here, 'feeds.json'), 'utf8'));
+// The 6,000 most common English words: kept out of the Words tab and out of name lookups.
+const COMMON = new Set(readFileSync(join(here, 'common-words.txt'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.trim().toLowerCase()));
 const since = Date.now() - 30 * 3600 * 1000;
 const items = [];
 const feedLog = [];
 await Promise.all(
   FEEDS.map(async (f, order) => {
     try {
-      const res = await fetch(f.u, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyBrief/2.0; +https://github.com/updownupdown/daily)' }, signal: AbortSignal.timeout(20000) });
+      const res = await fetch(f.u, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyBrief/2.0; +https://github.com/updownupdown/daily)', Accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.5' }, signal: AbortSignal.timeout(30000) });
       if (!res.ok) throw new Error(String(res.status));
       const got = parseFeed(await res.text());
-      const fresh = got.filter((x) => !x.t || Date.parse(x.t) >= since).slice(0, 40);
+      // Newsletters and quizzes aren't stories.
+      const fresh = got.filter((x) => (!x.t || Date.parse(x.t) >= since) && !/^(morning|evening|weekend) (update|briefing)\b|\bnews quiz\b|^(watch|listen|live)\s*[:|]/i.test(x.title)).slice(0, 40);
       fresh.forEach((x, rank) => items.push({ ...x, src: f.n, sec: f.s, order, rank }));
       feedLog.push(`${f.n} ${f.s}: ${fresh.length}/${got.length}`);
     } catch (e) {
@@ -111,19 +114,32 @@ for (const s of stories.slice(0, 18)) {
   // First choice: an "In the news" item on Wikipedia's front page that tells the same story.
   const match = itn.find((n) => { let k = 0; for (const w of sw) if (n.w.has(w)) k++; return k >= 3 && nm.some((x) => n.w.has(x)); });
   if (match) {
-    bgTitles.set(s.id, match.titles.slice(0, 3));
+    bgTitles.set(s.id, match.titles.filter((t) => !/^(List of|Outline of|Index of)/.test(t)).slice(0, 3));
     continue;
   }
-  // Otherwise Wikipedia's search, on the names in the headline.
-  const q = names(s.title).slice(0, 4).join(' ');
-  if (!q) continue;
-  try {
-    const found = await search(q, 4);
-    const qs = new Set(words(q));
-    bgTitles.set(s.id, found.filter((t) => words(t).some((w) => qs.has(w))).slice(0, 2));
-  } catch (e) {
-    log(`search "${q}" failed: ${e.message}`);
+  // Otherwise Wikipedia's search, once for each name in the headline ("G20", "Warren Buffett").
+  // An article counts only if every word of its title is in the headline, so a search for
+  // "Trump" can't bring back a relative's biography.
+  const toks = (t) => t.toLowerCase().replace(/[^\p{L}\p{N}\s-]/gu, ' ').split(/\s+/).filter(Boolean);
+  const head = ` ${toks(s.title).join(' ')} `;
+  const first = toks(s.title)[0];
+  const ok = (t, q) => {
+    if (!t || /^(List of|Outline of|Index of)/.test(t) || /\d{4}/.test(t)) return false;
+    if (toks(t).every((w) => head.includes(` ${w} `))) return true; // "G20", "Paul Wong (artist)"
+    // Or the top hit is a fuller name for the same thing: "Netanyahu" -> "Benjamin Netanyahu".
+    return !/[(),]/.test(t) && toks(t).length <= 3 && ` ${toks(t).join(' ')} `.includes(` ${toks(q).join(' ')} `);
+  };
+  const got = [];
+  for (const q of phrases(s.title).filter((q) => !(q.toLowerCase() === first && COMMON.has(first))).slice(0, 3)) {
+    try {
+      const top = (await search(q, 1))[0];
+      if (ok(top, q) && !got.includes(top)) got.push(top);
+    } catch (e) {
+      log(`search "${q}" failed: ${e.message}`);
+    }
+    if (got.length >= 2) break;
   }
+  if (got.length) bgTitles.set(s.id, got);
 }
 const info = await intros([...bgTitles.values()].flat(), { sentences: 3 }).catch(() => new Map());
 const wiki = [];
@@ -170,7 +186,9 @@ for (const tab of ['mind', 'tech', 'ideas']) {
   const inDeck = new Set(cards);
   for (const s of stories) {
     for (const b of s.bg || []) {
-      const hit = [...(bgLinks.get(b.t) || [])].find((t) => inDeck.has(t) && !used.has(t));
+      // Only a card the story itself names, in its headline or its background text, so the link is a real one.
+      const said = `${s.title} ${b.x}`.toLowerCase();
+      const hit = [...(bgLinks.get(b.t) || [])].find((t) => inDeck.has(t) && !used.has(t) && said.includes(t.replace(/ \(.*\)$/, '').toLowerCase()));
       if (hit) { pick = hit; why = `Linked from Wikipedia's article on ${b.t}, behind the story “${s.title}”.`; break; }
     }
     if (pick) break;
@@ -200,6 +218,7 @@ try {
   const tuples = Array.isArray(idx) ? idx : idx?.words || idx?.index || [];
   const byWord = new Map();
   for (const t of tuples) if (Array.isArray(t)) byWord.set(String(t[1]).toLowerCase(), t);
+  const common = COMMON;
   const usedW = new Set(recent.slice(0, 90).flatMap((d) => (d.words || []).map((w) => String(w.w).toLowerCase())));
   const cands = [];
   stories.forEach((s, si) => {
@@ -209,7 +228,8 @@ try {
       const w = tk.replace(/[^A-Za-z-]/g, '');
       if (w.length < 5 || (i > 0 && /^[A-Z]/.test(w))) return; // leave names out
       const t = byWord.get(w.toLowerCase());
-      if (!t || t[5] === 1 || usedW.has(w.toLowerCase())) return;
+      const lw = w.toLowerCase();
+      if (!t || t[5] === 1 || usedW.has(lw) || common.has(lw) || common.has(lw.replace(/(es|s|ed|ing)$/, ''))) return;
       cands.push({ t, story: s.title, score: t[5] * 10 - si });
     });
   });

@@ -65,6 +65,21 @@ export function names(s) {
   return out;
 }
 
+/** Runs of capitalised words in a headline, as names to look up: "Warren Buffett", "G20". */
+export function phrases(s) {
+  const toks = String(s).replace(/[:;,.!?“”"‘()]/g, ' | ').split(/\s+/);
+  const out = [];
+  let cur = [];
+  toks.forEach((tk, i) => {
+    const w = tk.replace(/[^\p{L}\p{N}'’-]/gu, '').replace(/['’]s$/, '');
+    const cap = w.length > 1 && /^\p{Lu}/u.test(w) && !(i === 0 && STOP.has(w.toLowerCase()));
+    if (cap && tk !== '|') cur.push(w);
+    else if (cur.length) { out.push(cur.join(' ')); cur = []; }
+  });
+  if (cur.length) out.push(cur.join(' '));
+  return [...new Set(out)].sort((a, b) => b.split(' ').length - a.split(' ').length);
+}
+
 /** Groups items that tell the same story. Items need .title; returns arrays of items. */
 export function group(items) {
   const keys = items.map((it) => {
