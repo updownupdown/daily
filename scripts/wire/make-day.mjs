@@ -209,8 +209,8 @@ for (const tab of ['mind', 'tech', 'ideas']) {
     continue;
   }
   const cards = deck.cards;
-  // Not a card shown on another day, or in another tab today ("Artificial intelligence" sits in two decks).
-  const used = new Set([...recent.map((d) => d.learn?.[tab]?.wiki || d.learn?.[tab]?.concept), ...Object.values(learn).map((l) => l.wiki)].filter(Boolean));
+  // Not a card shown on another day or in another tab ("Artificial intelligence" sits in two decks).
+  const used = new Set([...recent.flatMap((d) => Object.values(d.learn || {}).map((l) => l?.wiki || l?.concept)), ...Object.values(learn).map((l) => l.wiki)].filter(Boolean));
   let pick = null;
   let why = '';
   // A card that today's news links to comes first, if one hasn't been shown yet.
@@ -219,7 +219,8 @@ for (const tab of ['mind', 'tech', 'ideas']) {
     for (const b of s.bg || []) {
       // Only a card the story itself names, in its headline or its background text, so the link is a real one.
       const said = `${s.title} ${b.x}`.toLowerCase();
-      const hit = [...(bgLinks.get(b.t) || [])].find((t) => inDeck.has(t) && !used.has(t) && said.includes(t.replace(/ \(.*\)$/, '').toLowerCase()));
+      // A one-word title ("Inflation", "Perception") is too broad to count as the story's concept.
+      const hit = [...(bgLinks.get(b.t) || [])].find((t) => inDeck.has(t) && !used.has(t) && / /.test(t.replace(/ \(.*\)$/, '')) && said.includes(t.replace(/ \(.*\)$/, '').toLowerCase()));
       if (hit) { pick = hit; why = `Linked from Wikipedia's article on ${b.t}, behind the story “${s.title}”.`; break; }
     }
     if (pick) break;
