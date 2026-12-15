@@ -15,7 +15,9 @@ const SOURCES = {
 };
 // Short descriptions that mark a person, a work, a place or an organisation rather than a concept.
 const NOT_CONCEPT = /\b(born|died|\d{3,4}s?\b|philosopher|psychologist|psychiatrist|scientist|physicist|economist|mathematician|writer|author|novelist|poet|politician|company|corporation|publisher|press|foundation|museum|agency|brand|manufacturer|newspaper|award|prize|conference|war|battle|journal|magazine|university|college|institute|organi[sz]ation|society|association|book|novel|film|album|song|band|television|series|city|town|country|village|river|state of|programming language|software|website|video game|list of|wikimedia)\b/i;
-const NOT_TITLE = /^(List of|Outline of|Index of|Glossary of|Timeline of|History of|Category:|Portal:|Template:|Wikipedia:|Help:|File:)|\(disambiguation\)|\d{4}/;
+const NOT_TITLE = /^(List of|Outline of|Index of|Glossary of|Timeline of|History of|Professor|Category:|Portal:|Template:|Wikipedia:|Help:|File:)|\(disambiguation\)|\d{4}|\d+(st|nd|rd|th)-century|\bin [A-Z][a-z]+$|\b(history|Corporation|Inc|Ltd|Classification System)\b/;
+// Religions and faith movements come in through the philosophy glossary; they make poor one-day cards.
+const NOT_DESC_EXTRA = /\b(religion|religious|sect|denomination|deity|scripture)\b/i;
 
 // The articles a list links to in its own body, read from the wikitext, so the navigation boxes
 // and "See also" sections at the bottom of the page don't bring in unrelated articles.
@@ -58,7 +60,7 @@ for (const [tab, lists] of Object.entries(SOURCES)) {
     for (const t of titles) {
       const x = info.get(t);
       if (!x || x.disambig || seen.has(x.title)) continue;
-      if (NOT_TITLE.test(x.title) || NOT_CONCEPT.test(x.desc)) continue;
+      if (NOT_TITLE.test(x.title) || NOT_CONCEPT.test(x.desc) || NOT_DESC_EXTRA.test(x.desc)) continue;
       if (x.extract.length < 120) continue;
       seen.add(x.title);
       keep.push(x.title);
