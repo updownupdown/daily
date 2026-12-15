@@ -1,0 +1,24 @@
+name: Build concept decks
+
+# Run by hand. Builds the Mind, Tech and Ideas decks from lists on Wikipedia and saves them.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/wire/build-decks.mjs
+      - run: |
+          git config user.name "Daily decks job"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add decks
+          git diff --cached --quiet || (git commit -m "Concept decks" && git push)

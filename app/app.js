@@ -11,7 +11,7 @@ const safeUrl = (u) => (/^https:\/\//.test(u || '') ? esc(u) : '#');
 const link = (u, text) => `<a href="${safeUrl(u)}" target="_blank" rel="noopener">${esc(text)}</a>`;
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const TZ = 'America/Toronto';
-const PUBLISH_HOUR = 5; // a new day lands by 5 AM Toronto time
+const PUBLISH_HOUR = 7; // the morning job runs at 6 AM Toronto time; GitHub can start it a little late
 const RECHECK_MS = 5 * 60 * 1000;
 
 const svg = (body, w = 1.9) =>
@@ -158,10 +158,10 @@ function setStatus(date) {
       text = "Today's brief · up to date";
       tone = 'ok';
     } else if (f === 'early') {
-      text = 'Up to date · next at 5 AM';
+      text = 'Up to date · next at 6 AM';
       tone = 'ok';
     } else {
-      text = "Today's brief isn't in yet";
+      text = "Today's news isn't in yet";
       tone = 'warn';
     }
   }
@@ -205,6 +205,7 @@ function route() {
   if (parts[0] === 'settings') return { view: 'settings' };
   if (parts[0] === 'weather') return { view: 'weather' };
   if (parts[0] === 'wiki' && parts[1]) return { view: 'wiki', arg: safeDecode(parts.slice(1).join('/')) };
+  if (parts[0] === 'story' && DATE_RE.test(parts[1] || '') && parts[2]) return { view: 'story', arg: `${parts[1]}/${parts[2]}` };
   const date = DATE_RE.test(parts[0] || '') ? parts[0] : null;
   const tab = date ? parts[1] || 'today' : 'today';
   return { view: 'day', date, tab };
@@ -220,8 +221,8 @@ const dayHref = (date, tab = 'today') => `#/${date}${tab === 'today' ? '' : '/' 
 
 async function render() {
   const r = route();
-  if (r.view === 'archive' || r.view === 'settings' || r.view === 'weather' || r.view === 'wiki') {
-    if (!rendered) await renderDay(INDEX.latest, 'today');
+  if (r.view === 'archive' || r.view === 'settings' || r.view === 'weather' || r.view === 'wiki' || r.view === 'story') {
+    if (!rendered) await renderDay(r.view === 'story' ? r.arg.split('/')[0] : INDEX.latest, 'today');
     return openSheet(r.view, r.arg);
   }
   closeSheet();
@@ -311,10 +312,21 @@ async function renderDay(date, tab) {
   rendered = `${date}/${tab}`;
   dayTitle = tab === 'today' ? `Daily · ${shortDate(date)}` : `${TABS.find((t) => t.id === tab).label} · Daily`;
   document.title = dayTitle;
-  if (tab === 'deep') return show(viewDeep(day));
-  if (tab === 'words') return show(viewWords(day, date));
-  if (tab === 'mind' || tab === 'tech' || tab === 'ideas') return show(viewLearn(day, date, tab));
-  show(viewToday(day, date));
+  if (isWire(day)) {
+    if (tab === 'words') return show(viewWords2(day, date));
+    if (tab === 'mind' || tab === 'tech' || tab === 'ideas') {
+      const html = await viewConcept(day, date, tab);
+      if (rendered !== `${date}/${tab}`) return;
+      return show(html);
+    }
+    show(viewWire(day, date));
+    wireWire(day, date);
+  } else {
+    if (tab === 'deep') return show(viewDeep(day));
+    if (tab === 'words') return show(viewWords(day, date));
+    if (tab === 'mind' || tab === 'tech' || tab === 'ideas') return show(viewLearn(day, date, tab));
+    show(viewToday(day, date));
+  }
   if (date === INDEX.latest) mountWeather();
   document.querySelectorAll('[data-go]').forEach((b) => b.addEventListener('click', () => (location.hash = dayHref(date, b.dataset.go))));
 }
@@ -430,6 +442,172 @@ function viewWords(day) {
   </div>`;
 }
 
+/* ---------------- v2 days: the news wire (from Dec 15, 2026) ---------------- */
+const isWire = (day) => day?.v === 2;
+const SEC_LABEL = { top: 'Top', world: 'World', canada: 'Canada', tech: 'Tech', science: 'Science' };
+let WIRE_SEC = 'top';
+const storyHref = (date, id) => `#/story/${date}/${id}`;
+const outletList = (s) => {
+  const names = [...new Set((s.sources || []).map((x) => x.n))];
+  const more = (s.count || names.length) - names.length;
+  return names.join(' · ') + (more > 0 ? ` · ${more} more` : '');
+};
+
+function wireList(day, date, sec) {
+  const list = (day.stories || []).filter((s) => sec === 'top' || s.sec === sec);
+  const shown = sec === 'top' ? list.slice(0, 12) : list;
+  if (!shown.length) return `<p class="w-none">No ${esc(SEC_LABEL[sec] || sec)} stories came in this morning.</p>`;
+  return `<ol class="wire">${shown
+    .map(
+      (s) => `<li class="w-story" data-part="${esc(s.title)}">
+      <a href="${storyHref(date, esc(s.id))}">
+        <span class="w-meta"><span class="w-sec" data-sec="${esc(s.sec)}">${esc(SEC_LABEL[s.sec] || s.sec)}</span>${
+          (s.count || 1) > 1 ? `<span class="w-count">${esc(s.count)} outlets</span>` : ''
+        }</span>
+        <span class="w-title">${esc(s.title)}</span>
+        <span class="w-outlets">${esc(outletList(s))}</span>
+        ${s.bg?.length ? `<span class="w-bg">Background: ${esc(s.bg.map((b) => b.t).join(', '))}</span>` : ''}
+      </a>
+    </li>`
+    )
+    .join('')}</ol>`;
+}
+
+function viewWire(day, date) {
+  const secs = (day.sections || ['top', 'world', 'canada', 'tech', 'science']).filter((k) => k === 'top' || (day.stories || []).some((s) => s.sec === k));
+  if (!secs.includes(WIRE_SEC)) WIRE_SEC = 'top';
+  const chips = `<div class="w-chips" role="tablist" aria-label="Sections" data-noswipe>${secs
+    .map((k) => `<button type="button" role="tab" class="w-chip" data-sec="${k}" aria-selected="${k === WIRE_SEC}">${esc(SEC_LABEL[k] || k)}</button>`)
+    .join('')}</div>`;
+  const cards = [];
+  for (const k of ['mind', 'tech', 'ideas']) {
+    const l = day.learn?.[k];
+    if (l) cards.push({ go: k, k: LEARN_LABEL[k], t: l.concept, d: l.oneline });
+  }
+  if (day.words?.length) cards.push({ go: 'words', k: 'Words', t: day.words.map((w) => w.w).join(', '), d: 'Where they come from, from Etymon.' });
+  const order = ['mind', 'words', 'tech', 'ideas'];
+  cards.sort((a, b) => order.indexOf(a.go) - order.indexOf(b.go));
+  const deeper = cards.length
+    ? `<section class="deeper" aria-labelledby="deeper-h"><h2 id="deeper-h">Learn something</h2><p class="sub">Today's concepts from Wikipedia, and words from the headlines.</p><div class="cards">${cards
+        .map((c) => `<button class="card" type="button" data-go="${c.go}" style="--c:var(--t-${c.go})"><span class="k">${esc(c.k)}</span><span class="t">${esc(c.t)}</span>${c.d ? `<span class="d">${esc(trim(c.d, 110))}</span>` : ''}</button>`)
+        .join('')}</div></section>`
+    : '';
+  const otd = day.onthisday?.length
+    ? `<section class="otd" aria-labelledby="otd-h"><h2 id="otd-h">On this day</h2><ul>${day.onthisday
+        .map((e) => `<li><span class="yr">${esc(e.y)}</span><p>${e.w ? `<a class="wk-link" href="#/wiki/${encodeURIComponent(e.w)}">${esc(e.t)}</a>` : esc(e.t)}</p></li>`)
+        .join('')}</ul></section>`
+    : '';
+  return `<div class="wrap">
+    ${date === INDEX.latest ? '<div class="wx-slot" id="wx-slot"></div>' : ''}
+    <p class="dateline">${esc(longDate(date))}</p>
+    <h1 class="headline">${date === todayTO() ? "Today's news" : 'The news'}</h1>
+    ${listenBtn(date, 'today')}
+    ${chips}
+    <div id="wire-list">${wireList(day, date, WIRE_SEC)}</div>
+    ${deeper}
+    ${otd}
+    ${footerWire(day)}
+  </div>`;
+}
+function wireWire(day, date) {
+  document.querySelectorAll('.w-chip').forEach((b) =>
+    b.addEventListener('click', () => {
+      WIRE_SEC = b.dataset.sec;
+      document.querySelectorAll('.w-chip').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+      $('wire-list').innerHTML = wireList(day, date, WIRE_SEC);
+      WK.linkTerms($('wire-list'), WK.terms(day));
+    })
+  );
+}
+function footerWire(day) {
+  return `<footer class="site"><p>${esc(day.refreshed || '')}</p><p>Headlines are each outlet's own. Background and concepts are from Wikipedia, and word histories from Etymon.</p></footer>`;
+}
+
+async function fillStory(arg) {
+  const body = $('sheet-body');
+  const [date, id] = arg.split('/');
+  let day;
+  try {
+    day = await loadDay(date);
+  } catch {
+    body.innerHTML = `<div class="wk-wait">That story isn't available${navigator.onLine ? '' : ' offline'}.</div>`;
+    return;
+  }
+  if (sheetOpen !== 'story' || sheetArg !== arg) return;
+  const s = (day.stories || []).find((x) => x.id === id);
+  if (!s) {
+    body.innerHTML = `<div class="wk-wait">That story isn't in this day's news.</div>`;
+    return;
+  }
+  $('sheet-title').textContent = s.title;
+  const outlets = (s.sources || [])
+    .map(
+      (o) => `<li class="st-src"><span class="st-n">${esc(o.n)}</span><a href="${safeUrl(o.u)}" target="_blank" rel="noopener" class="st-h">${esc(o.h)}</a>${o.l ? `<p class="st-l">${esc(o.l)}</p>` : ''}</li>`
+    )
+    .join('');
+  const bg = (s.bg || [])
+    .map(
+      (b) => `<a class="st-bg" href="#/wiki/${encodeURIComponent(b.t)}"><span class="t">${esc(b.t)}</span>${b.d ? `<span class="d">${esc(b.d)}</span>` : ''}<span class="x">${esc(b.x)}</span><span class="more">Read on Wikipedia</span></a>`
+    )
+    .join('');
+  body.innerHTML = `<div class="st">
+    <p class="st-meta">${esc(SEC_LABEL[s.sec] || s.sec)} · ${esc(midDate(date))}${(s.count || 1) > 1 ? ` · covered by ${esc(s.count)} outlets` : ''}</p>
+    <h2 class="st-title">${esc(s.title)}</h2>
+    <h3 class="h-small">How each outlet tells it</h3>
+    <ul class="st-srcs">${outlets}</ul>
+    ${bg ? `<h3 class="h-small">Background</h3><div class="st-bgs">${bg}</div>` : ''}
+  </div>`;
+  body.scrollTop = 0;
+}
+
+async function viewConcept(day, date, tab) {
+  const l = day.learn[tab];
+  let recall = '';
+  const ago = addDays(date, -7);
+  if (INDEX.days.some((d) => d.date === ago)) {
+    try {
+      const old = await loadDay(ago);
+      const o = old.learn?.[tab];
+      if (o?.concept) recall = `<a class="recall" href="${dayHref(ago, tab)}"><span class="k">A week ago</span><span class="t">${esc(o.concept)}</span>${o.oneline ? `<span class="d">${esc(trim(o.oneline, 120))}</span>` : ''}</a>`;
+    } catch {
+      /* offline: skip the recall */
+    }
+  }
+  const deck = l.n && l.of ? `${LEARN_LABEL[tab]} deck · card ${l.n} of ${l.of}` : `${LEARN_LABEL[tab]} deck`;
+  return `<div class="wrap learn" data-tab="${tab}">
+    <span class="kind">${esc(deck)}</span>
+    <h1 class="concept" data-part="${esc(l.concept)}">${esc(l.concept)}</h1>
+    ${l.desc ? `<p class="c-desc">${esc(l.desc)}</p>` : ''}
+    ${listenBtn(date, tab)}
+    ${l.why ? `<p class="c-why"><b>From today's news.</b> ${esc(l.why)}</p>` : ''}
+    <div class="prose">${paras(l.p)}</div>
+    <p class="further"><a class="wk-link" href="#/wiki/${encodeURIComponent(l.wiki || l.concept)}">Read the full article</a></p>
+    ${recall}
+    ${footerWire(day)}
+  </div>`;
+}
+
+function viewWords2(day, date) {
+  const words = day.words
+    .map(
+      (x) => `<div class="word" data-part="${esc(x.w)}">
+      <h2>${esc(x.w)}</h2>
+      <p class="pos">${[x.pos, x.ipa ? `/${x.ipa.replace(/^\/|\/$/g, '')}/` : '', x.origin].filter(Boolean).map(esc).join(' · ')}</p>
+      ${x.sense ? `<p>${esc(x.sense)}</p>` : ''}
+      ${x.ety ? `<p><b>Origin.</b> ${esc(x.ety)}</p>` : ''}
+      ${x.story ? `<p class="w-from">From the headline “${esc(x.story)}”.</p>` : ''}
+      <p class="further">${link(x.etymon, 'Open in Etymon')}</p>
+    </div>`
+    )
+    .join('');
+  return `<div class="wrap learn" data-tab="words">
+    <span class="kind">Words</span>
+    <h1 class="concept">${day.words.length === 1 ? 'A word' : day.words.length === 2 ? 'Two words' : 'Three words'} from the headlines</h1>
+    ${listenBtn(date, 'words')}
+    <div style="margin-top:22px">${words}</div>
+    ${footerWire(day)}
+  </div>`;
+}
 
 
 /* ---------------- read aloud ---------------- */
@@ -696,18 +874,18 @@ let sheetOpen = null;
 let sheetArg = '';
 let sheetReturnFocus = null;
 function openSheet(kind, arg = '') {
-  const title = kind === 'wiki' ? arg : { archive: 'Archive', settings: 'Settings', weather: 'Weather' }[kind];
+  const title = kind === 'wiki' ? arg : { archive: 'Archive', settings: 'Settings', weather: 'Weather', story: 'Story' }[kind];
   document.title = `${title} · Daily`;
   const root = $('sheet-root');
-  if (sheetOpen !== kind || (kind === 'wiki' && sheetArg !== arg)) {
+  if (sheetOpen !== kind || ((kind === 'wiki' || kind === 'story') && sheetArg !== arg)) {
     if (!sheetOpen) sheetReturnFocus = document.activeElement;
     root.innerHTML = `<div class="scrim" data-close></div>
     <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
       <header class="sheet-head">
         <span class="ico" id="sheet-ico">${
-          kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : kind === 'wiki' ? '<svg class="wk-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z"/></svg>' : svg(ICON[kind], 1.9)
+          kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : kind === 'wiki' ? '<svg class="wk-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z"/></svg>' : svg(ICON[kind === 'story' ? 'today' : kind], 1.9)
         }</span>
-        <span class="sheet-titles"><h1 id="sheet-title">${esc(title)}</h1>${kind === 'wiki' ? '<span class="sheet-sub">Wikipedia</span>' : ''}${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
+        <span class="sheet-titles"><h1 id="sheet-title">${esc(title)}</h1>${kind === 'wiki' ? '<span class="sheet-sub">Wikipedia</span>' : ''}${kind === 'story' ? '<span class="sheet-sub">Headlines and background</span>' : ''}${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
         <button class="icon-btn" type="button" data-close aria-label="Close">${svg(ICON.close, 2)}</button>
       </header>
       <div class="sheet-body" id="sheet-body"></div>
@@ -722,6 +900,7 @@ function openSheet(kind, arg = '') {
     }
     else if (kind === 'weather') fillWeather();
     else if (kind === 'wiki') fillWiki(arg);
+    else if (kind === 'story') fillStory(arg);
     else fillSettings();
     root.querySelector('.sheet-head .icon-btn').focus({ preventScroll: true });
   }
@@ -951,8 +1130,8 @@ function briefLine() {
   const f = freshness();
   if (!ONLINE_INDEX) return { tone: 'warn', text: "Couldn't reach the site", small: latest ? `Showing the saved brief from ${midDate(latest)}.` : '' };
   if (f.state === 'current') return { tone: 'ok', text: "Today's brief is in", small: `${midDate(latest)}${at ? `, published at ${at}` : ''}.` };
-  if (f.state === 'early') return { tone: 'ok', text: 'Up to date', small: `The newest brief is ${midDate(latest)}. The next one lands by 5 AM.` };
-  return { tone: 'warn', text: "Today's brief isn't in yet", small: `It usually lands by 5 AM. The newest is ${latest ? midDate(latest) : 'none yet'}.` };
+  if (f.state === 'early') return { tone: 'ok', text: 'Up to date', small: `The newest day is ${midDate(latest)}. The next one lands around 6 AM.` };
+  return { tone: 'warn', text: "Today's news isn't in yet", small: `It usually lands around 6 AM. The newest is ${latest ? midDate(latest) : 'none yet'}.` };
 }
 function appLine(state) {
   if (state === 'available') return { tone: 'busy', text: 'Updating the app', small: 'A newer version is ready. Reloading.' };
@@ -991,7 +1170,7 @@ function fillSettings() {
     </div>
     <div class="setting">
       <strong>Updates</strong>
-      <span class="sub">A new brief lands every morning by 5 AM Toronto time. The app checks each time you open it.</span>
+      <span class="sub">The news is gathered every morning at 6 AM Toronto time. The app checks each time you open it.</span>
       <div class="checks" id="checks">${checkRow(briefLine())}${checkRow(appLine('current'))}</div>
       <button class="btn" id="check" type="button">Check now</button>
     </div>

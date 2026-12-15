@@ -21,11 +21,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # The morning job calls this right after it pushes, so build from the newest main.
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Get the read-aloud audio
+      - name: Get the read-aloud audio made for earlier days
         run: |
           mkdir -p audio
           if git fetch --depth 1 origin audio; then git archive FETCH_HEAD | tar -x -C audio; fi

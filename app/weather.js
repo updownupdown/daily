@@ -1,6 +1,6 @@
 // Daily's weather: a forecast from Open-Meteo, fetched by the app itself (free, no key, no AI),
 // drawn as "lanes": conditions, temperature, rain or snow, and wind for the next 24 hours.
-// The day file only adds the "unusual one" explainer, written by the 5 AM run.
+// The day file only adds the "unusual one" explainer, written by the morning brief on older days.
 
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 

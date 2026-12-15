@@ -140,6 +140,7 @@ export function buildScript(day) {
     }
     if (clean.length) parts.push({ tab, label: String(label || tabName(tab)), cue, segs: clean });
   };
+  if (day.v === 2) return wireScript(day, add, H, SRC, parts);
   const has = { deep: !!day.deep, mind: !!day.learn?.mind, tech: !!day.learn?.tech, ideas: !!day.learn?.ideas, words: day.words?.length > 0 };
 
   // Today
@@ -175,6 +176,30 @@ export function buildScript(day) {
     if (l.think) add(tab, 'A question to sit with', [H('A question to sit with.'), l.think]);
   }
 
+  add(parts.at(-1)?.tab || 'today', 'The end', ["That's Daily for today."], 'section');
+  return parts;
+}
+
+/** The reading for news-wire days (from Dec 15, 2026), read by the phone's own voice. */
+function wireScript(day, add, H, SRC, parts) {
+  const join = (names) => (names.length < 2 ? names[0] || '' : `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`);
+  add('today', 'Daily', [H(`Daily, for ${spokenDate(day.date)}. The top stories.`)]);
+  for (const s of (day.stories || []).slice(0, 12)) {
+    const names = [...new Set((s.sources || []).map((x) => x.n))].slice(0, 3);
+    const line = (s.sources || []).find((x) => x.l)?.l || '';
+    add('today', s.title, [H(s.title), names.length ? SRC(`From ${join(names)}.`) : '', line], 'item');
+  }
+  for (const tab of ['mind', 'words', 'tech', 'ideas']) {
+    if (tab === 'words') {
+      (day.words || []).forEach((w, i) => {
+        add('words', w.w, [i === 0 ? H('Words section.') : '', H(`${w.w}${w.pos ? `, ${w.pos}` : ''}.`), w.sense || '', w.ety ? `Origin. ${w.ety}` : ''], i === 0 ? 'section' : 'item');
+      });
+      continue;
+    }
+    const l = day.learn?.[tab];
+    if (!l) continue;
+    add(tab, l.concept, [H(`${tabName(tab)} section.`), H(l.concept), ...(l.p || [l.oneline || ''])], 'section');
+  }
   add(parts.at(-1)?.tab || 'today', 'The end', ["That's Daily for today."], 'section');
   return parts;
 }

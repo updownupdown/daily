@@ -1,0 +1,255 @@
+#!/usr/bin/env node
+// The 6 AM job: builds days/<today>.json from public news feeds, Wikipedia and Etymon.
+// No AI and no paid service. Run by .github/workflows/morning.yml on GitHub's free runners.
+//   node scripts/wire/make-day.mjs            build today's day (Toronto date) unless it exists or it's before 6 AM
+//   node scripts/wire/make-day.mjs --force    build it now, replacing today's file
+import { readFileSync, writeFileSync, existsSync, readdirSync, appendFileSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { parseFeed, group, words, names, clip, plain } from './text.mjs';
+import { featured, intros, search, links, getJSON, articleUrl } from './wp.mjs';
+
+const here = dirname(fileURLToPath(import.meta.url));
+const root = join(here, '..', '..');
+const daysDir = join(root, 'days');
+const force = process.argv.includes('--force');
+const TZ = 'America/Toronto';
+const ETYMON = 'https://updownupdown.github.io/etymon/';
+const DECK_START = '2026-12-15';
+
+const nowTO = (() => {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
+  return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
+})();
+const date = nowTO.date;
+const outFile = join(daysDir, `${date}.json`);
+const setOutput = (k, v) => process.env.GITHUB_OUTPUT && appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+
+if (!force && (nowTO.hour < 6 || existsSync(outFile))) {
+  console.log(`Nothing to do: ${existsSync(outFile) ? `${date} is already built` : `it's ${nowTO.hour}:00 in Toronto, before 6 AM`}.`);
+  setOutput('made', 'false');
+  process.exit(0);
+}
+
+const log = (...a) => console.log(...a);
+const recent = readdirSync(daysDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f < `${date}.json`).sort().reverse().slice(0, 365)
+  .map((f) => { try { return JSON.parse(readFileSync(join(daysDir, f), 'utf8')); } catch { return null; } }).filter(Boolean);
+
+/* ---------------- 1. news feeds ---------------- */
+const FEEDS = JSON.parse(readFileSync(join(here, 'feeds.json'), 'utf8'));
+const since = Date.now() - 30 * 3600 * 1000;
+const items = [];
+const feedLog = [];
+await Promise.all(
+  FEEDS.map(async (f, order) => {
+    try {
+      const res = await fetch(f.u, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyBrief/2.0; +https://github.com/updownupdown/daily)' }, signal: AbortSignal.timeout(20000) });
+      if (!res.ok) throw new Error(String(res.status));
+      const got = parseFeed(await res.text());
+      const fresh = got.filter((x) => !x.t || Date.parse(x.t) >= since).slice(0, 40);
+      fresh.forEach((x, rank) => items.push({ ...x, src: f.n, sec: f.s, order, rank }));
+      feedLog.push(`${f.n} ${f.s}: ${fresh.length}/${got.length}`);
+    } catch (e) {
+      feedLog.push(`${f.n} ${f.s}: failed (${e.message})`);
+    }
+  })
+);
+log('Feeds:\n  ' + feedLog.sort().join('\n  '));
+// The same link can sit in two of an outlet's feeds; keep one.
+const byUrl = new Map();
+for (const it of items) if (!byUrl.has(it.url) || it.sec !== 'top') byUrl.set(it.url, it);
+const pool = [...byUrl.values()].sort((a, b) => (Date.parse(b.t || 0) || 0) - (Date.parse(a.t || 0) || 0));
+if (pool.length < 10) {
+  console.error(`Only ${pool.length} headlines came in, so the day wasn't built.`);
+  process.exit(1);
+}
+
+/* ---------------- 2. group into stories ---------------- */
+const SECTIONS = ['world', 'canada', 'tech', 'science'];
+let stories = group(pool).map((g) => {
+  const outlets = [...new Set(g.map((x) => x.src))];
+  const secCount = {};
+  for (const x of g) if (x.sec !== 'top') secCount[x.sec] = (secCount[x.sec] || 0) + 1;
+  // CBC's top-stories feed is mostly Canadian news when nothing else places it.
+  const sec = Object.entries(secCount).sort((a, b) => b[1] - a[1])[0]?.[0] || (outlets.includes('CBC') ? 'canada' : 'world');
+  const lead = g.slice().sort((a, b) => a.rank - b.rank || a.order - b.order)[0];
+  const newest = g.reduce((m, x) => Math.max(m, Date.parse(x.t || 0) || 0), 0);
+  const ageH = newest ? (Date.now() - newest) / 3600000 : 24;
+  const topRank = Math.min(...g.map((x) => x.rank));
+  const score = outlets.length * 3 + (g.some((x) => x.sec === 'top') ? 2 : 0) + Math.max(0, 2 - topRank / 5) - ageH / 12;
+  const seen = new Set();
+  const sources = [];
+  for (const x of g.sort((a, b) => a.rank - b.rank)) {
+    if (seen.has(x.src)) continue;
+    seen.add(x.src);
+    sources.push({ n: x.src, u: x.url, h: x.title, l: x.line, t: x.t });
+  }
+  return { title: lead.title, sec, score, sources: sources.slice(0, 6), count: outlets.length };
+});
+stories.sort((a, b) => b.score - a.score);
+// Keep the top 12 overall plus the best 6 of each section.
+const keep = new Set(stories.slice(0, 12));
+for (const s of SECTIONS) stories.filter((x) => x.sec === s).slice(0, 6).forEach((x) => keep.add(x));
+stories = stories.filter((x) => keep.has(x)).map((s, i) => ({ id: `s${i + 1}`, ...s, score: Math.round(s.score * 10) / 10 }));
+log(`Stories: ${stories.length} from ${pool.length} headlines`);
+
+/* ---------------- 3. Wikipedia background ---------------- */
+let feed = {};
+try {
+  feed = await featured(date);
+} catch (e) {
+  log(`Wikipedia's daily feed failed: ${e.message}`);
+}
+const itn = (feed.news || []).map((n) => {
+  const text = plain(n.story);
+  return { text, w: new Set(words(text)), titles: (n.links || []).map((l) => l.titles?.normalized || l.title).filter(Boolean) };
+});
+const bgTitles = new Map(); // story id -> [titles]
+for (const s of stories.slice(0, 18)) {
+  const sw = new Set(words(s.title + ' ' + (s.sources[0]?.l || '')));
+  const nm = names(s.title).map((x) => words(x)[0]).filter(Boolean);
+  // First choice: an "In the news" item on Wikipedia's front page that tells the same story.
+  const match = itn.find((n) => { let k = 0; for (const w of sw) if (n.w.has(w)) k++; return k >= 3 && nm.some((x) => n.w.has(x)); });
+  if (match) {
+    bgTitles.set(s.id, match.titles.slice(0, 3));
+    continue;
+  }
+  // Otherwise Wikipedia's search, on the names in the headline.
+  const q = names(s.title).slice(0, 4).join(' ');
+  if (!q) continue;
+  try {
+    const found = await search(q, 4);
+    const qs = new Set(words(q));
+    bgTitles.set(s.id, found.filter((t) => words(t).some((w) => qs.has(w))).slice(0, 2));
+  } catch (e) {
+    log(`search "${q}" failed: ${e.message}`);
+  }
+}
+const info = await intros([...bgTitles.values()].flat(), { sentences: 3 }).catch(() => new Map());
+const wiki = [];
+for (const s of stories) {
+  const bg = [];
+  for (const t of bgTitles.get(s.id) || []) {
+    const x = info.get(t);
+    if (!x || x.disambig || !x.extract || bg.some((b) => b.t === x.title)) continue;
+    bg.push({ t: x.title, d: x.desc, x: clip(x.extract, 420) });
+    // Underline the article's name where the headline uses it word for word.
+    const m = s.title.match(new RegExp(`\\b${x.title.replace(/ \(.*\)$/, '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\b`, 'i'));
+    if (m && wiki.length < 25 && !wiki.some((w) => w.t.toLowerCase() === m[0].toLowerCase())) wiki.push({ t: m[0], w: x.title });
+  }
+  if (bg.length) s.bg = bg;
+}
+log(`Background: ${stories.filter((s) => s.bg).length} stories`);
+
+const onthisday = (feed.onthisday || []).slice(0, 4).map((e) => ({ y: String(e.year), t: e.text, w: e.pages?.[0]?.titles?.normalized || '' }));
+
+/* ---------------- 4. concept decks ---------------- */
+const dayNo = Math.round((Date.parse(date + 'T12:00:00Z') - Date.parse(DECK_START + 'T12:00:00Z')) / 86400000);
+const LABEL = { mind: 'Mind', tech: 'Tech', ideas: 'Ideas' };
+const learn = {};
+const bgAll = [...new Set(stories.flatMap((s) => (s.bg || []).map((b) => b.t)))];
+let bgLinks = new Map();
+try {
+  bgLinks = await links(bgAll.slice(0, 30));
+} catch (e) {
+  log(`links failed: ${e.message}`);
+}
+for (const tab of ['mind', 'tech', 'ideas']) {
+  let deck;
+  try {
+    deck = JSON.parse(readFileSync(join(root, 'decks', `${tab}.json`), 'utf8'));
+  } catch {
+    log(`No ${tab} deck yet.`);
+    continue;
+  }
+  const cards = deck.cards;
+  const used = new Set(recent.map((d) => d.learn?.[tab]?.wiki || d.learn?.[tab]?.concept).filter(Boolean));
+  let pick = null;
+  let why = '';
+  // A card that today's news links to comes first, if one hasn't been shown yet.
+  const inDeck = new Set(cards);
+  for (const s of stories) {
+    for (const b of s.bg || []) {
+      const hit = [...(bgLinks.get(b.t) || [])].find((t) => inDeck.has(t) && !used.has(t));
+      if (hit) { pick = hit; why = `Linked from Wikipedia's article on ${b.t}, behind the story “${s.title}”.`; break; }
+    }
+    if (pick) break;
+  }
+  if (!pick) {
+    for (let k = 0; k < cards.length; k++) {
+      const t = cards[(((dayNo + k) % cards.length) + cards.length) % cards.length];
+      if (!used.has(t)) { pick = t; break; }
+    }
+  }
+  if (!pick) continue;
+  const x = (await intros([pick]).catch(() => new Map())).get(pick);
+  if (!x?.extract) continue;
+  const p = x.extract.split(/\n+/).map((t) => t.trim()).filter(Boolean);
+  const first = p[0].match(/^.*?[.!?](\s|$)/)?.[0]?.trim() || clip(p[0], 200);
+  let text = [];
+  let len = 0;
+  for (const para of p) { if (len > 1400) break; text.push(clip(para, 1400 - len + 40)); len += para.length; }
+  learn[tab] = { concept: x.title, wiki: x.title, oneline: first, desc: x.desc, p: text, deck: deck.sources[0], n: cards.indexOf(x.title) + 1 || null, of: cards.length, ...(why ? { why } : {}) };
+  log(`${LABEL[tab]}: ${x.title}${why ? ' (from the news)' : ''}`);
+}
+
+/* ---------------- 5. words for Etymon ---------------- */
+const wordsOut = [];
+try {
+  const idx = await getJSON(`${ETYMON}data/index.json`);
+  const tuples = Array.isArray(idx) ? idx : idx?.words || idx?.index || [];
+  const byWord = new Map();
+  for (const t of tuples) if (Array.isArray(t)) byWord.set(String(t[1]).toLowerCase(), t);
+  const usedW = new Set(recent.slice(0, 90).flatMap((d) => (d.words || []).map((w) => String(w.w).toLowerCase())));
+  const cands = [];
+  stories.forEach((s, si) => {
+    const text = [s.title, ...s.sources.slice(0, 2).map((x) => x.l)].join(' ');
+    const toks = text.split(/\s+/);
+    toks.forEach((tk, i) => {
+      const w = tk.replace(/[^A-Za-z-]/g, '');
+      if (w.length < 5 || (i > 0 && /^[A-Z]/.test(w))) return; // leave names out
+      const t = byWord.get(w.toLowerCase());
+      if (!t || t[5] === 1 || usedW.has(w.toLowerCase())) return;
+      cands.push({ t, story: s.title, score: t[5] * 10 - si });
+    });
+  });
+  cands.sort((a, b) => b.score - a.score);
+  const picked = [];
+  for (const c of cands) {
+    if (picked.length >= 3) break;
+    if (picked.some((p) => p.t[0] === c.t[0] || p.story === c.story)) continue;
+    picked.push(c);
+  }
+  for (const c of picked) {
+    const [id, word, pos, ipa, origin, , , gloss, shard] = c.t;
+    let ety = '';
+    let sense = gloss;
+    try {
+      const sh = await getJSON(`${ETYMON}data/shards/${shard}.json`);
+      const d = sh?.[id];
+      if (d) { ety = clip(d.etymologyText || '', 420); sense = d.senses?.[0]?.gloss || gloss; }
+    } catch { /* the short gloss is enough */ }
+    wordsOut.push({ w: word, pos, ipa, origin, sense, ety: ety || `${origin} origin.`, story: c.story, etymon: `${ETYMON}#word/${encodeURIComponent(id)}` });
+  }
+  log(`Words: ${wordsOut.map((w) => w.w).join(', ') || 'none'}`);
+} catch (e) {
+  log(`Etymon failed: ${e.message}`);
+}
+
+/* ---------------- 6. write ---------------- */
+const stamp = new Date().toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+const day = {
+  v: 2,
+  date,
+  refreshed: `Gathered at ${stamp} from ${new Set(pool.map((x) => x.src)).size} news outlets, Wikipedia and Etymon.`,
+  sections: ['top', ...SECTIONS],
+  stories,
+  ...(onthisday.length ? { onthisday } : {}),
+  ...(Object.keys(learn).length ? { learn } : {}),
+  ...(wordsOut.length ? { words: wordsOut } : {}),
+  ...(wiki.length ? { wiki } : {}),
+};
+writeFileSync(outFile, JSON.stringify(day, null, 1) + '\n');
+log(`Wrote days/${date}.json (${Math.round(JSON.stringify(day).length / 1024)} KB)`);
+setOutput('made', 'true');
+setOutput('date', date);

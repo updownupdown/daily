@@ -1,6 +1,6 @@
 /* Wikipedia links: the day file names terms, the app finds them in the text,
    marks the first use of each with a dotted underline, and reads the article from Wikipedia's
-   free public API when tapped. No AI runs for this after the 5 AM brief. */
+   free public API when tapped. No AI runs for this. */
 
 const esc = (s) =>
   String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);

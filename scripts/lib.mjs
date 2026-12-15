@@ -25,6 +25,7 @@ export function checkDay(path) {
   const need = (cond, msg) => cond || errs.push(`${name}: ${msg}`);
   need(d.date === date, `"date" must be "${date}"`);
   need(isStr(d.refreshed), '"refreshed" is missing');
+  if (d.v === 2) return errs.concat(checkWire(d, name, need));
   need(Array.isArray(d.stories) && d.stories.length >= 3 && d.stories.length <= 9, '"stories" needs 3 to 9 items');
   (d.stories || []).forEach((s, i) => {
     for (const k of ['kind', 'title', 'why', 'src']) need(isStr(s[k]), `stories[${i}].${k} is missing`);
@@ -72,6 +73,24 @@ export function checkDay(path) {
     });
   }
   return errs;
+}
+
+/** Checks for a day built by the morning job (v: 2): news wire, Wikipedia background, decks, Etymon words. */
+function checkWire(d, name, need) {
+  need(Array.isArray(d.stories) && d.stories.length >= 5 && d.stories.length <= 60, '"stories" needs 5 to 60 items');
+  (d.stories || []).forEach((s, i) => {
+    need(isStr(s.id) && isStr(s.title) && isStr(s.sec), `stories[${i}] needs id, title and sec`);
+    need(Array.isArray(s.sources) && s.sources.length > 0, `stories[${i}].sources is empty`);
+    (s.sources || []).forEach((x, j) => need(isStr(x.n) && isHttps(x.u) && isStr(x.h), `stories[${i}].sources[${j}] needs n, an https u and h`));
+    (s.bg || []).forEach((b, j) => need(isStr(b.t) && isStr(b.x), `stories[${i}].bg[${j}] needs t and x`));
+  });
+  for (const [k, l] of Object.entries(d.learn || {})) {
+    need(['mind', 'tech', 'ideas'].includes(k), `learn.${k}: only mind, tech and ideas are allowed`);
+    need(isStr(l.concept) && isStr(l.oneline) && Array.isArray(l.p) && l.p.every(isStr), `learn.${k} needs concept, oneline and p[]`);
+  }
+  (d.words || []).forEach((w, i) => need(isStr(w.w) && isStr(w.sense) && (!w.etymon || isHttps(w.etymon)), `words[${i}] needs w and sense`));
+  (d.wiki || []).forEach((x, i) => need(isStr(x?.t) && isStr(x?.w), `wiki[${i}] needs t and w`));
+  return [];
 }
 
 /** Day files in a folder, newest first. */

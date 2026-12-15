@@ -1,0 +1,53 @@
+name: Morning news
+
+# Builds today's day at 6 AM Toronto time from public news feeds, Wikipedia and Etymon, then
+# publishes the site. No AI and no paid service: it runs on GitHub's free runners.
+# GitHub's clock is UTC and Toronto moves an hour twice a year, so it wakes at 10:00 and 11:00 UTC;
+# the script builds only once it's 6 AM or later in Toronto and today's file doesn't exist yet.
+# GitHub can start scheduled runs some minutes late.
+on:
+  schedule:
+    - cron: '0 10,11 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Rebuild today even if it exists'
+        type: boolean
+        default: false
+
+concurrency:
+  group: morning
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      made: ${{ steps.make.outputs.made }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: make
+        run: node scripts/wire/make-day.mjs ${{ inputs.force && '--force' || '' }}
+      - name: Check and save
+        if: steps.make.outputs.made == 'true'
+        run: |
+          node scripts/check-day.mjs "days/${{ steps.make.outputs.date }}.json"
+          git config user.name "Daily morning job"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add days
+          git commit -m "Day for ${{ steps.make.outputs.date }}"
+          git push
+
+  publish:
+    needs: make
+    if: needs.make.outputs.made == 'true'
+    uses: ./.github/workflows/deploy.yml

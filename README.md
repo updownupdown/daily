@@ -1,15 +1,16 @@
 # Daily
 
-A calm daily news brief, built as an installable web app.
+A calm daily news reader, built as an installable web app. It costs nothing to run: a GitHub Actions job gathers each morning's news at 6 AM Toronto time, with no AI writing.
 
-- **Today:** the main stories, with a short note on why each matters.
-- **Deep dive:** one story in its longer history.
-- **Mind, Words, Tech, Ideas:** one concept to learn from the day's news in psychology, etymology, technology and philosophy.
-- **Archive:** every day for the past year, searchable.
+- **News:** headlines from CBC, the Globe and Mail, BBC, the Guardian, NPR, Al Jazeera, Ars Technica and New Scientist, grouped by story and ranked by how many outlets carry it, in Top, World, Canada, Tech and Science. Each story opens to every outlet's headline and Wikipedia background.
+- **Mind, Tech, Ideas:** one Wikipedia concept a day from each of three year-long decks (`decks/`).
+- **Words:** rarer words from the headlines, with their histories from [Etymon](https://updownupdown.github.io/etymon/).
+- **On this day,** from Wikipedia.
+- **Archive:** every day for the past year, searchable. Days before Dec 15, 2026 are the older written briefs.
 
 Live at https://updownupdown.github.io/daily/
 
-A new day is published each morning by 5 AM Toronto time, by adding one file to `days/`. The app checks for it, and for a newer app version, each time it opens. See [docs/FORMAT.md](docs/FORMAT.md).
+See [docs/FORMAT.md](docs/FORMAT.md) for how a day is made.
 
 ## Local preview
 

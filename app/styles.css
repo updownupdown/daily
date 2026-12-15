@@ -575,3 +575,62 @@ body.listening .toast { bottom: calc(var(--tabbar-h) + 178px + env(safe-area-ins
 .pl-row.on { background: color-mix(in srgb, var(--c) 10%, transparent); }
 @media (max-width: 370px) { .pl-btn { width: 38px; } .pl-main { width: 52px; height: 52px; } }
 @media (prefers-reduced-motion: reduce) { .pl-seg i, .pl-knob { transition: none; } }
+
+/* ---------- The news wire (days from Dec 15, 2026) ---------- */
+.w-chips { display: flex; gap: 8px; overflow-x: auto; margin: 18px -20px 0; padding: 2px 20px 4px; scrollbar-width: none; }
+.w-chips::-webkit-scrollbar { display: none; }
+.w-chip {
+  flex: none; border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 18px;
+  padding: 8px 15px; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
+}
+.w-chip[aria-selected='true'] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.wire { list-style: none; margin: 14px 0 0; padding: 0; border-top: 2px solid var(--rule-strong); }
+.w-story { border-bottom: 1px solid var(--rule); }
+.w-story > a { display: block; padding: 15px 0 16px; color: inherit; text-decoration: none; }
+.w-meta { display: flex; gap: 10px; align-items: baseline; font-size: 12.5px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--mute); }
+.w-sec[data-sec='world'] { color: #2f6f9f; }
+.w-sec[data-sec='canada'] { color: #b23a3a; }
+.w-sec[data-sec='tech'] { color: var(--t-tech); }
+.w-sec[data-sec='science'] { color: #2e7d5b; }
+.w-count { text-transform: none; letter-spacing: 0; font-weight: 500; }
+.w-title { display: block; font-family: var(--serif); font-weight: 600; font-size: calc(21px * var(--scale)); line-height: 1.22; margin: 5px 0 6px; }
+.w-outlets { display: block; font-size: 14px; color: var(--mute); }
+.w-bg { display: block; font-size: 14px; color: var(--accent); margin-top: 4px; }
+.w-none { color: var(--mute); margin: 18px 0; }
+.otd { margin-top: 36px; }
+.otd h2 { font-size: 20px; font-weight: 600; margin: 0 0 10px; }
+.otd ul { list-style: none; margin: 0; padding: 0; }
+.otd li { display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.otd .yr { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--mute); }
+.otd p { margin: 0; font-size: 15.5px; line-height: 1.45; }
+.otd a { color: inherit; text-decoration: underline dotted var(--mute); text-underline-offset: 4px; }
+
+/* Story panel */
+.st-meta { margin: 14px 0 0; font-size: 13.5px; color: var(--mute); }
+.st-title { font-family: var(--serif); font-weight: 600; font-size: calc(24px * var(--scale)); line-height: 1.2; margin: 6px 0 0; }
+.st-srcs { list-style: none; margin: 0; padding: 0; }
+.st-src { padding: 12px 0; border-top: 1px solid var(--rule); }
+.st-n { display: block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--mute); }
+.st-h { display: block; font-weight: 600; font-size: 16.5px; line-height: 1.3; margin-top: 3px; }
+.st-l { margin: 5px 0 0; font-size: 15px; line-height: 1.45; color: var(--ink); }
+.st-bgs { display: grid; gap: 10px; }
+.st-bg { display: block; background: var(--card); border: 1px solid var(--rule); border-radius: 14px; padding: 13px 15px 14px; color: inherit; text-decoration: none; }
+.st-bg .t { display: block; font-weight: 600; font-size: 17px; }
+.st-bg .d { display: block; font-size: 13.5px; color: var(--mute); margin-top: 1px; }
+.st-bg .x { display: block; font-size: 15px; line-height: 1.45; margin-top: 7px; }
+.st-bg .more { display: block; font-size: 14px; color: var(--accent); margin-top: 8px; font-weight: 500; }
+
+/* Concept and words pages */
+.c-desc { margin: 4px 0 0; color: var(--mute); font-size: 15.5px; }
+.c-why { margin: 16px 0 0; padding: 12px 15px; background: color-mix(in srgb, var(--c) 8%, var(--card)); border-radius: 12px; font-size: 15px; line-height: 1.45; }
+.c-why b { color: var(--c); font-weight: 600; }
+.learn .wk-link { font-weight: 600; }
+.recall { display: block; margin-top: 26px; padding: 13px 15px 14px; border: 1px solid var(--rule); border-left: 4px solid var(--c); border-radius: 12px; background: var(--card); color: inherit; text-decoration: none; }
+.recall .k { display: block; font-size: 12.5px; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--c); }
+.recall .t { display: block; font-weight: 600; font-size: 17px; margin-top: 3px; }
+.recall .d { display: block; font-size: 14.5px; color: var(--mute); margin-top: 4px; }
+.w-from { font-size: 14.5px; color: var(--mute); }
+.sheet-head h1 { overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+:root[data-mode='dark'] .w-sec[data-sec='world'] { color: #7fb6e0; }
+:root[data-mode='dark'] .w-sec[data-sec='canada'] { color: #f08a8a; }
+:root[data-mode='dark'] .w-sec[data-sec='science'] { color: #6fcf9f; }

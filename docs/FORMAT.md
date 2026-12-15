@@ -1,20 +1,26 @@
 # Day file format
 
-Each day is one file: `days/YYYY-MM-DD.json` (the date in Toronto time). It should be live by 5 AM Toronto time: the app shows "Today's brief isn't in yet" after 5 AM until it is. Nothing else needs to change to publish a day. The archive list, the app version and the site are rebuilt on every push.
+Each day is one file: `days/YYYY-MM-DD.json` (the date in Toronto time). The archive list, the app version and the site are rebuilt on every push.
 
-## Publishing a new day
+## How a day is made (from Dec 15, 2026)
 
-1. Write `days/YYYY-MM-DD.json` in the format below.
-2. Run `node scripts/check-day.mjs days/YYYY-MM-DD.json`. It checks the file and deletes day files more than a year older than the newest day. Fix any problem it prints before going on.
-3. Commit and push to `main`:
+The "Morning news" workflow (`.github/workflows/morning.yml`) runs `scripts/wire/make-day.mjs` at 6 AM Toronto time. No AI model is involved, so it costs nothing. It:
 
-   ```
-   git add -A days
-   git commit -m "Daily brief for YYYY-MM-DD"
-   git push origin main
-   ```
+1. Reads the RSS feeds in `scripts/wire/feeds.json` (the last 30 hours), groups headlines about the same story and ranks them by how many outlets carry them.
+2. Adds Wikipedia background to each story, from Wikipedia's "In the news" and a search on the headline's names, and takes "On this day" from Wikipedia's daily feed.
+3. Picks one card from each concept deck in `decks/` (Mind, Tech, Ideas). A card that today's background articles link to comes first; otherwise the next card in the deck. No card repeats within a year.
+4. Picks up to three rarer headline words found in Etymon's word list, with their histories.
+5. Writes the day file (`"v": 2`), checks it with `scripts/check-day.mjs`, commits it and publishes the site.
 
-The deploy workflow then builds and publishes the site, usually within a minute or two.
+It runs at both 10:00 and 11:00 UTC so it lands at 6 AM in summer and winter time, and does nothing if the day already exists. To make a day by hand, run the workflow from the Actions tab with "force" ticked.
+
+The decks are built once by the "Build concept decks" workflow (`scripts/wire/build-decks.mjs`) from Wikipedia list articles. Run it again to refresh them; the order is kept stable.
+
+Read-aloud on these days uses the phone's own voice. Days before Dec 15, 2026 keep their recordings.
+
+## Older days (Dec 7 to 14, 2026)
+
+The fields below describe the written briefs of the first week. The app still shows them; new days don't use them.
 
 ## Fields
 
@@ -122,11 +128,9 @@ A short list of the day's harder words and named concepts, each tied to its Engl
 - Pick 6 to 12: named concepts, theories, effects and laws (Goodhart's law, the security dilemma), technical terms, places and institutions a curious reader might not know, and uncommon words. Skip everyday words and anything the text already explains in full.
 - One entry per article, and at most 25.
 
-## Read-aloud audio
+## Read-aloud audio (older days)
 
-Nothing to do. After a day file is pushed, the "Make read-aloud audio" workflow reads the newest two weeks of days aloud (Kokoro voice model, Heart voice) and redeploys the site with the audio, usually within about 10 minutes. It reads each story's title, then "From" and its source (the `src` field without its date), then `why`; then the deep dive, the drills and the words, in the tabs' order. So write `src` as "Publisher, Mon D" and keep titles as plain sentences. Don't add audio files yourself.
-
-Pronunciation: `SAY` and `SOUNDS` in `app/speech.js` fix words the voice gets wrong. Before you push, check the day for an acronym that should be said as letters but is also an English word or reads like one (like WHO, which would be read "who"), or a name a speech voice is likely to get wrong. If one isn't in those lists, add it to `SAY` spelled out the way it should sound (for example `WHO: 'W H O'`) and push that change with the day file. Keep each entry to the word itself; change nothing else in that file.
+The first week's days have recordings made with the Kokoro voice model. No new recordings are made. `SAY` in `app/speech.js` still fixes words the phone's voice gets wrong.
 
 ## Limits
 
