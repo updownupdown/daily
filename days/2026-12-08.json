@@ -177,19 +177,16 @@
    "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
   },
   "ideas": {
-   "concept": "Artificial intelligence",
-   "wiki": "Artificial intelligence",
-   "oneline": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
-   "desc": "Intelligence in machines",
+   "concept": "Navel",
+   "wiki": "Navel",
+   "oneline": "The navel (clinically known as the umbilicus; pl.: umbilici or umbilicuses; also known as the belly button or tummy button) is a protruding, flat, or hollowed area on the abdomen at the attachment site of the umbilical cord.",
+   "desc": "Scarred area on the abdomen after detachment of the umbilical cord",
    "p": [
-    "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
-    "Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).",
-    "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human."
+    "The navel (clinically known as the umbilicus; pl.: umbilici or umbilicuses; also known as the belly button or tummy button) is a protruding, flat, or hollowed area on the abdomen at the attachment site of the umbilical cord."
    ],
    "deck": "Glossary of philosophy",
-   "n": 60,
-   "of": 795,
-   "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
+   "n": 789,
+   "of": 795
   }
  },
  "words": [

@@ -202,30 +202,31 @@
    "why": "Linked from Wikipedia's article on Nvidia, behind the story “A Musk-led letter asks Nvidia to bring back Jensen Huang”."
   },
   "ideas": {
-   "concept": "Capital (economics)",
-   "wiki": "Capital (economics)",
-   "oneline": "In economics, capital goods or capital are \"those durable produced goods that are in turn used as productive inputs for further production\" of goods and services.",
-   "desc": "Already-produced durable goods that are used in production of goods or services",
+   "concept": "Artificial intelligence",
+   "wiki": "Artificial intelligence",
+   "oneline": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+   "desc": "Intelligence in machines",
    "p": [
-    "In economics, capital goods or capital are \"those durable produced goods that are in turn used as productive inputs for further production\" of goods and services. A typical example is the machinery used in a factory. At the macroeconomic level, \"the nation's capital stock includes buildings, equipment, software, and inventories during a given year.\" Capital is a broad economic concept representing produced assets used as inputs for further production or generating income.",
-    "What distinguishes capital goods from intermediate goods (e.g., raw materials, components, energy consumed during production) is their durability and the nature of their contribution. Capital provides a flow of productive services over multiple cycles, facilitating production processes repeatedly, rather than being immediately consumed, physically incorporated, or transformed into the final output within a single cycle. While historically often focused on its physical manifestation in physical capital goods, the modern understanding explicitly includes non-physical assets as well. The term \"capital equipment\" is often used interchangeably with \"capital goods\", and refers especially to significant, durable items—such as machinery, vehicles, or laboratory instruments—used by organizations to produce goods or deliver services.",
-    "Within economics, the capital stock is generally understood as the collection of these produced assets held by an individual,…"
+    "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+    "Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).",
+    "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human."
    ],
    "deck": "Glossary of philosophy",
-   "n": 792,
-   "of": 795
+   "n": 60,
+   "of": 795,
+   "why": "Linked from Wikipedia's article on Nvidia, behind the story “A Musk-led letter asks Nvidia to bring back Jensen Huang”."
   }
  },
  "words": [
   {
-   "w": "rebuild",
-   "pos": "verb",
-   "ipa": "/ɹiːˈbɪld/",
+   "w": "activist",
+   "pos": "noun",
+   "ipa": "/ˈæk.tɪ.vɪst/",
    "origin": "Latin",
-   "sense": "To build again or anew.",
-   "ety": "From re- + build.",
+   "sense": "One who is politically active in the role of a citizen; especially, one who campaigns for change.",
+   "ety": "From active + -ist.",
    "story": "Modi visits Toronto as Canada and India rebuild ties",
-   "etymon": "https://updownupdown.github.io/etymon/#word/rebuild"
+   "etymon": "https://updownupdown.github.io/etymon/#word/activist"
   },
   {
    "w": "stolen",
