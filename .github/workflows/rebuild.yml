@@ -1,0 +1,53 @@
+name: Rebuild earlier days
+
+# Run by hand. Rebuilds earlier days in the current format: each day keeps its own stories and
+# gets that day's Wikipedia feed, concept cards and words, then the site is published.
+on:
+  workflow_dispatch:
+    inputs:
+      dates:
+        description: 'Days to rebuild, oldest first, separated by spaces'
+        type: string
+        default: '2026-12-07 2026-12-08 2026-12-09 2026-12-10 2026-12-11 2026-12-12 2026-12-13 2026-12-14'
+
+concurrency:
+  group: morning
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Rebuild
+        env:
+          DATES: ${{ inputs.dates }}
+        run: |
+          for d in $DATES; do
+            case "$d" in
+              [0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]) ;;
+              *) echo "Skipping $d: not a date"; continue ;;
+            esac
+            node scripts/wire/make-day.mjs --redo "$d"
+            node scripts/check-day.mjs "days/$d.json"
+          done
+      - name: Save
+        run: |
+          git config user.name "Daily morning job"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add days
+          git diff --cached --quiet || git commit -m "Rebuild earlier days in the current format"
+          git push
+
+  publish:
+    needs: make
+    uses: ./.github/workflows/deploy.yml

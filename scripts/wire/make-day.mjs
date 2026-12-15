@@ -3,6 +3,10 @@
 // No AI and no paid service. Run by .github/workflows/morning.yml on GitHub's free runners.
 //   node scripts/wire/make-day.mjs            build today's day (Toronto date) unless it exists or it's before 6 AM
 //   node scripts/wire/make-day.mjs --force    build it now, replacing today's file
+//   node scripts/wire/make-day.mjs --redo 2026-12-08
+//                                             rebuild an earlier day in this format, keeping that day's
+//                                             stories (old feeds no longer hold them) and adding that
+//                                             day's Wikipedia feed, concept cards and words
 import { readFileSync, writeFileSync, existsSync, readdirSync, appendFileSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,6 +17,8 @@ const here = dirname(fileURLToPath(import.meta.url));
 const root = join(here, '..', '..');
 const daysDir = join(root, 'days');
 const force = process.argv.includes('--force');
+const redo = (() => { const i = process.argv.indexOf('--redo'); return i > 0 ? process.argv[i + 1] : null; })();
+if (redo && !/^\d{4}-\d{2}-\d{2}$/.test(redo)) { console.error(`--redo needs a date like 2026-12-08, not ${redo}`); process.exit(1); }
 const TZ = 'America/Toronto';
 const ETYMON = 'https://updownupdown.github.io/etymon/';
 const DECK_START = '2026-12-15';
@@ -21,80 +27,100 @@ const nowTO = (() => {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', hourCycle: 'h23' }).formatToParts(new Date()).map((x) => [x.type, x.value]));
   return { date: `${p.year}-${p.month}-${p.day}`, hour: Number(p.hour) };
 })();
-const date = nowTO.date;
+const date = redo || nowTO.date;
 const outFile = join(daysDir, `${date}.json`);
 const setOutput = (k, v) => process.env.GITHUB_OUTPUT && appendFileSync(process.env.GITHUB_OUTPUT, `${k}=${v}\n`);
+if (redo && !existsSync(outFile)) { console.error(`There's no days/${redo}.json to rebuild.`); process.exit(1); }
 
-if (!force && (nowTO.hour < 6 || existsSync(outFile))) {
+if (!force && !redo && (nowTO.hour < 6 || existsSync(outFile))) {
   console.log(`Nothing to do: ${existsSync(outFile) ? `${date} is already built` : `it's ${nowTO.hour}:00 in Toronto, before 6 AM`}.`);
   setOutput('made', 'false');
   process.exit(0);
 }
 
 const log = (...a) => console.log(...a);
-const recent = readdirSync(daysDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && f < `${date}.json`).sort().reverse().slice(0, 365)
+// Days whose cards and words aren't shown again: the year before, or for a rebuilt day every other day.
+const recent = readdirSync(daysDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f) && (redo ? f !== `${date}.json` : f < `${date}.json`)).sort().reverse().slice(0, 365)
   .map((f) => { try { return JSON.parse(readFileSync(join(daysDir, f), 'utf8')); } catch { return null; } }).filter(Boolean);
 
 /* ---------------- 1. news feeds ---------------- */
 const FEEDS = JSON.parse(readFileSync(join(here, 'feeds.json'), 'utf8'));
 // The 6,000 most common English words: kept out of the Words tab and out of name lookups.
 const COMMON = new Set(readFileSync(join(here, 'common-words.txt'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#')).map((l) => l.trim().toLowerCase()));
-const since = Date.now() - 30 * 3600 * 1000;
-const items = [];
-const feedLog = [];
-await Promise.all(
-  FEEDS.map(async (f, order) => {
-    try {
-      const res = await fetch(f.u, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyBrief/2.0; +https://github.com/updownupdown/daily)', Accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.5' }, signal: AbortSignal.timeout(30000) });
-      if (!res.ok) throw new Error(String(res.status));
-      const got = parseFeed(await res.text());
-      // Newsletters and quizzes aren't stories.
-      const fresh = got.filter((x) => (!x.t || Date.parse(x.t) >= since) && !/^(morning|evening|weekend) (update|briefing)\b|\bnews quiz\b|^(watch|listen|live)\s*[:|]/i.test(x.title)).slice(0, 40);
-      fresh.forEach((x, rank) => items.push({ ...x, src: f.n, sec: f.s, order, rank }));
-      feedLog.push(`${f.n} ${f.s}: ${fresh.length}/${got.length}`);
-    } catch (e) {
-      feedLog.push(`${f.n} ${f.s}: failed (${e.message})`);
-    }
-  })
-);
-log('Feeds:\n  ' + feedLog.sort().join('\n  '));
-// The same link can sit in two of an outlet's feeds; keep one.
-const byUrl = new Map();
-for (const it of items) if (!byUrl.has(it.url) || it.sec !== 'top') byUrl.set(it.url, it);
-const pool = [...byUrl.values()].sort((a, b) => (Date.parse(b.t || 0) || 0) - (Date.parse(a.t || 0) || 0));
-if (pool.length < 10) {
-  console.error(`Only ${pool.length} headlines came in, so the day wasn't built.`);
-  process.exit(1);
-}
-
-/* ---------------- 2. group into stories ---------------- */
 const SECTIONS = ['world', 'canada', 'tech', 'science'];
-let stories = group(pool).map((g) => {
-  const outlets = [...new Set(g.map((x) => x.src))];
-  const secCount = {};
-  for (const x of g) if (x.sec !== 'top') secCount[x.sec] = (secCount[x.sec] || 0) + 1;
-  // CBC's top-stories feed is mostly Canadian news when nothing else places it.
-  const sec = Object.entries(secCount).sort((a, b) => b[1] - a[1])[0]?.[0] || (outlets.includes('CBC') ? 'canada' : 'world');
-  const lead = g.slice().sort((a, b) => a.rank - b.rank || a.order - b.order)[0];
-  const newest = g.reduce((m, x) => Math.max(m, Date.parse(x.t || 0) || 0), 0);
-  const ageH = newest ? (Date.now() - newest) / 3600000 : 24;
-  const topRank = Math.min(...g.map((x) => x.rank));
-  const score = outlets.length * 3 + (g.some((x) => x.sec === 'top') ? 2 : 0) + Math.max(0, 2 - topRank / 5) - ageH / 12;
-  const seen = new Set();
-  const sources = [];
-  for (const x of g.sort((a, b) => a.rank - b.rank)) {
-    if (seen.has(x.src)) continue;
-    seen.add(x.src);
-    sources.push({ n: x.src, u: x.url, h: x.title, l: x.line, t: x.t });
+let stories;
+let pool = [];
+let outletCount = 0;
+if (redo) {
+  // An earlier day: its own stories, as that day's file has them.
+  const old = JSON.parse(readFileSync(outFile, 'utf8'));
+  const SEC = { world: 'world', canada: 'canada', technology: 'tech', 'ai and being human': 'tech', 'science and space': 'science', space: 'science', science: 'science', 'mind and society': 'science' };
+  stories = (old.stories || []).map((x, i) => {
+    if (old.v === 2) { const { bg, ...rest } = x; return rest; }
+    const n = String(x.src || '').replace(/,\s*[A-Z][a-z]{2} \d{1,2}$/, '').replace(/\s*\(via [^)]*\)/, '').trim() || 'Source';
+    const line = String(x.why || '').match(/^.*?[.!?](\s|$)/)?.[0]?.trim() || clip(String(x.why || ''), 200);
+    return { id: `s${i + 1}`, title: x.title, sec: SEC[String(x.kind || '').toLowerCase()] || 'world', score: 0, sources: [{ n, u: x.url, h: x.title, l: line }], count: 1 };
+  });
+  outletCount = new Set(stories.flatMap((x) => x.sources.map((o) => o.n))).size;
+  log(`Rebuilding ${date} from its ${stories.length} stories`);
+} else {
+  const since = Date.now() - 30 * 3600 * 1000;
+  const items = [];
+  const feedLog = [];
+  await Promise.all(
+    FEEDS.map(async (f, order) => {
+      try {
+        const res = await fetch(f.u, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyBrief/2.0; +https://github.com/updownupdown/daily)', Accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, */*;q=0.5' }, signal: AbortSignal.timeout(30000) });
+        if (!res.ok) throw new Error(String(res.status));
+        const got = parseFeed(await res.text());
+        // Newsletters and quizzes aren't stories.
+        const fresh = got.filter((x) => (!x.t || Date.parse(x.t) >= since) && !/^(morning|evening|weekend) (update|briefing)\b|\bnews quiz\b|^(watch|listen|live)\s*[:|]/i.test(x.title)).slice(0, 40);
+        fresh.forEach((x, rank) => items.push({ ...x, src: f.n, sec: f.s, order, rank }));
+        feedLog.push(`${f.n} ${f.s}: ${fresh.length}/${got.length}`);
+      } catch (e) {
+        feedLog.push(`${f.n} ${f.s}: failed (${e.message})`);
+      }
+    })
+  );
+  log('Feeds:\n  ' + feedLog.sort().join('\n  '));
+  // The same link can sit in two of an outlet's feeds; keep one.
+  const byUrl = new Map();
+  for (const it of items) if (!byUrl.has(it.url) || it.sec !== 'top') byUrl.set(it.url, it);
+  pool = [...byUrl.values()].sort((a, b) => (Date.parse(b.t || 0) || 0) - (Date.parse(a.t || 0) || 0));
+  if (pool.length < 10) {
+    console.error(`Only ${pool.length} headlines came in, so the day wasn't built.`);
+    process.exit(1);
   }
-  return { title: lead.title, sec, score, sources: sources.slice(0, 6), count: outlets.length };
-});
-stories.sort((a, b) => b.score - a.score);
-// Keep the top 12 overall plus the best 6 of each section.
-const keep = new Set(stories.slice(0, 12));
-for (const s of SECTIONS) stories.filter((x) => x.sec === s).slice(0, 6).forEach((x) => keep.add(x));
-stories = stories.filter((x) => keep.has(x)).map((s, i) => ({ id: `s${i + 1}`, ...s, score: Math.round(s.score * 10) / 10 }));
-log(`Stories: ${stories.length} from ${pool.length} headlines`);
+
+  /* ---------------- 2. group into stories ---------------- */
+  stories = group(pool).map((g) => {
+    const outlets = [...new Set(g.map((x) => x.src))];
+    const secCount = {};
+    for (const x of g) if (x.sec !== 'top') secCount[x.sec] = (secCount[x.sec] || 0) + 1;
+    // CBC's top-stories feed is mostly Canadian news when nothing else places it.
+    const sec = Object.entries(secCount).sort((a, b) => b[1] - a[1])[0]?.[0] || (outlets.includes('CBC') ? 'canada' : 'world');
+    const lead = g.slice().sort((a, b) => a.rank - b.rank || a.order - b.order)[0];
+    const newest = g.reduce((m, x) => Math.max(m, Date.parse(x.t || 0) || 0), 0);
+    const ageH = newest ? (Date.now() - newest) / 3600000 : 24;
+    const topRank = Math.min(...g.map((x) => x.rank));
+    const score = outlets.length * 3 + (g.some((x) => x.sec === 'top') ? 2 : 0) + Math.max(0, 2 - topRank / 5) - ageH / 12;
+    const seen = new Set();
+    const sources = [];
+    for (const x of g.sort((a, b) => a.rank - b.rank)) {
+      if (seen.has(x.src)) continue;
+      seen.add(x.src);
+      sources.push({ n: x.src, u: x.url, h: x.title, l: x.line, t: x.t });
+    }
+    return { title: lead.title, sec, score, sources: sources.slice(0, 6), count: outlets.length };
+  });
+  stories.sort((a, b) => b.score - a.score);
+  // Keep the top 12 overall plus the best 6 of each section.
+  const keep = new Set(stories.slice(0, 12));
+  for (const s of SECTIONS) stories.filter((x) => x.sec === s).slice(0, 6).forEach((x) => keep.add(x));
+  stories = stories.filter((x) => keep.has(x)).map((s, i) => ({ id: `s${i + 1}`, ...s, score: Math.round(s.score * 10) / 10 }));
+  log(`Stories: ${stories.length} from ${pool.length} headlines`);
+  outletCount = new Set(pool.map((x) => x.src)).size;
+}
 
 /* ---------------- 3. Wikipedia background ---------------- */
 let feed = {};
@@ -262,10 +288,13 @@ try {
 
 /* ---------------- 6. write ---------------- */
 const stamp = new Date().toLocaleTimeString('en-US', { timeZone: TZ, hour: 'numeric', minute: '2-digit' });
+const refreshed = redo
+  ? `Rebuilt from this day's ${stories.length} stories, with Wikipedia and Etymon.`
+  : `Gathered at ${stamp} from ${outletCount} news outlets, Wikipedia and Etymon.`;
 const day = {
   v: 2,
   date,
-  refreshed: `Gathered at ${stamp} from ${new Set(pool.map((x) => x.src)).size} news outlets, Wikipedia and Etymon.`,
+  refreshed,
   sections: ['top', ...SECTIONS],
   stories,
   ...(onthisday.length ? { onthisday } : {}),

@@ -483,14 +483,23 @@ footer.site p { margin: 0 0 6px; }
 .story .src a { color: var(--mute); text-decoration: none; }
 .story .src a:hover { text-decoration: underline; }
 .listen {
-  display: inline-flex; align-items: center; gap: 7px; margin: 12px 0 2px; padding: 7px 14px 7px 11px;
-  border: 1px solid var(--rule); border-radius: 999px; background: var(--card); color: var(--ink);
-  font-size: 14.5px; font-weight: 600; cursor: pointer;
+  flex: none; display: inline-grid; place-items: center; width: 44px; height: 44px; padding: 0; margin: 0;
+  border: 1px solid var(--rule); border-radius: 50%; background: var(--card); color: var(--accent); cursor: pointer;
 }
-.listen svg { width: 18px; height: 18px; color: var(--accent); }
+.listen svg { width: 20px; height: 20px; }
 .listen:hover { border-color: var(--faint); }
-.listen:active { transform: scale(0.98); }
+.listen:active { transform: scale(0.95); }
 .band .listen { margin-top: 14px; }
+/* The listen button sits at the right of the page's first row. */
+.top-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
+.head-row .headline { margin: 0; }
+.wk-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px 9px 13px; border: 1px solid var(--rule);
+  border-radius: 999px; background: var(--card); color: var(--ink); font-weight: 600; font-size: 15px; text-decoration: none;
+}
+.wk-btn .wk-logo { flex: none; }
+.wk-btn:active { transform: scale(0.98); }
 .reading {
   border-radius: 12px;
   background: color-mix(in srgb, var(--accent) 7%, transparent);
@@ -577,13 +586,6 @@ body.listening .toast { bottom: calc(var(--tabbar-h) + 178px + env(safe-area-ins
 @media (prefers-reduced-motion: reduce) { .pl-seg i, .pl-knob { transition: none; } }
 
 /* ---------- The news wire (days from Dec 15, 2026) ---------- */
-.w-chips { display: flex; gap: 8px; overflow-x: auto; margin: 18px -20px 0; padding: 2px 20px 4px; scrollbar-width: none; }
-.w-chips::-webkit-scrollbar { display: none; }
-.w-chip {
-  flex: none; border: 1px solid var(--rule); background: var(--card); color: var(--ink); border-radius: 18px;
-  padding: 8px 15px; font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
-}
-.w-chip[aria-selected='true'] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .wire { list-style: none; margin: 14px 0 0; padding: 0; border-top: 2px solid var(--rule-strong); }
 .w-story { border-bottom: 1px solid var(--rule); }
 .w-story > a { display: block; padding: 15px 0 16px; color: inherit; text-decoration: none; }

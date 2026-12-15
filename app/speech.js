@@ -3,8 +3,8 @@
 // voice model that makes each day's audio. No DOM here, so Node can import it.
 
 export const SPEECH_VERSION = 3; // bump when the script's shape or wording rules change (audio is remade from AUDIO_REMAKE_FROM on)
-export const TAB_ORDER = ['today', 'deep', 'mind', 'words', 'tech', 'ideas'];
-const TAB_NAME = { today: 'Today', deep: 'Deep dive', mind: 'Mind', words: 'Words', tech: 'Tech', ideas: 'Ideas' };
+export const TAB_ORDER = ['today', 'mind', 'words', 'tech', 'ideas'];
+const TAB_NAME = { today: 'Today', mind: 'Mind', words: 'Words', tech: 'Tech', ideas: 'Ideas' };
 export const tabName = (t) => TAB_NAME[t] || t;
 
 /** Text made easier for a voice to read: units, symbols and abbreviations spelled out. */
@@ -141,7 +141,7 @@ export function buildScript(day) {
     if (clean.length) parts.push({ tab, label: String(label || tabName(tab)), cue, segs: clean });
   };
   if (day.v === 2) return wireScript(day, add, H, SRC, parts);
-  const has = { deep: !!day.deep, mind: !!day.learn?.mind, tech: !!day.learn?.tech, ideas: !!day.learn?.ideas, words: day.words?.length > 0 };
+  const has = { mind: !!day.learn?.mind, tech: !!day.learn?.tech, ideas: !!day.learn?.ideas, words: day.words?.length > 0 };
 
   // Today
   add('today', 'Daily', [H(`Daily, for ${spokenDate(day.date)}.`), day.intro || '']);
@@ -150,17 +150,8 @@ export function buildScript(day) {
     add('today', s.title, [H(s.title), src ? SRC(`From ${src}.`) : '', s.why], 'item');
   }
 
-  // Deep dive
-  if (has.deep) {
-    const d = day.deep;
-    add('deep', d.title, [H('Deep dive section.'), H(d.title), d.lede], 'section');
-    for (const sec of d.sections || []) add('deep', sec.h, [H(sec.h), ...(sec.p || [])]);
-    if (d.watch?.length) add('deep', 'What to watch', [H('What to watch.'), ...d.watch]);
-    if (d.read) add('deep', 'How to read it', [d.read]);
-  }
-
   // Concept drills and words, in the tabs' order
-  for (const tab of TAB_ORDER.slice(2)) {
+  for (const tab of TAB_ORDER.slice(1)) {
     if (!has[tab]) continue;
     if (tab === 'words') {
       day.words.forEach((w, i) => {

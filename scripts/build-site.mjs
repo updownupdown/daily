@@ -44,6 +44,8 @@ const published = (d) => {
 const audioDir = join(root, 'audio');
 const audioFor = (d) => {
   try {
+    // A day in the current format is read by the phone's own voice; old recordings no longer match it.
+    if (JSON.parse(readFileSync(join(dayDir, `${d}.json`), 'utf8')).v === 2) return undefined;
     const m = JSON.parse(readFileSync(join(audioDir, `${d}.json`), 'utf8'));
     if (!existsSync(join(audioDir, `${d}.ogg`)) || !m.duration) return undefined;
     mkdirSync(join(out, 'audio'), { recursive: true });

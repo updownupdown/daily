@@ -39,9 +39,11 @@ const ICON = {
   list: '<path d="M9 6.5h11M9 12h11M9 17.5h11"/><circle cx="4.5" cy="6.5" r="1" fill="currentColor"/><circle cx="4.5" cy="12" r="1" fill="currentColor"/><circle cx="4.5" cy="17.5" r="1" fill="currentColor"/>',
 };
 
+const W_PATH = 'M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z';
+const WLOGO = (n) => `<svg class="wk-logo" viewBox="0 0 24 24" width="${n}" height="${n}" aria-hidden="true"><path fill="currentColor" d="${W_PATH}"/></svg>`;
+
 const TABS = [
   { id: 'today', label: 'Today' },
-  { id: 'deep', label: 'Deep dive' },
   { id: 'mind', label: 'Mind' },
   { id: 'words', label: 'Words' },
   { id: 'tech', label: 'Tech' },
@@ -121,7 +123,6 @@ async function loadDay(date) {
 function tabsFor(day) {
   return TABS.filter((t) => {
     if (t.id === 'today') return true;
-    if (t.id === 'deep') return !!day.deep;
     if (t.id === 'words') return Array.isArray(day.words) && day.words.length > 0;
     return !!day.learn?.[t.id];
   });
@@ -320,9 +321,7 @@ async function renderDay(date, tab) {
       return show(html);
     }
     show(viewWire(day, date));
-    wireWire(day, date);
   } else {
-    if (tab === 'deep') return show(viewDeep(day));
     if (tab === 'words') return show(viewWords(day, date));
     if (tab === 'mind' || tab === 'tech' || tab === 'ideas') return show(viewLearn(day, date, tab));
     show(viewToday(day, date));
@@ -346,25 +345,24 @@ function viewToday(day, date) {
   const stories = (day.stories || [])
     .map(
       (s) => `<li class="story" data-part="${esc(s.title)}">
-      <span class="kind">${esc(s.kind)}${s.top && day.deep ? '<span class="more">Deep dive</span>' : ''}</span>
-      <h2>${s.top && day.deep ? `<button type="button" data-go="deep">${esc(s.title)}</button>` : esc(s.title)}</h2>
+      <span class="kind">${esc(s.kind)}</span>
+      <h2>${esc(s.title)}</h2>
       <span class="src">${link(s.url, s.src)}</span>
       <p>${esc(s.why)}</p>
     </li>`
     )
     .join('');
   const cards = [];
-  if (day.deep) cards.push({ go: 'deep', k: 'Deep dive', c: 'var(--t-deep)', t: day.deep.title, d: day.deep.kind?.replace(/^Today's deep dive · /, '') });
   for (const k of ['mind', 'tech', 'ideas']) {
     const l = day.learn?.[k];
     if (l) cards.push({ go: k, k: LEARN_LABEL[k], c: `var(--t-${k})`, t: l.concept, d: l.oneline });
   }
   if (day.words?.length) cards.push({ go: 'words', k: 'Words', c: 'var(--t-words)', t: day.words.map((w) => w.w).join(', '), d: 'Meaning, origin and history.' });
-  // Keep the order of the tabs: deep, mind, words, tech, ideas.
-  const order = ['deep', 'mind', 'words', 'tech', 'ideas'];
+  // Keep the order of the tabs: mind, words, tech, ideas.
+  const order = ['mind', 'words', 'tech', 'ideas'];
   cards.sort((a, b) => order.indexOf(a.go) - order.indexOf(b.go));
   const deeper = cards.length
-    ? `<section class="deeper" aria-labelledby="deeper-h"><h2 id="deeper-h">Go deeper</h2><p class="sub">One story in depth, and a concept or two to learn.</p><div class="cards">${cards
+    ? `<section class="deeper" aria-labelledby="deeper-h"><h2 id="deeper-h">Go deeper</h2><p class="sub">A concept or two to learn.</p><div class="cards">${cards
         .map((c) => `<button class="card" type="button" data-go="${c.go}" style="--c:${c.c}"><span class="k">${esc(c.k)}</span><span class="t">${esc(c.t)}</span>${c.d ? `<span class="d">${esc(trim(c.d, 110))}</span>` : ''}</button>`)
         .join('')}</div></section>`
     : '';
@@ -382,25 +380,6 @@ function viewToday(day, date) {
 function trim(s, n) {
   s = String(s || '');
   return s.length > n ? s.slice(0, s.lastIndexOf(' ', n)) + '…' : s;
-}
-
-function viewDeep(day) {
-  const d = day.deep;
-  const tl = (d.timeline || [])
-    .map((x) => `<li class="${x.now ? 'now' : ''}"><span class="yr">${esc(x.y)}</span><p>${esc(x.t)}${x.s ? ` <span>${esc(x.s)}</span>` : ''}</p></li>`)
-    .join('');
-  return `<div class="band"><div class="wrap">
-    <span class="kind">${esc(d.kind || 'Deep dive')}</span>
-    <h1 data-part="${esc(d.title)}">${esc(d.title)}</h1>
-    ${listenBtn(CUR_DATE, 'deep')}
-    <p class="lede">${esc(d.lede)}</p>
-    ${tl ? `<ol class="tl">${tl}</ol>` : ''}
-    <div class="prose">${sectionsHtml(d.sections)}</div>
-    ${d.watch?.length ? `<h3 class="h-small">What to watch</h3><ul class="watch">${d.watch.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>` : ''}
-    ${d.read ? `<div class="readit">${esc(d.read)}</div>` : ''}
-    ${sources(d.sources, d.note)}
-  </div></div>
-  <div class="wrap">${footer(day)}</div>`;
 }
 
 function viewLearn(day, date, tab) {
@@ -445,7 +424,6 @@ function viewWords(day) {
 /* ---------------- v2 days: the news wire (from Dec 15, 2026) ---------------- */
 const isWire = (day) => day?.v === 2;
 const SEC_LABEL = { top: 'Top', world: 'World', canada: 'Canada', tech: 'Tech', science: 'Science' };
-let WIRE_SEC = 'top';
 const storyHref = (date, id) => `#/story/${date}/${id}`;
 const outletList = (s) => {
   const names = [...new Set((s.sources || []).map((x) => x.n))];
@@ -453,10 +431,9 @@ const outletList = (s) => {
   return names.join(' · ') + (more > 0 ? ` · ${more} more` : '');
 };
 
-function wireList(day, date, sec) {
-  const list = (day.stories || []).filter((s) => sec === 'top' || s.sec === sec);
-  const shown = sec === 'top' ? list.slice(0, 12) : list;
-  if (!shown.length) return `<p class="w-none">No ${esc(SEC_LABEL[sec] || sec)} stories came in this morning.</p>`;
+function wireList(day, date) {
+  const shown = day.stories || [];
+  if (!shown.length) return `<p class="w-none">No stories came in this morning.</p>`;
   return `<ol class="wire">${shown
     .map(
       (s) => `<li class="w-story" data-part="${esc(s.title)}">
@@ -474,11 +451,6 @@ function wireList(day, date, sec) {
 }
 
 function viewWire(day, date) {
-  const secs = (day.sections || ['top', 'world', 'canada', 'tech', 'science']).filter((k) => k === 'top' || (day.stories || []).some((s) => s.sec === k));
-  if (!secs.includes(WIRE_SEC)) WIRE_SEC = 'top';
-  const chips = `<div class="w-chips" role="tablist" aria-label="Sections" data-noswipe>${secs
-    .map((k) => `<button type="button" role="tab" class="w-chip" data-sec="${k}" aria-selected="${k === WIRE_SEC}">${esc(SEC_LABEL[k] || k)}</button>`)
-    .join('')}</div>`;
   const cards = [];
   for (const k of ['mind', 'tech', 'ideas']) {
     const l = day.learn?.[k];
@@ -500,24 +472,12 @@ function viewWire(day, date) {
   return `<div class="wrap">
     ${date === INDEX.latest ? '<div class="wx-slot" id="wx-slot"></div>' : ''}
     <p class="dateline">${esc(longDate(date))}</p>
-    <h1 class="headline">${date === todayTO() ? "Today's news" : 'The news'}</h1>
-    ${listenBtn(date, 'today')}
-    ${chips}
-    <div id="wire-list">${wireList(day, date, WIRE_SEC)}</div>
+    <div class="head-row"><h1 class="headline">${date === todayTO() ? "Today's news" : 'The news'}</h1>${listenBtn(date, 'today')}</div>
+    <div id="wire-list">${wireList(day, date)}</div>
     ${deeper}
     ${otd}
     ${footerWire(day)}
   </div>`;
-}
-function wireWire(day, date) {
-  document.querySelectorAll('.w-chip').forEach((b) =>
-    b.addEventListener('click', () => {
-      WIRE_SEC = b.dataset.sec;
-      document.querySelectorAll('.w-chip').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
-      $('wire-list').innerHTML = wireList(day, date, WIRE_SEC);
-      WK.linkTerms($('wire-list'), WK.terms(day));
-    })
-  );
 }
 function footerWire(day) {
   return `<footer class="site"><p>${esc(day.refreshed || '')}</p><p>Headlines are each outlet's own. Background and concepts are from Wikipedia, and word histories from Etymon.</p></footer>`;
@@ -575,13 +535,12 @@ async function viewConcept(day, date, tab) {
   }
   const deck = l.n && l.of ? `${LEARN_LABEL[tab]} deck · card ${l.n} of ${l.of}` : `${LEARN_LABEL[tab]} deck`;
   return `<div class="wrap learn" data-tab="${tab}">
-    <span class="kind">${esc(deck)}</span>
+    <div class="top-row"><span class="kind">${esc(deck)}</span>${listenBtn(date, tab)}</div>
     <h1 class="concept" data-part="${esc(l.concept)}">${esc(l.concept)}</h1>
     ${l.desc ? `<p class="c-desc">${esc(l.desc)}</p>` : ''}
-    ${listenBtn(date, tab)}
     ${l.why ? `<p class="c-why"><b>From today's news.</b> ${esc(l.why)}</p>` : ''}
     <div class="prose">${paras(l.p)}</div>
-    <p class="further"><a class="wk-link" href="#/wiki/${encodeURIComponent(l.wiki || l.concept)}">Read the full article</a></p>
+    <p class="further"><a class="wk-btn" href="#/wiki/${encodeURIComponent(l.wiki || l.concept)}">${WLOGO(18)}<span>Open article</span></a></p>
     ${recall}
     ${footerWire(day)}
   </div>`;
@@ -601,9 +560,8 @@ function viewWords2(day, date) {
     )
     .join('');
   return `<div class="wrap learn" data-tab="words">
-    <span class="kind">Words</span>
+    <div class="top-row"><span class="kind">Words</span>${listenBtn(date, 'words')}</div>
     <h1 class="concept">${day.words.length === 1 ? 'A word' : day.words.length === 2 ? 'Two words' : 'Three words'} from the headlines</h1>
-    ${listenBtn(date, 'words')}
     <div style="margin-top:22px">${words}</div>
     ${footerWire(day)}
   </div>`;
@@ -617,10 +575,8 @@ function audioSecs(date) {
 }
 function listenBtn(date, tab) {
   if (!date) return '';
-  const secs = audioSecs(date);
-  const label = tab === 'today' ? 'Listen' : 'Listen from here';
-  const meta = tab === 'today' && secs ? ` · ${fmtMin(secs)}` : '';
-  return `<button type="button" class="listen" data-listen="${tab}">${svg(ICON.listen, 2)}<span>${label}${meta}</span></button>`;
+  const label = tab === 'today' ? 'Listen to the day' : 'Listen from here';
+  return `<button type="button" class="listen" data-listen="${tab}" aria-label="${label}" title="${label}">${svg(ICON.listen, 2)}</button>`;
 }
 function wireListen() {
   document.querySelectorAll('[data-listen]').forEach((b) =>
@@ -883,7 +839,7 @@ function openSheet(kind, arg = '') {
     <section class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title">
       <header class="sheet-head">
         <span class="ico" id="sheet-ico">${
-          kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : kind === 'wiki' ? '<svg class="wk-logo" viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12.09 13.119c-.936 1.932-2.217 4.548-2.853 5.728-.616 1.074-1.127.931-1.532.029-1.406-3.321-4.293-9.144-5.651-12.409-.251-.601-.441-.987-.619-1.139-.181-.15-.554-.24-1.122-.271C.103 5.033 0 4.982 0 4.898v-.455l.052-.045c.924-.005 5.401 0 5.401 0l.051.045v.434c0 .119-.075.176-.225.176l-.564.031c-.485.029-.727.164-.727.436 0 .135.053.33.166.601 1.082 2.646 4.818 10.521 4.818 10.521l.136.046 2.411-4.81-.482-1.067-1.658-3.264s-.318-.654-.428-.872c-.728-1.443-.712-1.518-1.447-1.617-.207-.023-.313-.05-.313-.149v-.468l.06-.045h4.292l.113.037v.451c0 .105-.076.15-.227.15l-.308.047c-.792.061-.661.381-.136 1.422l1.582 3.252 1.758-3.504c.293-.64.233-.801.111-.947-.07-.084-.305-.22-.812-.24l-.201-.021c-.052 0-.098-.015-.145-.051-.045-.031-.067-.076-.067-.129v-.427l.061-.045c1.247-.008 4.043 0 4.043 0l.059.045v.436c0 .121-.059.178-.193.178-.646.03-.782.095-1.023.439-.12.186-.375.589-.646 1.039l-2.301 4.273-.065.135 2.792 5.712.17.048 4.396-10.438c.154-.422.129-.722-.064-.895-.197-.172-.346-.273-.857-.295l-.42-.016c-.061 0-.105-.014-.152-.045-.043-.029-.072-.075-.072-.119v-.436l.059-.045h4.961l.041.045v.437c0 .119-.074.18-.209.18-.648.03-1.127.18-1.443.421-.314.255-.557.616-.736 1.067 0 0-4.043 9.258-5.426 12.339-.525 1.007-1.053.917-1.503-.031-.571-1.171-1.773-3.786-2.646-5.71l.053-.036z"/></svg>' : svg(ICON[kind === 'story' ? 'today' : kind], 1.9)
+          kind === 'weather' ? WXM.wxIcon(WX_LAST?.cur.k || 'cloud', 26, 1.9) : kind === 'wiki' ? WLOGO(26) : svg(ICON[kind === 'story' ? 'today' : kind], 1.9)
         }</span>
         <span class="sheet-titles"><h1 id="sheet-title">${esc(title)}</h1>${kind === 'wiki' ? '<span class="sheet-sub">Wikipedia</span>' : ''}${kind === 'story' ? '<span class="sheet-sub">Headlines and background</span>' : ''}${kind === 'weather' ? `<span class="sheet-sub" id="sheet-sub">${esc(WXM.getLoc().name)} · ${esc(fmt(todayTO(), { weekday: 'long' }))}</span>` : ''}</span>
         <button class="icon-btn" type="button" data-close aria-label="Close">${svg(ICON.close, 2)}</button>
