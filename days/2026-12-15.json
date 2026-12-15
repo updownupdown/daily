@@ -1,7 +1,7 @@
 {
  "v": 2,
  "date": "2026-12-15",
- "refreshed": "Gathered at 7:01 AM from 10 news outlets, Wikipedia and Etymon.",
+ "refreshed": "Gathered at 7:02 AM from 10 news outlets, Wikipedia and Etymon.",
  "sections": [
   "top",
   "world",
@@ -108,25 +108,13 @@
      "t": "2026-12-15T06:46:00.000Z"
     }
    ],
-   "count": 4,
-   "bg": [
-    {
-     "t": "Vietnam",
-     "d": "Country in Southeast Asia",
-     "x": "Vietnam, officially the Socialist Republic of Viet Nam (SRV), is a country at the eastern edge of Mainland Southeast Asia. With an area of about 331,000 square kilometres and a population of over 102 million, it is the world's 16th-most populous country."
-    },
-    {
-     "t": "India",
-     "d": "Country in South Asia",
-     "x": "India, officially the Republic of India, is a country in South Asia.  It is the world's seventh-largest country by area and its most populous. Bounded by the Indian Ocean on the south, the Arabian Sea on the southwest, and the Bay of Bengal on the southeast, it shares land borders with Pakistan to the west, China, Nepal, and Bhutan to the north, and Bangladesh and Myanmar to the east."
-    }
-   ]
+   "count": 4
   },
   {
    "id": "s3",
    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
    "sec": "world",
-   "score": 12.6,
+   "score": 12.5,
    "sources": [
     {
      "n": "NPR",
@@ -173,43 +161,6 @@
   },
   {
    "id": "s4",
-   "title": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-   "sec": "world",
-   "score": 9.9,
-   "sources": [
-    {
-     "n": "Globe and Mail",
-     "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
-     "h": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
-     "l": "Around two dozen employees will receive at least US$100,000",
-     "t": "2026-12-14T16:59:44.000Z"
-    },
-    {
-     "n": "BBC",
-     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
-     "h": "Billionaire Warren Buffett leaves millions for longtime employees",
-     "l": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
-     "t": "2026-12-14T23:27:58.000Z"
-    },
-    {
-     "n": "Al Jazeera",
-     "u": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
-     "h": "Legendary investor Warren Buffett’s will revealed",
-     "l": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
-     "t": "2026-12-15T05:58:40.000Z"
-    }
-   ],
-   "count": 3,
-   "bg": [
-    {
-     "t": "Warren Buffett",
-     "d": "American investor and philanthropist (1930–2026)",
-     "x": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time."
-    }
-   ]
-  },
-  {
-   "id": "s5",
    "title": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
    "sec": "world",
    "score": 9.5,
@@ -242,11 +193,41 @@
      "t": "Benjamin Netanyahu",
      "d": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
      "x": "Benjamin \"Bibi\" Netanyahu (born 21 October 1949) is an Israeli politician and diplomat who served as the prime minister of Israel from 1996 to 1999, from 2009 to 2021 and from 2022 to 2026. He is Israel's longest-serving prime minister.\nBorn in Tel Aviv, Netanyahu was raised in West Jerusalem and the United States."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss",
+     "h": "Trump and Xi set to meet for fourth time this year: Is a deal any closer?",
+     "l": "Regular meetings have kept a trade war at bay, but analysts say the disputes behind it are no closer to being solved.",
+     "t": "2026-12-15T11:48:47.000Z"
     },
     {
-     "t": "Israel",
-     "d": "Country in West Asia",
-     "x": "Israel, officially the State of Israel, is a country in the Southern Levant region of West Asia. It is bordered by Lebanon to the north, Syria to the northeast, Jordan to the east, and Egypt to the southwest. Israel's western coast lies on the Mediterranean Sea, its southern tip reaches the Red Sea, and to the east is Earth's lowest point near the Dead Sea."
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+     "h": "What's at stake as Trump and Xi meet for the fourth time this year?",
+     "l": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year.",
+     "t": "2026-12-15T08:47:52.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    },
+    {
+     "t": "Xi",
+     "d": "Topics referred to by the same term",
+     "x": "Xi is the 14th letter of the Greek alphabet."
     }
    ]
   },
@@ -277,11 +258,6 @@
      "t": "Serbian",
      "d": "Topics referred to by the same term",
      "x": "Serbian may refer to:"
-    },
-    {
-     "t": "Europe",
-     "d": "Continent",
-     "x": "Europe is a continent located entirely in the Northern Hemisphere and mostly in the Eastern Hemisphere. It is bordered by the Arctic Ocean to the north, the Atlantic Ocean to the west, the Mediterranean Sea to the south, and Asia to the east. Europe shares the landmass of Eurasia with Asia, and of Afro-Eurasia with both Africa and Asia."
     }
    ]
   },
@@ -308,11 +284,6 @@
    ],
    "count": 2,
    "bg": [
-    {
-     "t": "Cuba",
-     "d": "Country in the Caribbean",
-     "x": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands."
-    },
     {
      "t": "Nicaragua",
      "d": "Country in Central America",
@@ -371,14 +342,7 @@
      "t": "2026-12-14T14:50:34.000Z"
     }
    ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Ukraine",
-     "d": "Country in Eastern Europe",
-     "x": "Ukraine is a country in Eastern Europe. It is the second-largest country in Europe after Russia, which borders it to the east and northeast. Ukraine also borders Belarus to the north; Poland and Slovakia to the west; Hungary, Romania and Moldova to the southwest; and the Black Sea and the Sea of Azov to the south and southeast."
-    }
-   ]
+   "count": 2
   },
   {
    "id": "s10",
@@ -405,9 +369,39 @@
   },
   {
    "id": "s11",
+   "title": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+   "sec": "world",
+   "score": 6.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
+     "h": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+     "l": "Around two dozen employees will receive at least US$100,000",
+     "t": "2026-12-14T16:59:44.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "h": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "l": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+     "t": "2026-12-14T23:27:58.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Warren Buffett",
+     "d": "American investor and philanthropist (1930–2026)",
+     "x": "Warren Edward Buffett ( BUFF-it; August 30, 1930 – December 1, 2026) was an American investor and philanthropist who was the chairman and CEO of the conglomerate holding company Berkshire Hathaway. Buffett was dubbed one of the greatest investors of all time."
+    }
+   ]
+  },
+  {
+   "id": "s12",
    "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
    "sec": "world",
-   "score": 6.1,
+   "score": 5.9,
    "sources": [
     {
      "n": "Al Jazeera",
@@ -430,16 +424,11 @@
      "t": "West Bengal",
      "d": "State in eastern India",
      "x": "West Bengal is a state in the eastern part of India. It is situated along the Bay of Bengal. In 2011, its population was around 91 million in an area of 88,752 km2 (34,267 sq mi), while the population estimate as of 2026 is 100.6 million."
-    },
-    {
-     "t": "Rescue",
-     "d": "Operations for life saving, removal from danger and liberation from restraint",
-     "x": "Rescue comprises responsive operations that usually involve the saving of life, removal from danger, liberation from restraint, or the urgent treatment of injuries after an incident. It may be facilitated by a range of tools and equipment necessary to deal with the specific circumstances.\nRescues may be necessary in a wide range of circumstances and environments, and specialised procedures have been developed for…"
     }
    ]
   },
   {
-   "id": "s12",
+   "id": "s13",
    "title": "Ottawa residents pick Brooklyn Avenue to rename Trump Avenue",
    "sec": "canada",
    "score": 5.8,
@@ -469,7 +458,7 @@
    ]
   },
   {
-   "id": "s13",
+   "id": "s14",
    "title": "Canadian pilot who dropped leaflets over Cuba arrested while walking dog on highway",
    "sec": "canada",
    "score": 5.6,
@@ -489,17 +478,10 @@
      "t": "2026-12-14T21:35:36.000Z"
     }
    ],
-   "count": 2,
-   "bg": [
-    {
-     "t": "Cuba",
-     "d": "Country in the Caribbean",
-     "x": "Cuba, officially the Republic of Cuba, is an island country in the Caribbean. It comprises the eponymous main island as well as 4,195 islands, islets, and cays. Situated at the convergence of the Caribbean Sea, Gulf of Mexico, and Atlantic Ocean, Cuba is located east of the Yucatán Peninsula, south of both Florida and the Bahamas, west of Hispaniola, and north of Jamaica and the Cayman Islands."
-    }
-   ]
+   "count": 2
   },
   {
-   "id": "s14",
+   "id": "s15",
    "title": "Insta360’s Toast is a pocket-sized color E Ink photo frame",
    "sec": "tech",
    "score": 5,
@@ -512,17 +494,10 @@
      "t": "2026-12-15T12:00:00.000Z"
     }
    ],
-   "count": 1,
-   "bg": [
-    {
-     "t": "Ink",
-     "d": "Liquid or paste that contains pigments or dyes",
-     "x": "Ink is a gel, sol, or solution that contains at least one colorant, such as a dye or pigment, and is used to color a surface to produce an image, text, or design. Ink is used for drawing or writing with a pen, brush, reed pen, or quill. Thicker inks, in paste form, are used extensively in letterpress and lithographic printing."
-    }
-   ]
+   "count": 1
   },
   {
-   "id": "s15",
+   "id": "s16",
    "title": "A timeline of cyberattacks and data breaches that hit Canadians in 2026",
    "sec": "canada",
    "score": 4.9,
@@ -535,17 +510,10 @@
      "t": "2026-12-15T11:00:45.000Z"
     }
    ],
-   "count": 1,
-   "bg": [
-    {
-     "t": "Canadians",
-     "d": "People of Canada",
-     "x": "Canadians  are people identified with the country of Canada. This connection may be residential, legal, historical or cultural. For most Canadians, many (or all) of these connections exist and are collectively the source of their being Canadian."
-    }
-   ]
+   "count": 1
   },
   {
-   "id": "s16",
+   "id": "s17",
    "title": "After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
    "sec": "canada",
    "score": 4.9,
@@ -564,16 +532,11 @@
      "t": "Paul Wong",
      "d": "Topics referred to by the same term",
      "x": "Paul Wong may refer to:"
-    },
-    {
-     "t": "Canada",
-     "d": "Country in North America",
-     "x": "Canada is a country in North America. Its ten provinces and three territories extend from the Atlantic Ocean to the Pacific Ocean and northward into the Arctic Ocean, making it the second-largest country by total area, with the longest coastline of any country. Its border with the United States is the longest international land border."
     }
    ]
   },
   {
-   "id": "s17",
+   "id": "s18",
    "title": "Dangerous AI incident could be weeks away, warns PM",
    "sec": "tech",
    "score": 4.9,
@@ -586,17 +549,10 @@
      "t": "2026-12-15T10:49:58.000Z"
     }
    ],
-   "count": 1,
-   "bg": [
-    {
-     "t": "PM",
-     "d": "Topics referred to by the same term",
-     "x": "PM or pm (also written P.M. or p.m.) is an abbreviation for Latin post meridiem, meaning \"after midday\" in the 12-hour clock."
-    }
-   ]
+   "count": 1
   },
   {
-   "id": "s18",
+   "id": "s19",
    "title": "In 2026, AI entertainment was still too sloppy for its own good",
    "sec": "tech",
    "score": 4.8,
@@ -612,7 +568,7 @@
    "count": 1
   },
   {
-   "id": "s19",
+   "id": "s20",
    "title": "OPP investigating MAID deaths reported by provincial coroner’s office",
    "sec": "canada",
    "score": 4.7,
@@ -628,7 +584,7 @@
    "count": 1
   },
   {
-   "id": "s20",
+   "id": "s21",
    "title": "Karan Johar on ending 'Koffee', single parenting and AI",
    "sec": "tech",
    "score": 4.6,
@@ -644,7 +600,7 @@
    "count": 1
   },
   {
-   "id": "s21",
+   "id": "s22",
    "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
    "sec": "tech",
    "score": 4.6,
@@ -660,7 +616,7 @@
    "count": 1
   },
   {
-   "id": "s22",
+   "id": "s23",
    "title": "Chemistry textbooks may need rewriting after scientists challenge a century-old concept",
    "sec": "science",
    "score": 4.2,
@@ -676,7 +632,7 @@
    "count": 1
   },
   {
-   "id": "s23",
+   "id": "s24",
    "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
    "sec": "tech",
    "score": 3.8,
@@ -692,7 +648,7 @@
    "count": 1
   },
   {
-   "id": "s24",
+   "id": "s25",
    "title": "Bizarre “fire amoeba” thrives at temperatures once thought impossible for complex life",
    "sec": "science",
    "score": 3.5,
@@ -708,7 +664,7 @@
    "count": 1
   },
   {
-   "id": "s25",
+   "id": "s26",
    "title": "First area opens in nature reserve expansion project",
    "sec": "science",
    "score": 3.5,
@@ -724,7 +680,7 @@
    "count": 1
   },
   {
-   "id": "s26",
+   "id": "s27",
    "title": "One of the biggest assumptions about dark matter may be wrong",
    "sec": "science",
    "score": 3.4,
@@ -740,7 +696,7 @@
    "count": 1
   },
   {
-   "id": "s27",
+   "id": "s28",
    "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
    "sec": "science",
    "score": 3.3,
@@ -756,7 +712,7 @@
    "count": 1
   },
   {
-   "id": "s28",
+   "id": "s29",
    "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
    "sec": "science",
    "score": 2.9,
@@ -876,32 +832,12 @@
    "w": "G20"
   },
   {
-   "t": "Vietnam",
-   "w": "Vietnam"
-  },
-  {
-   "t": "India",
-   "w": "India"
-  },
-  {
-   "t": "Warren Buffett",
-   "w": "Warren Buffett"
-  },
-  {
-   "t": "Israel",
-   "w": "Israel"
+   "t": "Xi",
+   "w": "Xi"
   },
   {
    "t": "Serbian",
    "w": "Serbian"
-  },
-  {
-   "t": "Europe",
-   "w": "Europe"
-  },
-  {
-   "t": "Cuba",
-   "w": "Cuba"
   },
   {
    "t": "Nicaragua",
@@ -912,40 +848,20 @@
    "w": "Porter"
   },
   {
-   "t": "Ukraine",
-   "w": "Ukraine"
+   "t": "Warren Buffett",
+   "w": "Warren Buffett"
   },
   {
    "t": "West Bengal",
    "w": "West Bengal"
   },
   {
-   "t": "Rescue",
-   "w": "Rescue"
-  },
-  {
    "t": "Brooklyn Avenue",
    "w": "Brooklyn Avenue"
   },
   {
-   "t": "Ink",
-   "w": "Ink"
-  },
-  {
-   "t": "Canadians",
-   "w": "Canadians"
-  },
-  {
    "t": "Paul Wong",
    "w": "Paul Wong"
-  },
-  {
-   "t": "Canada",
-   "w": "Canada"
-  },
-  {
-   "t": "PM",
-   "w": "PM"
   }
  ]
 }
