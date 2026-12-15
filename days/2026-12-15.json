@@ -1,0 +1,788 @@
+{
+ "v": 2,
+ "date": "2026-12-15",
+ "refreshed": "Gathered at 6:57 AM from 5 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner",
+   "sec": "world",
+   "score": 14,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/video-speaking-of-world-leaders-trump-says-there-are-a-few-he-doesnt-like-at/",
+     "h": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner",
+     "l": "U.S. President Donald Trump hosted G20 leaders for a dinner at his Mar-a-Lago resort in Palm Beach on Monday evening, following the first day of summit talks.",
+     "t": "2026-12-15T11:54:03.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/trump-hosts-g20-summit-with-a-few-leaders-he-doesnt?traffic_source=rss",
+     "h": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+     "l": "Trump hosts G20 summit with a few leaders ‘he doesn’t like’",
+     "t": "2026-12-15T11:23:59.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+     "h": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+     "l": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami.",
+     "t": "2026-12-15T10:24:52.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
+     "h": "Putin tells the G20 in a video address that Russia is open to peace with Ukraine",
+     "l": "Putin's rare video address at the Group of 20 summit and the outcry from European leaders highlighted the Russian leader's defiance of international pressure to halt the fighting in Ukraine.",
+     "t": "2026-12-15T10:16:20.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Ivanka Trump",
+     "d": "American businesswoman (born 1981)",
+     "x": "Ivana Marie \"Ivanka\" Trump ( iv-AHNG-kə; born October 30, 1981) is an American businesswoman. She is the second child of Donald Trump, the 45th and 47th president of the United States, and his first wife, Ivana Trump. Ivanka was a presidential advisor during her father's first administration (2017–2021)."
+    },
+    {
+     "t": "List of presidential trips made by Donald Trump (2026)",
+     "d": "",
+     "x": "This is a list of presidential trips made by Donald Trump during 2026, the second year of his second presidency as the 47th president of the United States.\nThis list excludes trips made within Washington, D.C., the U.S. federal capital in which the White House, the official residence and principal workplace of the president, is located."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+   "sec": "world",
+   "score": 10.5,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/15/netanyahu-mobilises-supporters-against-israels-new-eisenkot?traffic_source=rss",
+     "h": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+     "l": "Former PM is turning street violence into a weapon against the fragile arithmetic of Israel's new government.",
+     "t": "2026-12-15T11:02:09.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry",
+     "h": "Breaking with Netanyahu, Israel's new government launches Oct. 7 inquiry",
+     "l": "Three years after Hamas launched attacks from Gaza, Israel's new Prime Minister Gadi Eisenkot has launched a long-delayed independent investigation into the country's intelligence failures.",
+     "t": "2026-12-14T12:42:40.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israel-new-government-inquiry-oct-7-attacks/",
+     "h": "Israel’s new government launches inquiry into security failures around Oct. 7 attacks",
+     "l": "Netanyahu had refused to conduct a probe while the country was still at war, outraging many Israelis",
+     "t": "2026-12-14T12:32:50.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Thirty-eighth government of Israel",
+     "d": "Cabinet formed after the 2026 election",
+     "x": "The thirty-eighth government of Israel is the current cabinet of Israel, formed on 10 December 2026 following the 2026 Israeli legislative election. It is led by Gadi Eisenkot, the current prime minister of Israel and leader of Yashar."
+    },
+    {
+     "t": "Gadi Eisenkot",
+     "d": "Prime Minister of Israel since 2026",
+     "x": "Gad \"Gadi\" Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+   "sec": "world",
+   "score": 9.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-warren-buffett-will/",
+     "h": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+     "l": "Around two dozen employees will receive at least US$100,000",
+     "t": "2026-12-14T16:59:44.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+     "h": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "l": "The legendary philanthropist's wife gets $100m and each of his three children will inherit $20m - less than 1% of his estimated wealth.",
+     "t": "2026-12-14T23:27:58.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss",
+     "h": "Legendary investor Warren Buffett’s will revealed",
+     "l": "American billionaire leaves $160m to his wife and children and bequeaths most of his fortune to charity.",
+     "t": "2026-12-15T05:58:40.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Susan Alice Buffett",
+     "d": "American philanthropist (born 1953)",
+     "x": "Susan Alice Buffett (born July 30, 1953) is an American philanthropist who is the eldest child and only daughter of Warren Buffett and Susan Thompson Buffett. Her charitable work has focused largely on the Sherwood Foundation and the Buffett Early Childhood Fund, organizations in Omaha that provide grants in public education, human services, and social justice in the interest of promoting the welfare of children…"
+    },
+    {
+     "t": "Susan Buffett",
+     "d": "American activist (1932–2004)",
+     "x": "Susan Thompson Buffett (June 15, 1932 – July 29, 2004) was an American activist for the causes of civil rights, abortion rights and birth control, as well as the first wife of investor Warren Buffett. She was a director of Berkshire Hathaway, owning 2.2 percent of the company worth about $3 billion at the time of her death, making her the 153rd richest person in the world."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "US signs trade deals with Vietnam and India at G20",
+   "sec": "world",
+   "score": 6.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+     "h": "US signs trade deals with Vietnam and India at G20",
+     "l": "Trump says the agreements would lower tariffs on US exports and boost American agriculture, defence and aerospace.",
+     "t": "2026-12-15T04:05:57.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-india-trade-g20-trump-modi/",
+     "h": "U.S. signs trade deal with India at G20",
+     "l": "Agreement marks major milestone for the two countries after more than a year of negotiations",
+     "t": "2026-12-14T21:15:38.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s5",
+   "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+   "sec": "world",
+   "score": 6.6,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
+     "h": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
+     "l": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
+     "t": "2026-12-14T19:04:49.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+     "h": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+     "l": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+     "t": "2026-12-15T04:14:31.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Raoni Metuktire",
+     "d": "Indigenous Brazilian leader and environmentalist (1932–2026)",
+     "x": "Raoni Metuktire (c. 1932–1937 – 14 December 2026), also known as Chief Raoni or Ropni, was an Indigenous Brazilian leader and environmentalist. He was a chief of the Kayapo people, a Brazilian Indigenous group from the plain lands of the Mato Grosso and Pará in Brazil, south of the Amazon River and along Xingu River and its tributaries."
+    },
+    {
+     "t": "Indigenous peoples in Brazil",
+     "d": "",
+     "x": "Indigenous peoples in Brazil or Native Brazilians (Portuguese: Brasileiros nativos) are the peoples whose ancestors lived in Brazil before European contact around 1500 and those pre-Columbian forebears. Indigenous peoples once comprised an estimated 2,000 distinct tribes and nations inhabiting what is now Brazil. The 2010 Brazil census recorded 305 Indigenous ethnic groups."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+   "sec": "world",
+   "score": 6.5,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/gallery/2026/12/15/photos-rescue-teams-race-to-save-trapped-coal-miners-in-west-bengal-india?traffic_source=rss",
+     "h": "Photos: Rescue teams race to save trapped coal miners in West Bengal, India",
+     "l": "Poisonous gas and the mine’s depth are hindering efforts to save more than 50 trapped miners at Eastern Coalfields mine.",
+     "t": "2026-12-15T09:46:54.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+     "h": "Massive search operation after mine explosion in West Bengal",
+     "l": "More than 50 miners became trapped after a blast inside a coal mine in India's West Bengal state on Sunday evening.",
+     "t": "2026-12-15T11:15:07.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "2026 West Bengal Legislative Assembly election",
+     "d": "Election to the 18th Legislative Assembly of the Indian state of West Bengal",
+     "x": "The 2026 West Bengal Legislative Assembly election was the 18th quinquennial legislative assembly election held in the Indian state of West Bengal on 23 and 29 April in two phases, to elect 294 MLAs to the 18th West Bengal Legislative Assembly. The votes were counted and the result declared on Monday, 4 May. The election saw the defeat of the incumbent All India Trinamool Congress (AITC), led by Mamata Banerjee."
+    },
+    {
+     "t": "2021 West Bengal post-poll violence",
+     "d": "2021 Post-poll violence in West Bengal, India",
+     "x": "Large scale post-poll violence erupted after the declaration of results of 2021 West Bengal Legislative Assembly election, where the Trinamool Congress, known as TMC or AITC, led by Mamata Banerjee, won defeating the Bharatiya Janata Party (BJP). Many BJP workers were killed by the perpetuators linked to the ruling TMC party, though some TMC workers also died."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "South Africa pushes back against Trump for excluding it from G20 summit",
+   "sec": "world",
+   "score": 5.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-south-africa-pushes-back-against-trump-g20-exclusion/",
+     "h": "South Africa pushes back against Trump for excluding it from G20 summit",
+     "l": "Several other member countries, including Brazil, Russia and China, have stated publicly that the move was a mistake",
+     "t": "2026-12-14T19:35:31.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/15/african-union-says-south-africas-absence-hurts-g20-bloc?traffic_source=rss",
+     "h": "African Union says South Africa’s absence hurts G20 bloc",
+     "l": "The African Union expressed dismay that South Africa, a founding member, was excluded from the G20 summit.",
+     "t": "2026-12-15T07:58:30.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s8",
+   "title": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+   "sec": "world",
+   "score": 5.3,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/14/g-s1-159140/up-first-newsletter-g20-summit-congress-lisa-cook-white-house-hearing",
+     "h": "Trump hosts G20 summit in Florida. And, White House holds a 'hearing' for Lisa Cook",
+     "l": "World leaders are expected to talk about key issues, including artificial intelligence, at the summit. And, today's hearing comes after Trump attempted to fire Cook over mortgage fraud allegations.",
+     "t": "2026-12-14T12:02:02.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-white-house-says-no-active-criminal-investigation-fed-lisa-cook/",
+     "h": "White House says there is no active criminal investigation of Federal Reserve’s Lisa Cook",
+     "l": "Trump’s attempts to fire Cook are part of attacks on the central bank and its board",
+     "t": "2026-12-14T17:59:22.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "List of presidential trips made by Donald Trump (2026)",
+     "d": "",
+     "x": "This is a list of presidential trips made by Donald Trump during 2026, the second year of his second presidency as the 47th president of the United States.\nThis list excludes trips made within Washington, D.C., the U.S. federal capital in which the White House, the official residence and principal workplace of the president, is located."
+    },
+    {
+     "t": "Ivanka Trump",
+     "d": "American businesswoman (born 1981)",
+     "x": "Ivana Marie \"Ivanka\" Trump ( iv-AHNG-kə; born October 30, 1981) is an American businesswoman. She is the second child of Donald Trump, the 45th and 47th president of the United States, and his first wife, Ivana Trump. Ivanka was a presidential advisor during her father's first administration (2017–2021)."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Morning Update: AI at the G20",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-morning-update-ai-at-the-g20/",
+     "h": "Morning Update: AI at the G20",
+     "l": "Also in today’s edition: Israel’s inquiry and the latest inflation report",
+     "t": "2026-12-15T11:12:37.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s10",
+   "title": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+   "sec": "world",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny",
+     "h": "Nvidia partner Super Micro steps up lobbying amid chip smuggling scrutiny",
+     "l": "As Washington scrutinized the flow of advanced Nvidia AI chips this year, server maker Super Micro dramatically ramped up its D.C. lobbying, hiring top firms to weigh in on export controls.",
+     "t": "2026-12-15T11:11:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Dangerous AI incident could be weeks away, warns PM",
+   "sec": "tech",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+     "h": "Dangerous AI incident could be weeks away, warns PM",
+     "l": "Andy Burnham made the comments after meeting AI bosses on the sidelines of the G20 summit in Miami.",
+     "t": "2026-12-15T10:49:58.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s12",
+   "title": "Trump to host China’s Xi for trade talks as G20 summit enters final day",
+   "sec": "world",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-trump-xi-g20-summit-trade-talks/",
+     "h": "Trump to host China’s Xi for trade talks as G20 summit enters final day",
+     "l": "Meeting follows mounting tensions between the world’s two biggest economies over technology, export controls and national security",
+     "t": "2026-12-15T11:48:01.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "APEC China 2026",
+     "d": "APEC annual meeting",
+     "x": "The APEC China 2026 was a year-long hosting of the Asia-Pacific Economic Cooperation (APEC) meetings, which concluded with the APEC Economic Leaders' Meeting in November 2026 in Shenzhen. It was the third time China hosted the summit, having previously hosted in 2001 and 2014. The sidelines of the meeting featured an unprecedented China–Russia–U.S. Summit, which was issued by a joint statement."
+    },
+    {
+     "t": "2026 state visit by Donald Trump to China",
+     "d": "2026 meeting between China and the United States' leaders",
+     "x": "From 13 to 15 May 2026, the president of the United States Donald Trump made a state visit to China. This visit was Trump's second state visit to China, and the first to occur during his second presidency. Trump's first state visit to China occurred in November 2017."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
+   "sec": "canada",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/culture/article-paul-wong-parliamentary-visual-artist-laureate/",
+     "h": "After a career of ‘great highs and lows,’ artist Paul Wong wants to celebrate Canada’s artistic identity",
+     "l": "Canada’s first-ever Parliamentary Visual Artist Laureate reflects on how he got here and what comes next",
+     "t": "2026-12-15T11:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Paul Wong (artist)",
+     "d": "Canadian artist and curator",
+     "x": "Paul Wong (born November 20, 1954) is a Canadian visual and media artist and curator based in Vancouver, British Columbia. He is the inaugural Parliamentary Visual Artist Laureate of Canada, appointed in 2026 for a two-year term beginning September 1.\nWong is a pioneering figure in Canadian video and media art and an important figure in the development of artist-run culture in Canada."
+    },
+    {
+     "t": "Paul Wong",
+     "d": "Topics referred to by the same term",
+     "x": "Paul Wong may refer to:"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+   "sec": "tech",
+   "score": 4.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+     "h": "Karan Johar on ending 'Koffee', single parenting and AI",
+     "l": "The BBC's Rajini Vaidyanathan sat down with the director-producer behind dozens of hit romance and drama films.",
+     "t": "2026-12-15T10:00:20.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Karan Johar",
+     "d": "Indian filmmaker and host (born 1972)",
+     "x": "Karan Kumar Johar (born Rahul Kumar Johar; 25 May 1972), often informally referred to as KJo, is an Indian film producer, filmmaker and television personality who primarily works in Hindi cinema. He has launched the careers of several successful actors and filmmakers under his company Dharma Productions."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "OPP investigating MAID deaths reported by provincial coroner’s office",
+   "sec": "canada",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-opp-investigating-maid-deaths-reported-by-provincial-coroners-office/",
+     "h": "OPP investigating MAID deaths reported by provincial coroner’s office",
+     "l": "Police revealed the probes after two cases were flagged in a recent parliamentary hearing",
+     "t": "2026-12-15T10:30:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+     "h": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+     "l": "The NemesIIS fallout is still very much in play.",
+     "t": "2026-12-14T21:38:06.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Microsoft Windows",
+     "d": "Computer operating system",
+     "x": "Windows is a proprietary operating system developed by Microsoft. Windows is grouped into families that cater to particular sectors of the computing industry – Windows for personal computers, Windows Server for servers and Windows IoT for embedded systems."
+    },
+    {
+     "t": "Windows XP",
+     "d": "2001 Microsoft operating system version",
+     "x": "Windows XP (stylized as Windowsxp) is a major release of Microsoft's Windows NT operating system. It was released to manufacturing on August 24, 2001, and later to retail on October 25 that year. It is a direct successor to Windows 2000 for high-end and business users and Windows Me for home users."
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "h": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+     "l": "\"The booster is meant to land with tiny residuals.\"",
+     "t": "2026-12-14T21:28:02.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "SpaceX Starship",
+     "d": "Reusable superheavy-lift general-purpose launch vehicle under development",
+     "x": "Starship is a two-stage, fully reusable, super heavy-lift launch vehicle being developed and operated by American aerospace company SpaceX. Built and launched from Starbase in Texas, it is intended as the successor to the company's Falcon 9 and Falcon Heavy rockets, and is part of SpaceX's broader reusable launch system development program."
+    },
+    {
+     "t": "SpaceX Starship (spacecraft)",
+     "d": "Reusable spacecraft under development by SpaceX",
+     "x": "Starship (or colloquially the Ship) is a spacecraft and second stage under development by American aerospace company SpaceX. Stacked atop its booster, Super Heavy, the pair compose SpaceX's super heavy-lift space vehicle, also called Starship. The spacecraft is designed to transport both passengers and cargo to a variety of destinations, including Earth orbit, the Moon, and Mars."
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "title": "Porter Airlines pilots issue 72-hour strike warning",
+   "sec": "canada",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-porter-airlines-pilot-strike/",
+     "h": "Porter Airlines pilots issue 72-hour strike warning",
+     "l": "Pilots could hit picket lines by Thursday, with flight cancellations starting earlier unless two sides reach deal",
+     "t": "2026-12-15T01:38:39.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Porter Airlines",
+     "d": "Canadian airline headquartered in Toronto",
+     "x": "Porter Airlines (stylized in all lowercase as porter) is a Canadian airline headquartered at Billy Bishop Toronto City Airport ('Toronto–Billy Bishop') in Toronto, Ontario, Canada. It is the third largest airline in Canada behind Air Canada and WestJet."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "First area opens in nature reserve expansion project",
+   "sec": "science",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8vg2yey0dvko?at_medium=RSS&at_campaign=rss",
+     "h": "First area opens in nature reserve expansion project",
+     "l": "Paxton Pits visitors can now explore additional footpaths, bird hides and viewpoints.",
+     "t": "2026-12-15T06:11:26.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+     "h": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+     "l": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+     "t": "2026-12-14T21:18:21.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+   "sec": "tech",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+     "h": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+     "l": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+     "t": "2026-12-14T21:00:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx62pm6d8ppgo?at_medium=RSS&at_campaign=rss",
+     "h": "Net zero plan will show 'scale of the challenge' for Wales, says first minister",
+     "l": "Wales \"cannot deliver net zero emissions\" without \"urgent, co-ordinated action\" and funding, FM says.",
+     "t": "2026-12-15T11:02:07.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "B.C. shuts down private career college with ties to embattled Ontario schools",
+   "sec": "canada",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-bc-shuts-down-private-career-college-with-ties-to-embattled-ontario/",
+     "h": "B.C. shuts down private career college with ties to embattled Ontario schools",
+     "l": "Granville College, which operated campuses in Vancouver and Surrey, was ordered to close on Friday for allegedly falsifying student records",
+     "t": "2026-12-15T01:54:19.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
+   "sec": "canada",
+   "score": 2.6,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/science/article-canada-narwhal-tusks-legal-exports-system-gaps-illegal-trade/",
+     "h": "Canada is the world’s largest legal exporter of narwhal tusks. But gaps leave it open to illegal trade",
+     "l": "Despite years of warnings, the federal system governing wildlife trade is fragmented and unreliable",
+     "t": "2026-12-14T16:30:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Geminid meteor shower peaks in one of the most active displays of the year",
+   "sec": "science",
+   "score": 2.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/c6ge3pj23qe1o?at_medium=RSS&at_campaign=rss",
+     "h": "Geminid meteor shower peaks in one of the most active displays of the year",
+     "l": "The Geminids are set to peak soon, so what are your chances of catching a glimpse?",
+     "t": "2026-12-14T08:12:34.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "New environment minister appointed to tackle climate change challenge",
+   "sec": "science",
+   "score": 1.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6grev7d0qn0o?at_medium=RSS&at_campaign=rss",
+     "h": "New environment minister appointed to tackle climate change challenge",
+     "l": "Sera Evans, Member of the Senedd for Afan Ogwr Rhondda, will lead the work in adapting to climate change.",
+     "t": "2026-12-14T19:30:30.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+   "sec": "science",
+   "score": 0.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+     "h": "Landslip leaves 3ft cracks on fast-eroding coast",
+     "l": "Road at Aldbrough collapses in places, but residents say they are \"used to living with\" the problem.",
+     "t": "2026-12-14T05:59:52.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2019",
+   "t": "Citizenship Amendment Act protests: 10 to 15 local women blockaded a major road in Delhi, India, to protest the exclusion of Muslims from the amended Citizenship Act.",
+   "w": "Citizenship Amendment Act protests"
+  },
+  {
+   "y": "2013",
+   "t": "The South Sudanese Civil War began when three opposition leaders voted to boycott the meeting of the National Liberation Council in Juba.",
+   "w": "South Sudanese Civil War"
+  },
+  {
+   "y": "1981",
+   "t": "The Iraqi Shia Islamist group al-Dawa carried out one of the first modern suicide bombings, targeting the Iraqi embassy in Beirut, Lebanon, resulting in 61 deaths and at least 100 injuries.",
+   "w": "Shia Islam"
+  },
+  {
+   "y": "1970",
+   "t": "The Soviet spacecraft Venera 7 touched down on the surface of Venus, making the first successful landing of a spacecraft on another planet.",
+   "w": "Venera 7"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Just-world fallacy",
+   "wiki": "Just-world fallacy",
+   "oneline": "The just-world fallacy, or just-world hypothesis, is the cognitive bias that assumes that \"people get what they deserve\" – that actions will necessarily have morally fair and fitting consequences for the actor.",
+   "desc": "Idea that everyone faces consequence as they deserve",
+   "p": [
+    "The just-world fallacy, or just-world hypothesis, is the cognitive bias that assumes that \"people get what they deserve\" – that actions will necessarily have morally fair and fitting consequences for the actor. For example, the assumptions that noble actions will eventually be rewarded and evil actions will eventually be punished fall under this fallacy. In other words, the just-world fallacy is the tendency to attribute consequences to – or expect consequences as the result of – either a universal force that restores moral balance or a universal connection between the nature of actions and their results. This belief generally implies the existence of cosmic justice, destiny, divine providence, desert, stability, order, or karma. It is often associated with a variety of fundamental fallacies, especially in regard to rationalizing suffering on the grounds that the sufferers \"deserve\" it. This is called victim blaming.",
+    "This fallacy popularly appears in the English language in various figures of speech that imply guaranteed punishment for wrongdoing, such as: \"you got what was coming to you\", \"what goes around comes around\", \"chickens come home to roost\", \"everything happens for a reason\", \"you reap what you sow\", and \"you brought this on yourself.\" This hypothesis has been widely studied by social psychologists since Melvin J. Lerner conducted seminal work on the belief in a just world in the early 1960s."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 1,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Cancer",
+   "wiki": "Cancer",
+   "oneline": "Cancer is a group of diseases involving uncontrolled cell growth typically resulting in tumors with the potential to invade or spread to other parts of the body.",
+   "desc": "Group of diseases involving cell growth",
+   "p": [
+    "Cancer is a group of diseases involving uncontrolled cell growth typically resulting in tumors with the potential to invade or spread to other parts of the body. These malignant tumors contrast with benign tumors, which do not spread. Over 100 types of cancers affect multicellular organisms, including humans.",
+    "About 33% of deaths from cancer are caused by tobacco and alcohol, obesity, lack of fruit and vegetables in the diet and lack of exercise. Other factors include certain infections, exposure to ionizing radiation, and environmental pollutants. Infection with specific viruses, bacteria, and parasites causes approximately 16–18% of cancers worldwide. These infectious agents include Helicobacter pylori, hepatitis B, hepatitis C, and HPV. Human immunodeficiency virus (HIV) does not directly cause cancer, but it causes immune deficiency that can increase the risk of cancer from other infections, sometimes up to several thousandfold. Vaccination against the hepatitis B virus and the human papillomavirus have been shown to nearly eliminate the risk of cancers caused by these viruses.",
+    "These environmental factors act, at least partly, by changing the genes of a cell. Typically, many genetic changes are required before cancer develops. Approximately 5–10% of cancers are due to inherited genetic defects. Cancer can be detected by certain signs and symptoms or screening tests."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 505,
+   "of": 796,
+   "why": "Linked from Wikipedia's article on Ivanka Trump, behind the story “Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner”."
+  },
+  "ideas": {
+   "concept": "Indigenous peoples",
+   "wiki": "Indigenous peoples",
+   "oneline": "Indigenous peoples are characterized by self-identification, cultural difference from other groups in a state, a special relationship with their traditional territory, and an experience of subjugation and discrimination under a dominant cultural model, although there is no generally accepted definition of the concept.",
+   "desc": "",
+   "p": [
+    "Indigenous peoples are characterized by self-identification, cultural difference from other groups in a state, a special relationship with their traditional territory, and an experience of subjugation and discrimination under a dominant cultural model, although there is no generally accepted definition of the concept.",
+    "Estimates of the population of Indigenous peoples range from 250 million to 600 million. There are some 5,000 distinct Indigenous peoples spread across every inhabited climate zone and inhabited continent of the world. Most Indigenous peoples are in a minority in the state or traditional territory they inhabit and have experienced domination by other groups, especially non-Indigenous peoples. Although many Indigenous peoples have experienced colonization by settlers from European nations, Indigenous identity is not determined by Western colonization.",
+    "The rights of Indigenous peoples are outlined in national legislation, treaties and international law. The 1989 International Labour Organization (ILO) Convention on Indigenous and Tribal Peoples protects Indigenous peoples from discrimination and specifies their rights to development, customary laws, lands, territories and resources, employment, education and health."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 459,
+   "of": 795,
+   "why": "Linked from Wikipedia's article on Raoni Metuktire, behind the story “Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94”."
+  }
+ },
+ "words": [
+  {
+   "w": "evening",
+   "pos": "noun",
+   "ipa": "/ˈiv.nɪŋ/",
+   "origin": "Germanic",
+   "sense": "The time of day between afternoon and night.",
+   "ety": "From Middle English evenynge, evenyng, from Old English ǣfnung, from ǣfnian (“to become evening”), from ǣfen (“eve”) (from Proto-West Germanic *ābanþ, from Proto-Germanic *ēbanþs), corresponding to even + -ing.",
+   "story": "Speaking of world leaders, Trump says there are ‘a few’ he doesn’t like at G20 dinner",
+   "etymon": "https://updownupdown.github.io/etymon/#word/evening"
+  },
+  {
+   "w": "government",
+   "pos": "noun",
+   "ipa": "/ˈɡʌv.ɚ(n).mənt/",
+   "origin": "French",
+   "sense": "The body with the power to make and/or enforce laws to control a country, land area, people or organization.",
+   "ety": "From Middle English governement, from Old French governement (modern French gouvernement), from governer (see govern) + -ment. Morphologically govern + -ment. Displaced native Old English gerec, leodweard, ræden, rǣding and ealdordōm.",
+   "story": "Netanyahu mobilises supporters against Israel’s new Eisenkot government",
+   "etymon": "https://updownupdown.github.io/etymon/#word/government"
+  },
+  {
+   "w": "headquarters",
+   "pos": "noun",
+   "ipa": "/ˈhɛdˌk(w)ɔɹ.tɚz/",
+   "origin": "French",
+   "sense": "The military installation from which troops are commanded and orders are issued; the military unit consisting of a commander and his support staff.",
+   "ety": "From head + quarters.",
+   "story": "Warren Buffett’s will leaves money for all long-time employees at Omaha headquarters",
+   "etymon": "https://updownupdown.github.io/etymon/#word/headquarters"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Nvidia",
+   "w": "Nvidia"
+  },
+  {
+   "t": "Paul Wong",
+   "w": "Paul Wong (artist)"
+  },
+  {
+   "t": "Karan Johar",
+   "w": "Karan Johar"
+  },
+  {
+   "t": "Porter Airlines",
+   "w": "Porter Airlines"
+  }
+ ]
+}
