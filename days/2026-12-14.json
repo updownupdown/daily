@@ -1,413 +1,258 @@
 {
+ "v": 2,
  "date": "2026-12-14",
- "refreshed": "Refreshed Monday, December 14, 2026, 5:20 AM Toronto time.",
+ "refreshed": "Rebuilt from this day's 7 stories, with Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
  "stories": [
   {
-   "kind": "Canada",
-   "top": true,
+   "id": "s1",
    "title": "Canada and India finish talks on a trade deal covering 95% of their trade",
-   "why": "Narendra Modi's visit to Ottawa ended on Saturday with the two countries concluding a Comprehensive Economic Partnership Agreement, negotiated in under a year. Once in force it would cut or remove tariffs and other barriers on over 95% of trade, and Ottawa expects two-way trade to more than double to $70 billion by 2030. It is the clearest sign yet that ties broken in 2023 are being rebuilt, and part of Canada's push to rely less on the US. Signing is planned for 2027, with Canada's dairy and poultry supply management left out.",
-   "src": "Prime Minister's Office, Dec 12",
-   "url": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
+   "sec": "canada",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Prime Minister's Office",
+     "u": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security",
+     "h": "Canada and India finish talks on a trade deal covering 95% of their trade",
+     "l": "Narendra Modi's visit to Ottawa ended on Saturday with the two countries concluding a Comprehensive Economic Partnership Agreement, negotiated in under a year."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "World",
+   "id": "s2",
    "title": "Blasts at a Serbian explosives plant kill 13 and injure more than 1,700",
-   "why": "Explosions tore through the Prva Iskra plant in Barič, about 29 km from Belgrade, early Saturday, destroying most homes nearby and forcing about 6,000 people out. The plant makes TNT and other high explosives, and Serbia's defence minister says sabotage can't be ruled out; organized crime prosecutors are leading the inquiry. Serbia's arms factories supply buyers worldwide, including, indirectly, Ukraine, so the cause matters well beyond the town.",
-   "src": "Associated Press, Dec 13",
-   "url": "https://www.clickondetroit.com/news/world/2026/12/13/serbias-top-security-officials-meet-after-blasts-shatter-explosives-factory/"
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Associated Press",
+     "u": "https://www.clickondetroit.com/news/world/2026/12/13/serbias-top-security-officials-meet-after-blasts-shatter-explosives-factory/",
+     "h": "Blasts at a Serbian explosives plant kill 13 and injure more than 1,700",
+     "l": "Explosions tore through the Prva Iskra plant in Barič, about 29 km from Belgrade, early Saturday, destroying most homes nearby and forcing about 6,000 people out."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "World",
+   "id": "s3",
    "title": "The G20 meets today at Trump's Doral resort, with no joint declaration expected",
-   "why": "Leaders including Xi Jinping and Mark Carney gather near Miami for a summit the US has narrowed to three themes: cutting regulation, energy supply chains and AI. South Africa, a founding member, wasn't invited, and the host may issue a chair's statement (a summary that needs no one's agreement) instead of a joint declaration, which would be a first at leaders' level. The White House says Trump and Xi will dine on Tuesday, the meeting most of the world will watch.",
-   "src": "Chicago Council on Global Affairs, Dec 2",
-   "url": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit"
-  },
-  {
-   "kind": "AI and being human",
-   "title": "Britain publishes draft AI safety practices to bring to the G20",
-   "why": "The UK's AI Security Institute released first versions of three voluntary documents for companies building the most advanced AI, written with Anthropic, Google DeepMind, Meta and OpenAI. They rest on three ideas: being able to tell when AI goes wrong and step in, being open about how fast it is improving, and checking and recording risks. They create no legal duties, but Britain wants them to seed a 'Manchester Compact' on AI when it holds the G20 presidency next year.",
-   "src": "GOV.UK, Dec 10",
-   "url": "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
-  },
-  {
-   "kind": "Mind and society",
-   "title": "Two weeks without ChatGPT made people slightly less lonely, an experiment finds",
-   "why": "A Stanford-led team paid 625 regular ChatGPT users either to stop using AI assistants for two weeks or for one day. The two-week group grew a little less lonely and saw about one extra person in person every two days, and the loneliness gap lasted two weeks after they went back. The effects are small and the paper isn't peer reviewed yet, but it is one of the first experiments, rather than surveys, on what chatbots do to social life.",
-   "src": "PsyPost, Dec 4",
-   "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/"
-  },
-  {
-   "kind": "Science and space",
-   "title": "China's Tianwen-2 grabs a sample from Earth's small travelling companion",
-   "why": "On December 5 the probe touched down on Kamoʻoalewa, a rock about 20 metres long, and lifted off with material, making China the third country to sample an asteroid after Japan and the US. Kamoʻoalewa is a quasi-satellite: it circles the Sun, not Earth, but in a path that keeps it near us. Some scientists think it may be a chip knocked off our own Moon, and the sample, due home by the end of 2027, could settle that.",
-   "src": "The Planetary Society, Dec 8",
-   "url": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa"
-  },
-  {
-   "kind": "Science and space",
-   "title": "NASA ends Mars Odyssey after 25 years at the red planet",
-   "why": "Running low on fuel, the 2001 Mars Odyssey orbiter got its final commands on December 7. It was the longest-working spacecraft ever at another planet, made the first global map of Mars's chemical elements and minerals, and helped show there is ice under the surface, which shapes where people might one day land. For years it also relayed data from the rovers to Earth.",
-   "src": "The Planetary Society, Dec 11",
-   "url": "https://planetary.org/the-downlink/a-huge-week-for-space"
-  }
- ],
- "deep": {
-  "kind": "Today's deep dive · Canada",
-  "title": "Close again: Canada and India in a longer story",
-  "lede": "On Saturday, three years after Ottawa accused India's government of a role in killing a Canadian citizen in Surrey, BC, the two countries finished a trade deal and signed a set of security agreements. Fast reversals like this one are not new between them. Their history runs in cycles of closeness and rupture, and the forces behind this reset, US pressure on Canadian trade and India's rise, are older than either government.",
-  "timeline": [
-   {
-    "y": "1914",
-    "t": "The Komagata Maru, carrying 376 passengers from Punjab, most of them Sikhs, is held in Vancouver harbour for two months and turned away under rules designed to keep Indians out.",
-    "s": "Canada apologized formally in Parliament in 2016."
-   },
-   {
-    "y": "1947",
-    "t": "India becomes independent, and the two countries set up diplomatic relations.",
-    "s": "The 80th anniversary falls in 2027."
-   },
-   {
-    "y": "1956",
-    "t": "Canada agrees to give India the CIRUS research reactor under the Colombo Plan, a Commonwealth aid program.",
-    "s": ""
-   },
-   {
-    "y": "1974",
-    "t": "India's first nuclear test, Smiling Buddha, uses plutonium from CIRUS. Canada ends nuclear cooperation.",
-    "s": "A chill that lasted decades."
-   },
-   {
-    "y": "1985",
-    "t": "A bomb on Air India Flight 182, from Montreal toward Delhi, kills 329 people, most of them Canadians.",
-    "s": "Planned by Canada-based Sikh extremists; still the deadliest terrorist attack in Canadian history."
-   },
-   {
-    "y": "2010",
-    "t": "A new nuclear cooperation agreement is signed, and talks on a trade deal begin.",
-    "s": "They dragged on for over a decade."
-   },
-   {
-    "y": "2023",
-    "t": "Hardeep Singh Nijjar is shot in Surrey in June; in September Justin Trudeau tells Parliament of credible allegations linking Indian agents to it. India denies it, and trade talks stop.",
-    "s": ""
-   },
-   {
-    "y": "2024",
-    "t": "Each country expels six of the other's diplomats, including the heads of mission.",
-    "s": ""
-   },
-   {
-    "y": "2025",
-    "t": "Mark Carney invites Modi to the G7 in Kananaskis; by November the leaders agree to start trade talks again.",
-    "s": ""
-   },
-   {
-    "y": "2026",
-    "t": "A uranium supply deal in March; in December, Modi's first bilateral visit since 2015 and a concluded trade deal.",
-    "s": "Signing is planned for 2027.",
-    "now": true
-   }
-  ],
-  "sections": [
-   {
-    "h": "The Third Option, again",
-    "p": [
-     "In 1972 Canada's foreign minister, Mitchell Sharp, set out three choices for living next to the United States: carry on, integrate further, or take a 'Third Option' and build ties with other economies to lessen the dependence. Ottawa chose the third. Over the next decades it signed agreements with Europe and Japan, but the US share of Canadian trade stayed high, and in 1988 Canada went the other way with free trade with the US.",
-     "The lesson most historians draw is that governments can open doors but businesses decide whether to walk through them, and proximity is hard to beat. Today's version has a stronger push behind it: US tariffs and a review of the North American trade agreement. A trade deal with a market of about 1.5 billion people is the biggest Third Option step since the 2017 deal with the European Union. (This section draws on general history, not the linked sources.)"
-    ]
-   },
-   {
-    "h": "How rivals make up: interests first, grievances in a box",
-    "p": [
-     "Diplomats have a habit for repairing a broken relationship: put the hardest dispute in its own compartment and build cooperation around it. Nixon's opening to China in 1972 worked this way, setting Taiwan aside in carefully vague language while trade and contacts grew. The Canada-India reset uses the same method. The Nijjar case, in which Canadian police charged four Indian nationals in 2024, has not been resolved in public, but the deal arrives with a Joint Security Task Force on organized crime and an agreement to share classified information.",
-     "The psychology behind this is well studied. People in conflict tend to see each other through the grievance; small, repeated, practical cooperation lets trust rebuild before the big questions are settled. The risk is that the boxed-off issue returns, and the Sikh community in Canada, the largest outside India, will be watching whether security cooperation is used to address their safety or to police their politics."
-    ]
-   },
-   {
-    "h": "Diasporas make foreign policy domestic",
-    "p": [
-     "About 1.8 million people in Canada reported Indian origins in the 2021 census, and about 770,000 people reported being Sikh. That makes India less a foreign question for Canada than a domestic one, as it was in 1914 and 1985. Diaspora ties help: they supply students, workers, family visits and business links. They also mean that disputes in Punjab or New Delhi play out in Surrey and Brampton.",
-     "The pattern is common. Large communities with ties to a homeland draw that homeland's politics, its conflicts and sometimes its intelligence services into the host country. Countries with big diasporas, such as Canada, Britain and Australia, keep finding that trade, immigration and security policy toward the homeland can't be kept apart."
-    ]
-   }
-  ],
-  "watch": [
-   "Whether the deal is signed in 2027 as planned, and what Parliament debates when it is.",
-   "How Canada's supply management for dairy and poultry and India's protected farm sectors are handled in the final text.",
-   "Whether the Nijjar prosecution moves forward, and how Ottawa speaks about it now.",
-   "Whether trade actually shifts, or the old Third Option pattern repeats."
-  ],
-  "read": "The deal is a door, not a destination. The useful question is not whether Canada and India are friends again, but whether the new agreements give both governments a way to handle the next dispute without tearing everything up.",
-  "sources": [
-   {
-    "n": "Prime Minister's Office, Dec 12",
-    "u": "https://www.pm.gc.ca/en/news/news-releases/2026/12/12/prime-minister-carney-deepens-partnership-india-across-trade-security"
-   },
-   {
-    "n": "Joint statement on concluding the CEPA, Dec 12",
-    "u": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/india-inde/cepa-apeg/2026-12-12-joint-statement.aspx?lang=eng"
-   },
-   {
-    "n": "NBC News on the March reset",
-    "u": "https://www.nbcnews.com/world/asia/india-canada-agree-boost-economic-partnership-move-reset-ties-rcna261269"
-   }
-  ],
-  "note": "The timeline before 2023, the Third Option, the Nixon comparison and the census figures come from general history and scholarship, not the linked sources."
- },
- "learn": {
-  "mind": {
-   "concept": "The displacement hypothesis",
-   "story": "the ChatGPT break experiment",
-   "oneline": "A new medium affects us partly through what it pushes out: time spent with it is time not spent with people, sleep or other things. Every new technology since radio has been tested against this idea.",
-   "sections": [
-    {
-     "h": "An old question in new form",
-     "p": [
-      "When television spread in the 1950s, researchers asked what it replaced. Studies found it took time from radio, film and some reading, and later from visiting and clubs. In 2000 the political scientist Robert Putnam argued in Bowling Alone that TV was a major reason Americans had pulled back from community life."
-     ]
-    },
-    {
-     "h": "The internet paradox",
-     "p": [
-      "In 1998 a Carnegie Mellon team led by Robert Kraut gave families their first home internet and found more use went with slightly more loneliness. They called it the internet paradox: a social technology that made people less social. A follow-up a few years later found the effect had faded, which became a lesson in itself: early effects of a new medium often change as people learn to use it."
-     ]
-    },
-    {
-     "h": "Displacement or something else",
-     "p": [
-      "Displacement is only one route. A medium can also stimulate contact (arranging to meet), or work through what it feels like, as with parasocial ties, the one-sided closeness people feel toward a TV host or a chatbot that always answers. The Stanford experiment points to displacement: people who stopped saw a few more people in person. But the effect was small, and the authors note it needs more time and other groups to test."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Displacement",
-     "d": "time or attention moved from one activity to another."
-    },
-    {
-     "t": "Parasocial relationship",
-     "d": "a one-sided bond with a figure who doesn't know you, or a machine that can't."
-    },
-    {
-     "t": "Deactivation study",
-     "d": "an experiment that pays people to stop using something, so its effect can be measured fairly."
-    }
-   ],
-   "think": "What did your last new app or habit quietly replace?",
+   "sec": "world",
+   "score": 0,
    "sources": [
     {
-     "n": "PsyPost on the Stanford-led study",
-     "u": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/"
+     "n": "Chicago Council on Global Affairs",
+     "u": "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit",
+     "h": "The G20 meets today at Trump's Doral resort, with no joint declaration expected",
+     "l": "Leaders including Xi Jinping and Mark Carney gather near Miami for a summit the US has narrowed to three themes: cutting regulation, energy supply chains and AI."
     }
    ],
-   "note": "The history of TV and internet studies comes from general scholarship, not the linked source."
-  },
-  "tech": {
-   "concept": "Deflagration and detonation",
-   "story": "the Serbian explosives plant",
-   "oneline": "Things that burn fast and things that explode differ in one key way: whether the reaction moves slower or faster than sound through the material. That speed decides how much damage it does.",
-   "factsTitle": "Speeds compared",
-   "facts": [
+   "count": 1,
+   "bg": [
     {
-     "k": "Deflagration",
-     "v": "a flame front moving below the speed of sound, often around a metre per second"
-    },
-    {
-     "k": "Detonation",
-     "v": "a shock wave moving faster than sound, in kilometres per second"
-    },
-    {
-     "k": "TNT",
-     "v": "detonates at about 6,900 m/s"
-    },
-    {
-     "k": "ANFO (fertilizer and fuel oil)",
-     "v": "about 4,900 m/s"
-    }
-   ],
-   "sections": [
-    {
-     "h": "Burning that spreads",
-     "p": [
-      "In a deflagration, heat from burning material warms the material next to it until it catches. Gunpowder in a cartridge works this way: the gas pushes a bullet out rather than shattering the gun. Explosives built to work like this are called low explosives."
-     ]
-    },
-    {
-     "h": "A shock wave that sets off the next layer",
-     "p": [
-      "In a detonation, a shock wave crushes and heats the material so fast that it reacts almost at once, and that reaction drives the shock on. The pressure jump is huge and almost instant, which is why high explosives such as TNT shatter things rather than push them."
-     ]
-    },
-    {
-     "h": "Why plants are dangerous places",
-     "p": [
-      "A fire can turn into a detonation, a jump engineers call deflagration-to-detonation transition, especially when the material is confined. That is why explosives factories spread their work across separate buildings with earth banks between them, so one event doesn't set off the next. A chain of blasts, as at Barič, suggests that separation failed, which is part of what investigators will examine."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "High explosive",
-     "d": "one designed to detonate, such as TNT."
-    },
-    {
-     "t": "Low explosive",
-     "d": "one designed to deflagrate, such as gunpowder."
-    },
-    {
-     "t": "Detonation velocity",
-     "d": "how fast the shock wave moves through an explosive."
-    }
-   ],
-   "further": {
-    "n": "Wikipedia: Deflagration",
-    "u": "https://en.wikipedia.org/wiki/Deflagration"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia: Table of explosive detonation velocities",
-     "u": "https://en.wikipedia.org/wiki/Table_of_explosive_detonation_velocities"
-    },
-    {
-     "n": "Wikipedia: Deflagration",
-     "u": "https://en.wikipedia.org/wiki/Deflagration"
-    }
-   ],
-   "note": "Plant safety layout is described from general engineering practice; the cause of the Barič blasts is not yet known."
-  },
-  "ideas": {
-   "concept": "Realpolitik",
-   "story": "the Canada-India reset",
-   "oneline": "Politics based on power and interests rather than ideals. The word was coined in 1853 by the German writer Ludwig von Rochau.",
-   "sections": [
-    {
-     "h": "Where it came from",
-     "p": [
-      "Rochau was a liberal who had watched the revolutions of 1848 fail. In his Principles of Realpolitik he argued that power, not right, governs relations between states, the way gravity governs physics, and that liberals were wrong to think showing that something was unjust would make it go away. His image: to bring down the walls of Jericho, a pickaxe is more useful than the mightiest trumpet."
-     ]
-    },
-    {
-     "h": "How it was used",
-     "p": [
-      "The word came to be tied to Otto von Bismarck, who unified Germany through calculated wars and alliances. In the 20th century it became linked with Henry Kissinger, though he said he never used the term. It is now often used as an insult, for deals with unpleasant governments, such as Western support for dictators in the Cold War."
-     ]
-    },
-    {
-     "h": "Not quite the opposite of values",
-     "p": [
-      "The historian John Bew argues that Rochau didn't reject ideals; he wanted liberals to pursue them with a clear view of power. That is closer to what most governments actually do. The Canada-India deal can be read either way: as interests winning over an unresolved killing, or as a way to protect Canadians better by working with India's government rather than without it."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Idealism",
-     "d": "in foreign policy, the view that values and law should guide relations between states."
-    },
-    {
-     "t": "Realism",
-     "d": "the view that states act mainly to protect their power and security."
-    }
-   ],
-   "think": "When is setting a grievance aside wise, and when is it giving up?",
-   "further": {
-    "n": "Wikipedia: Realpolitik",
-    "u": "https://en.wikipedia.org/wiki/Realpolitik"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia: Realpolitik",
-     "u": "https://en.wikipedia.org/wiki/Realpolitik"
+     "t": "G20",
+     "d": "Intergovernmental forum",
+     "x": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.\nThe 19 member states of the G20 account for around…"
     }
    ]
+  },
+  {
+   "id": "s4",
+   "title": "Britain publishes draft AI safety practices to bring to the G20",
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "GOV.UK",
+     "u": "https://gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+     "h": "Britain publishes draft AI safety practices to bring to the G20",
+     "l": "The UK's AI Security Institute released first versions of three voluntary documents for companies building the most advanced AI, written with Anthropic, Google DeepMind, Meta and OpenAI."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "G20",
+     "d": "Intergovernmental forum",
+     "x": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.\nThe 19 member states of the G20 account for around…"
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Two weeks without ChatGPT made people slightly less lonely, an experiment finds",
+   "sec": "science",
+   "score": 0,
+   "sources": [
+    {
+     "n": "PsyPost",
+     "u": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
+     "h": "Two weeks without ChatGPT made people slightly less lonely, an experiment finds",
+     "l": "A Stanford-led team paid 625 regular ChatGPT users either to stop using AI assistants for two weeks or for one day."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "ChatGPT",
+     "d": "Generative AI chatbot by OpenAI",
+     "x": "ChatGPT is a generative artificial intelligence (AI) chatbot developed by OpenAI. Released on November 30, 2022, it uses large language models – specifically generative pre-trained transformers (GPTs) – to generate text in response to user prompts."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "China's Tianwen-2 grabs a sample from Earth's small travelling companion",
+   "sec": "science",
+   "score": 0,
+   "sources": [
+    {
+     "n": "The Planetary Society",
+     "u": "https://www.planetary.org/articles/tianwen-2-has-collected-asteroid-samples-from-kamooalewa",
+     "h": "China's Tianwen-2 grabs a sample from Earth's small travelling companion",
+     "l": "On December 5 the probe touched down on Kamoʻoalewa, a rock about 20 metres long, and lifted off with material, making China the third country to sample an asteroid after Japan and the US."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Tianwen-2",
+     "d": "Chinese asteroid and comet exploration mission",
+     "x": "Tianwen-2 (Chinese: 天问二号) is a Chinese asteroid sample return and comet exploration mission that launched on 28 May 2025. It is the second mission of the Planetary Exploration of China program of the China National Space Agency (CNSA), and the only planned mission to focus on small Solar System bodies. The probe departed Xichang Satellite Launch Center on a Long March 3B rocket."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "NASA ends Mars Odyssey after 25 years at the red planet",
+   "sec": "science",
+   "score": 0,
+   "sources": [
+    {
+     "n": "The Planetary Society",
+     "u": "https://planetary.org/the-downlink/a-huge-week-for-space",
+     "h": "NASA ends Mars Odyssey after 25 years at the red planet",
+     "l": "Running low on fuel, the 2001 Mars Odyssey orbiter got its final commands on December 7."
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2025",
+   "t": "Filmmakers Rob Reiner and Michele Singer Reiner are stabbed to death in their Brentwood, Los Angeles residence.",
+   "w": "Rob Reiner"
+  },
+  {
+   "y": "2012",
+   "t": "A 20-year-old gunman shot twenty children and six adult staff members in a mass shooting at Sandy Hook Elementary School in Newtown, Connecticut.",
+   "w": "Sandy Hook Elementary School shooting"
+  },
+  {
+   "y": "2008",
+   "t": "Iraq War: Shoes were tossed at U.S. president George W. Bush during his joint press conference with Iraqi prime minister Nouri al-Maliki in Baghdad.",
+   "w": "Iraq War"
+  },
+  {
+   "y": "1999",
+   "t": "Torrential rains caused flash floods in the Venezuelan state of Vargas, resulting in tens of thousands of deaths, the destruction of thousands of homes, and the complete collapse of the state's infrastructure.",
+   "w": "Vargas tragedy"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Belief bias",
+   "wiki": "Belief bias",
+   "oneline": "Belief bias is the tendency to judge the strength of arguments based on the plausibility of their conclusion rather than how strongly they justify that conclusion.",
+   "desc": "Judging arguments by the plausibility of their conclusion",
+   "p": [
+    "Belief bias is the tendency to judge the strength of arguments based on the plausibility of their conclusion rather than how strongly they justify that conclusion. A person is more likely to accept an argument that supports a conclusion that aligns with their values, beliefs and prior knowledge, while rejecting counter arguments to the conclusion.  Belief bias is an extremely common and therefore significant form of error; we can easily be blinded by our beliefs and reach the wrong conclusion. Belief bias has been found to influence various reasoning tasks, including conditional reasoning, relation reasoning and transitive reasoning."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 334,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Sustainable development",
+   "wiki": "Sustainable development",
+   "oneline": "Sustainable development is an approach to growth and human development that aims to meet the needs of the present without compromising the ability of future generations to meet their own needs.",
+   "desc": "Mode of human development",
+   "p": [
+    "Sustainable development is an approach to growth and human development that aims to meet the needs of the present without compromising the ability of future generations to meet their own needs. The aim is to have a society where living conditions and resources meet human needs without undermining planetary integrity. Sustainable development aims to balance the needs of the economy, environment, and society (Triple Bottom Line). Equitable health access is a pillar of social sustainability. The Brundtland Commission Report, published in 1987, helped to make the concept of sustainable development better known.",
+    "Sustainable development overlaps with the idea of sustainability which is a normative concept. UNESCO formulated a distinction between the two concepts as follows: \"Sustainability is often thought of as a long-term goal (i.e. a more sustainable world), while sustainable development refers to the many processes and pathways to achieve it.\"",
+    "The Rio Process that began at the 1992 Earth Summit in Rio de Janeiro has placed the concept of sustainable development on the international agenda. Sustainable development is the foundational concept of the Sustainable Development Goals (SDGs). These global goals for the year 2030 were adopted in 2015 by the United Nations General Assembly (UNGA). They address the global challenges, including poverty, climate change, biodiversity loss, and peace."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 788,
+   "of": 796,
+   "why": "Linked from Wikipedia's article on G20, behind the story “The G20 meets today at Trump's Doral resort, with no joint declaration expected”."
+  },
+  "ideas": {
+   "concept": "Logical positivism",
+   "wiki": "Logical positivism",
+   "oneline": "Logical positivism (also known as logical empiricism or neo-positivism) was a philosophical movement rooted in the empiricist tradition, seeking to formulate a scientific philosophy in which philosophical discourse proves as authoritative and meaningful as empirical science.",
+   "desc": "Movement in Western philosophy",
+   "p": [
+    "Logical positivism (also known as logical empiricism or neo-positivism) was a philosophical movement rooted in the empiricist tradition, seeking to formulate a scientific philosophy in which philosophical discourse proves as authoritative and meaningful as empirical science.",
+    "A central thesis endorsed by some logical positivists (e.g. Moritz Schlick) and rejected by others (e.g. Rudolf Carnap and Otto Neurath) was the verification principle, also known as the \"verifiability criterion of meaning\", according to which a statement is cognitively meaningful only if it can be verified through empirical observation or if it is a tautology (true by virtue of its own meaning or its own logical form). The verifiability criterion thus rejected statements of metaphysics, theology, ethics and aesthetics as cognitively meaningless in terms of truth value or factual content. Despite its ambition to overhaul philosophy by mimicking the structure and process of empirical science, logical positivism became erroneously stereotyped as an agenda to regulate the scientific process and to place strict standards on it.",
+    "The movement emerged in the late 1920s among philosophers, scientists and mathematicians congregated within the Vienna Circle and the Berlin Circle and flourished in several European centres through the 1930s."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 795,
+   "of": 795
   }
  },
  "words": [
   {
-   "w": "rapprochement",
-   "pos": "noun",
-   "story": "Canada and India",
-   "sense": "A return to friendly relations between countries or groups that had fallen out.",
-   "ety": "Borrowed from French in English by 1809. French rapprochement meant 'reunion, reconciliation', literally 'a bringing near', from rapprocher, 'bring near', from re- ('again') and approcher, the source of English approach. English writers usually set it in italics as a foreign word until the 1880s.",
-   "hist": "It became a diplomatic favourite for thaws between rivals, such as the Anglo-French rapprochement before 1904's Entente Cordiale and the US-China rapprochement of the early 1970s."
+   "w": "injure",
+   "pos": "verb",
+   "ipa": "/ˈɪn.dʒɚ/",
+   "origin": "Latin",
+   "sense": "To wound or cause physical harm to a living creature.",
+   "ety": "A back-formation from injury, from Middle English injurie, from Anglo-Norman injurie, from Latin iniūria (“injustice; wrong; offense”), from in- (“not”) + iūs, iūris (“right, law”).",
+   "story": "Blasts at a Serbian explosives plant kill 13 and injure more than 1,700",
+   "etymon": "https://updownupdown.github.io/etymon/#word/injure"
   },
   {
-   "w": "sabotage",
-   "pos": "noun",
-   "story": "the Serbian explosives plant",
-   "sense": "Deliberate damage to equipment or work, to disrupt an employer, an enemy or a project.",
-   "ety": "From French, first recorded in English in 1907, from saboter, 'to bungle', perhaps first 'to walk noisily', from sabot, a wooden shoe. The popular story that striking workers threw clogs into machines isn't supported by the word's history; in French it also meant doing a job badly, such as playing music clumsily.",
-   "hist": "It first meant workers damaging an employer's property in labour disputes. The military sense, covert damage to an enemy, dates from the First World War."
+   "w": "lonely",
+   "pos": "adjective",
+   "ipa": "/ˈloʊnli/",
+   "origin": "Other",
+   "sense": "Unhappy due to feeling isolated from contact with other people.",
+   "ety": "From lone + -ly, or from an apheretic shortening of alonely. See lone.",
+   "story": "Two weeks without ChatGPT made people slightly less lonely, an experiment finds",
+   "etymon": "https://updownupdown.github.io/etymon/#word/lonely"
   },
   {
-   "w": "summit",
+   "w": "asteroid",
    "pos": "noun",
-   "story": "the G20 at Doral",
-   "sense": "A meeting of heads of government; first, the top of a mountain.",
-   "ety": "Around 1400 from Old French somete, 'top', a diminutive of som, from Latin summum, 'highest'. The diplomatic sense comes from Winston Churchill, who called in 1950 for 'a parley at the summit'; 'summit meeting' was in use by 1955 and plain 'summit' by 1959.",
-   "hist": "Churchill wanted Western and Soviet leaders to meet directly rather than through officials. The first Cold War summit came at Geneva in 1955."
+   "ipa": "/ˈæst(ə)ɹɔɪd/",
+   "origin": "Greek",
+   "sense": "A naturally occurring solid object, which is smaller than a planet and a dwarf planet, larger than a meteoroid and not a comet, that orbits a star and often has an irregular shape.",
+   "ety": "]Introduced by German–British astronomer William Herschel in 1802 upon the suggestion of classical scholar Charles Burney Jr. (1757–1817), the son of music historian Charles Burney, a friend of Herschel's. Probably coined as a learned borrowing from Ancient Greek ἀστεροειδής (asteroeidḗs, “starlike”), from ἀστήρ (astḗr, “celestial body”) + -ειδής (-eidḗs, adjective-forming suffix). By surface analysis, aster + -oid.",
+   "story": "China's Tianwen-2 grabs a sample from Earth's small travelling companion",
+   "etymon": "https://updownupdown.github.io/etymon/#word/asteroid"
   }
  ],
- "weather": {
-  "place": "Kitchener, Ontario",
-  "title": "A day with almost no daily cycle",
-  "basis": "Rain all day, 10 to 15 mm, with the temperature steady near 3° instead of rising and falling.",
-  "text": [
-   "Most days warm after sunrise and cool after dark; the gap is called the diurnal range. Today it nearly disappears. Thick rain cloud blocks most sunlight, and the same cloud holds heat in at night, so there is little to drive the temperature up or down. Falling rain adds to it: some evaporates on the way down, cooling the air toward its dew point, which was 2° at 4 AM.",
-   "The rain comes from a low pressure system passing nearby. As it moves on, the wind turns northeast this afternoon and then northwest tonight, drawing in colder air. Rain mixes with snow overnight, with another 10 to 20 mm.",
-   "Then winter returns: flurries or snow squalls Wednesday with a high of −2°, close to the normal high of −1°."
-  ],
-  "source": {
-   "n": "Environment Canada, Waterloo forecast",
-   "u": "https://weather.gc.ca/en/location/index.html?coords=43.46%2C-80.6"
-  }
- },
  "wiki": [
   {
-   "t": "Komagata Maru",
-   "w": "Komagata Maru incident"
+   "t": "G20",
+   "w": "G20"
   },
   {
-   "t": "CIRUS",
-   "w": "CIRUS reactor"
+   "t": "ChatGPT",
+   "w": "ChatGPT"
   },
   {
-   "t": "Colombo Plan",
-   "w": "Colombo Plan"
-  },
-  {
-   "t": "Smiling Buddha",
-   "w": "Smiling Buddha"
-  },
-  {
-   "t": "Air India Flight 182",
-   "w": "Air India Flight 182"
-  },
-  {
-   "t": "supply management",
-   "w": "Supply management (Canada)"
-  },
-  {
-   "t": "quasi-satellite",
-   "w": "Quasi-satellite"
-  },
-  {
-   "t": "Kamoʻoalewa",
-   "w": "469219 Kamoʻoalewa"
-  },
-  {
-   "t": "parasocial",
-   "w": "Parasocial interaction"
-  },
-  {
-   "t": "deflagration-to-detonation transition",
-   "w": "Deflagration to detonation transition"
-  },
-  {
-   "t": "Realpolitik",
-   "w": "Realpolitik"
+   "t": "Tianwen-2",
+   "w": "Tianwen-2"
   }
  ]
 }

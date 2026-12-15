@@ -1,363 +1,267 @@
 {
+ "v": 2,
  "date": "2026-12-11",
- "refreshed": "Backfilled Sunday, December 13, 2026, from news reported on Friday, December 11, so the archive has a full week.",
+ "refreshed": "Rebuilt from this day's 6 stories, with Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
  "stories": [
   {
-   "kind": "World",
-   "top": true,
+   "id": "s1",
    "title": "Israel swears in Gadi Eisenkot's government, ending the Netanyahu era for now",
-   "why": "The new coalition, Israel's 38th government, took office on December 10, with Yair Lapid as foreign minister and Avigdor Liberman at defence. Netanyahu called the election stolen, while the UK, Germany and the EU welcomed the new government. How the handover goes is a test of Israeli democracy after years of division.",
-   "src": "Times of Israel liveblog, Dec 11",
-   "url": "https://www.timesofisrael.com/liveblog-december-11-2026/"
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Times of Israel liveblog",
+     "u": "https://www.timesofisrael.com/liveblog-december-11-2026/",
+     "h": "Israel swears in Gadi Eisenkot's government, ending the Netanyahu era for now",
+     "l": "The new coalition, Israel's 38th government, took office on December 10, with Yair Lapid as foreign minister and Avigdor Liberman at defence."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Gadi Eisenkot",
+     "d": "Prime Minister of Israel since 2026",
+     "x": "Gad \"Gadi\" Eisenkot, (Hebrew: גָּדִ אַיזֶנקוֹט Gad Ayznkot, Standard Moroccan Tamazight: ⴳⴰⴷ ⴰⵣⵏⴽⵓⴹ Gad Aznkuḍ, Moroccan Arabic: ݣاد أزنكوض Gād ʾAznkūḍ; born 19 May 1960) is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics."
+    },
+    {
+     "t": "Benjamin Netanyahu",
+     "d": "Prime Minister of Israel (1996–1999; 2009–2021; 2022–2026)",
+     "x": "Benjamin \"Bibi\" Netanyahu (born 21 October 1949) is an Israeli politician and diplomat who served as the prime minister of Israel from 1996 to 1999, from 2009 to 2021 and from 2022 to 2026. He is Israel's longest-serving prime minister.\nBorn in Tel Aviv, Netanyahu was raised in West Jerusalem and the United States."
+    }
+   ]
   },
   {
-   "kind": "Canada",
+   "id": "s2",
    "title": "Modi visits Toronto as Canada and India rebuild ties",
-   "why": "It is the Indian prime minister's first visit since relations collapsed in 2023 over the killing of Sikh activist Hardeep Singh Nijjar in BC. Ottawa is next on his schedule, and trade talks are expected to be the focus.",
-   "src": "Profile News daily report, Dec 11",
-   "url": "https://profilenews.com/en/daily-report-december-11-2026"
+   "sec": "canada",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Profile News daily report",
+     "u": "https://profilenews.com/en/daily-report-december-11-2026",
+     "h": "Modi visits Toronto as Canada and India rebuild ties",
+     "l": "It is the Indian prime minister's first visit since relations collapsed in 2023 over the killing of Sikh activist Hardeep Singh Nijjar in BC."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Narendra Modi",
+     "d": "Prime Minister of India since 2014",
+     "x": "Narendra Damodardas Modi (born 17 September 1950) is an Indian politician who has served as the  prime minister of India since 26 May 2014. Modi was the chief minister of Gujarat from 2001 to 2014 and is the Member of Parliament (MP) for Varanasi. He is a member of the Bharatiya Janata Party (BJP) and of the Rashtriya Swayamsevak Sangh (RSS), a right-wing Hindutva paramilitary volunteer organisation."
+    }
+   ]
   },
   {
-   "kind": "AI and being human",
+   "id": "s3",
    "title": "OpenAI and Google urge a move to quantum-safe encryption now",
-   "why": "They argue that data stolen today could be read later once quantum computers are strong enough, so the switch can't wait. It follows this week's warnings about old bitcoin wallets.",
-   "src": "Informed Clearly, Dec 11",
-   "url": "https://informedclearly.com/en/ai/67047/openai-google-post-quantum-encryption-2026"
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/ai/67047/openai-google-post-quantum-encryption-2026",
+     "h": "OpenAI and Google urge a move to quantum-safe encryption now",
+     "l": "They argue that data stolen today could be read later once quantum computers are strong enough, so the switch can't wait."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "OpenAI",
+     "d": "American artificial intelligence company",
+     "x": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\nIts release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the…"
+    }
+   ]
   },
   {
-   "kind": "AI and being human",
+   "id": "s4",
    "title": "A Musk-led letter asks Nvidia to bring back Jensen Huang",
-   "why": "Over 165,000 people signed it after Huang resigned. The Nvidia story has moved from a governance problem to a public fight over who runs the company at the centre of AI.",
-   "src": "Informed Clearly, Dec 11",
-   "url": "https://informedclearly.com/en/ai/67041/musk-open-letter-nvidia-jensen-huang-2026"
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/ai/67041/musk-open-letter-nvidia-jensen-huang-2026",
+     "h": "A Musk-led letter asks Nvidia to bring back Jensen Huang",
+     "l": "Over 165,000 people signed it after Huang resigned."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Jensen Huang",
+     "d": "Taiwanese-American business executive (born 1963)",
+     "x": "Jen-Hsun \"Jensen\" Huang (born February 17, 1963) is a Taiwanese and American  electrical engineer and business executive who is the co-founder, president, and chief executive officer (CEO) of Nvidia, one of the world's most valuable companies. As of 8 December 2026, Forbes estimates his net worth at US$113.8 billion, making him the 17th-wealthiest person in the world."
+    },
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
   },
   {
-   "kind": "World",
+   "id": "s5",
    "title": "The EU agrees to tax vaping liquids from 2028",
-   "why": "The rules start in July 2028 and rise to a minimum of €3.60 per 10 millilitres by 2032, aimed at young people who vape. It treats vapes more like tobacco.",
-   "src": "Informed Clearly, Dec 11",
-   "url": "https://informedclearly.com/en/health/67029/eu-vape-tax-excise-rules-2028"
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/health/67029/eu-vape-tax-excise-rules-2028",
+     "h": "The EU agrees to tax vaping liquids from 2028",
+     "l": "The rules start in July 2028 and rise to a minimum of €3.60 per 10 millilitres by 2032, aimed at young people who vape."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "Canada",
+   "id": "s6",
    "title": "Stellantis will keep its Brampton plant open",
-   "why": "Governments are putting in up to C$477 million to keep the Ontario factory running, after months of doubt about its future amid US tariffs.",
-   "src": "Profile News daily report, Dec 11",
-   "url": "https://profilenews.com/en/daily-report-december-11-2026"
+   "sec": "canada",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Profile News daily report",
+     "u": "https://profilenews.com/en/daily-report-december-11-2026",
+     "h": "Stellantis will keep its Brampton plant open",
+     "l": "Governments are putting in up to C$477 million to keep the Ontario factory running, after months of doubt about its future amid US tariffs."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Stellantis",
+     "d": "Multinational automotive car manufacturing corporation",
+     "x": "Stellantis N.V. is a multinational automotive manufacturing corporation formed in 2021 through the merger of the French PSA Group and Italian-American Fiat Chrysler Automobiles (FCA), which was itself created by the merger of Italy's Fiat S.p.A. and the US-based Chrysler, completed in stages between 2009 and 2014."
+    },
+    {
+     "t": "Brampton",
+     "d": "City in Ontario, Canada",
+     "x": "Brampton is the ninth most populous municipality in Canada and the regional seat of the Regional Municipality of Peel. It is also the third most populous city in the Greater Golden Horseshoe urban area, behind Toronto and Mississauga. Brampton is part of the Greater Toronto Area (GTA), located in the Canadian province of Ontario, and is a lower-tier municipality within the Peel Region."
+    }
+   ]
   }
  ],
- "deep": {
-  "kind": "Today's deep dive · World",
-  "title": "After Netanyahu: Israel's longest-serving leader in a longer story",
-  "lede": "Benjamin Netanyahu led Israel for more than 19 years across three decades. His departure is less an ending than a test of what he leaves behind.",
-  "timeline": [
-   {
-    "y": "1976",
-    "t": "His brother Yoni is killed leading the Entebbe hostage rescue, a loss that shaped the family's public life.",
-    "s": ""
-   },
-   {
-    "y": "1996",
-    "t": "Wins Israel's first direct election for prime minister, at 46, after the assassination of Yitzhak Rabin.",
-    "s": ""
-   },
-   {
-    "y": "1999",
-    "t": "Loses to Ehud Barak and steps back from politics for a time.",
-    "s": ""
-   },
-   {
-    "y": "2009",
-    "t": "Returns to power and holds it for twelve straight years.",
-    "s": ""
-   },
-   {
-    "y": "2019",
-    "t": "Indicted for bribery, fraud and breach of trust, and passes David Ben-Gurion as the longest-serving prime minister.",
-    "s": ""
-   },
-   {
-    "y": "2021",
-    "t": "Removed by a broad coalition led by Naftali Bennett and Yair Lapid.",
-    "s": ""
-   },
-   {
-    "y": "2022",
-    "t": "Returns with the most right-wing government in Israel's history.",
-    "s": ""
-   },
-   {
-    "y": "2023",
-    "t": "His plan to limit the courts brings months of mass protests. On October 7, Hamas attacks Israel, and the war in Gaza begins.",
-    "s": ""
-   },
-   {
-    "y": "2026",
-    "t": "Gadi Eisenkot, a former army chief, forms a government without him.",
-    "s": "",
-    "now": true
-   }
-  ],
-  "sections": [
-   {
-    "h": "Who Eisenkot is",
-    "p": [
-     "Gadi Eisenkot was chief of the military from 2015 to 2019 and entered politics in 2022. His son Gal was killed fighting in Gaza in December 2023. He sat in the war cabinet but left in 2024, saying the government lacked a plan for the day after the war.",
-     "He presents himself as a steady, security-first centrist, which let him gather parties from right and left that agreed on little except a change at the top."
-    ]
-   },
-   {
-    "h": "What Netanyahu leaves",
-    "p": [
-     "A country more prosperous and more connected to the Gulf states than when he started, but deeply split over the courts, religion and the war. His corruption trial continues. A coalition built mainly on opposition to one man can find governing harder than winning."
-    ]
-   },
-   {
-    "h": "Saying the vote was stolen",
-    "p": [
-     "Netanyahu's claim matters beyond Israel. Democracies depend on losers accepting the result, as today's Ideas tab explains. So far the handover has gone ahead, and Israel's institutions held."
-    ]
-   }
-  ],
-  "watch": [
-   "Whether the new coalition stays together through its first budget",
-   "Netanyahu's next steps and his trial",
-   "Any change in policy on Gaza and the hostages' families"
-  ],
-  "read": "Coalitions built against someone often wobble once that someone is gone. Watch the first hard vote, usually the budget, for the real test.",
-  "sources": [
-   {
-    "n": "Times of Israel liveblog, Dec 11",
-    "u": "https://www.timesofisrael.com/liveblog-december-11-2026/"
-   },
-   {
-    "n": "Wikipedia on Benjamin Netanyahu",
-    "u": "https://en.wikipedia.org/wiki/Benjamin_Netanyahu"
-   },
-   {
-    "n": "Wikipedia on Gadi Eisenkot",
-    "u": "https://en.wikipedia.org/wiki/Gadi_Eisenkot"
-   }
-  ],
-  "note": "Background is summarised from established sources."
- },
+ "onthisday": [
+  {
+   "y": "2024",
+   "t": "Urfan Sharif and Beinash Batool were found guilty of the murder of Sara Sharif, and were sentenced to life imprisonment.",
+   "w": "Murder of Sara Sharif"
+  },
+  {
+   "y": "2008",
+   "t": "American stockbroker Bernie Madoff was arrested and charged with securities fraud in a $64.8 billion Ponzi scheme, the largest in history.",
+   "w": "Bernie Madoff"
+  },
+  {
+   "y": "2006",
+   "t": "Criticized worldwide as a \"meeting of Holocaust deniers\", the International Conference to Review the Global Vision of the Holocaust opened in Tehran.",
+   "w": "Holocaust denial"
+  },
+  {
+   "y": "2005",
+   "t": "Demonstrations in Cronulla, a suburb of Sydney, against recent violence towards locals turned into a series of race riots.",
+   "w": "Cronulla"
+  }
+ ],
  "learn": {
   "mind": {
-   "concept": "Psychological reactance",
-   "story": "the EU vape tax",
-   "oneline": "When people feel a freedom is being taken away, they often want it more, and push back against the very message meant to change them.",
-   "sections": [
-    {
-     "h": "The theory",
-     "p": [
-      "Jack Brehm described reactance in 1966. When a choice is threatened, people feel an urge to restore it: by doing the forbidden thing, valuing it more, or rejecting whoever is pushing.",
-      "It's why 'don't read this' makes you want to read it, and why heavy-handed warnings can backfire, especially with teenagers, who are sensitive to being told what to do."
-     ]
-    },
-    {
-     "h": "How health campaigns adapted",
-     "p": [
-      "The US 'truth' anti-smoking campaign, launched in 1998, stopped telling teens not to smoke and instead showed them how tobacco companies had manipulated them. It turned rebellion against the industry, not against the message. Studies linked it to a real drop in teen smoking.",
-      "Taxes work differently: they change the price, not the argument, so they trigger less reactance than lectures, though they still meet resistance from people who feel singled out."
-     ]
-    }
+   "concept": "Anchoring effect",
+   "wiki": "Anchoring effect",
+   "oneline": "The anchoring effect is a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or \"anchor\" which can be completely irrelevant.",
+   "desc": "Tendency to base judgments on an irrelevant anchor",
+   "p": [
+    "The anchoring effect is a psychological phenomenon in which an individual's judgments or decisions are influenced by a reference point or \"anchor\" which can be completely irrelevant.",
+    "The original description of the anchoring effect came from psychophysics. When judging stimuli along a continuum, it was noticed that the first and last stimuli were used to compare the other stimuli (this is also referred to as \"end anchoring\"). This concept was notably formalized in behavioral economics by Amos Tversky and Daniel Kahneman. In their seminal 1974 work, they described anchoring as a heuristic used to make estimates under uncertainty.",
+    "Both numeric and non-numeric anchoring have been reported through research. In numeric anchoring, once the value of the anchor is set, subsequent arguments, estimates, etc. made by an individual may change from what they would have otherwise been without the anchor. For example, an individual may be more likely to purchase a car if it is placed alongside a more expensive model (the anchor).  Non-numeric anchoring has been observed in physical judgments involving length, weight, and volume."
    ],
-   "terms": [
-    {
-     "t": "Boomerang effect",
-     "d": "a message that moves people the opposite way from what it intended."
-    },
-    {
-     "t": "Autonomy",
-     "d": "the sense of choosing for yourself, which reactance protects."
-    }
-   ],
-   "think": "When did being told not to do something make you more likely to do it?",
-   "further": {
-    "n": "Wikipedia on reactance",
-    "u": "https://en.wikipedia.org/wiki/Reactance_(psychology)"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on reactance",
-     "u": "https://en.wikipedia.org/wiki/Reactance_(psychology)"
-    },
-    {
-     "n": "Informed Clearly on the vape tax",
-     "u": "https://informedclearly.com/en/health/67029/eu-vape-tax-excise-rules-2028"
-    }
-   ]
+   "deck": "List of cognitive biases",
+   "n": 331,
+   "of": 334
   },
   "tech": {
-   "concept": "Post-quantum cryptography",
-   "story": "the call for quantum-safe encryption",
-   "oneline": "New kinds of encryption built on maths problems that even a large quantum computer shouldn't be able to crack.",
-   "factsTitle": "The new standards",
-   "facts": [
-    {
-     "k": "Set by",
-     "v": "NIST, US"
-    },
-    {
-     "k": "Published",
-     "v": "August 2024"
-    },
-    {
-     "k": "Key exchange",
-     "v": "ML-KEM (FIPS 203)"
-    },
-    {
-     "k": "Signatures",
-     "v": "ML-DSA, SLH-DSA"
-    }
+   "concept": "Data science",
+   "wiki": "Data science",
+   "oneline": "Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms, coding (like Python, SQL, and R), and systems to extract or extrapolate knowledge from potentially noisy, structured, or unstructured data.",
+   "desc": "Field of study to extract knowledge from data",
+   "p": [
+    "Data science is an interdisciplinary academic field that uses statistics, scientific computing, scientific methods, processing, scientific visualization, algorithms, coding (like Python, SQL, and R), and systems to extract or extrapolate knowledge from potentially noisy, structured, or unstructured data. A data scientist is a professional who creates programming code and combines it with statistical knowledge to summarize data."
    ],
-   "sections": [
-    {
-     "h": "What quantum computers threaten",
-     "p": [
-      "Most encryption on the internet today relies on problems like factoring huge numbers, which ordinary computers can't solve in any useful time. In 1994 Peter Shor showed that a large enough quantum computer could solve them quickly.",
-      "No such machine exists yet. But data can be copied now and kept. That's the 'harvest now, decrypt later' threat: secrets with a long life, like health records or state secrets, are already at risk."
-     ]
-    },
-    {
-     "h": "The replacements",
-     "p": [
-      "After an eight-year public competition, the US standards body NIST published three standards in August 2024. Two are based on lattices, grids of points in many dimensions where finding the shortest path is believed to be hard even for quantum computers. The third uses hash functions, a well-studied tool.",
-      "Browsers and messaging apps have started mixing the new methods with the old ones, so a connection stays safe if either holds."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Shor's algorithm",
-     "d": "a quantum method that would break today's public-key encryption."
-    },
-    {
-     "t": "Lattice",
-     "d": "a regular grid of points; hard problems on lattices underpin the new standards."
-    },
-    {
-     "t": "Hybrid mode",
-     "d": "using old and new encryption together during the switch."
-    }
-   ],
-   "think": "Which of your data would still matter if someone could read it in fifteen years?",
-   "further": {
-    "n": "NIST's announcement of the first standards",
-    "u": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
-   },
-   "sources": [
-    {
-     "n": "NIST announcement",
-     "u": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards"
-    },
-    {
-     "n": "Informed Clearly on the call",
-     "u": "https://informedclearly.com/en/ai/67047/openai-google-post-quantum-encryption-2026"
-    }
-   ]
+   "deck": "List of emerging technologies",
+   "n": 170,
+   "of": 796,
+   "why": "Linked from Wikipedia's article on Nvidia, behind the story “A Musk-led letter asks Nvidia to bring back Jensen Huang”."
   },
   "ideas": {
-   "concept": "Losers' consent",
-   "story": "the handover in Israel",
-   "oneline": "Democracy works only if the side that loses an election accepts the result and waits for its next chance.",
-   "sections": [
-    {
-     "h": "Why the losers matter most",
-     "p": [
-      "Winners are always happy with elections. The political scientist Adam Przeworski described democracy as a system in which parties lose elections, and argued it survives when losing looks better than fighting: the losers expect a fair chance next time.",
-      "A 2005 book by Christopher Anderson and colleagues, Losers' Consent, found that how the losing side feels about the system is a sharper test of a democracy's health than how the winners feel."
-     ]
-    },
-    {
-     "h": "What wears it down",
-     "p": [
-      "Claims that a vote was stolen tell supporters the next election may not count either, which makes accepting a loss feel pointless. When the stakes feel existential, or a leader faces prosecution, the temptation not to concede grows.",
-      "Peaceful handovers are the everyday proof that it still works. In Israel this week, the handover went ahead despite the claim."
-     ]
-    }
+   "concept": "Capital (economics)",
+   "wiki": "Capital (economics)",
+   "oneline": "In economics, capital goods or capital are \"those durable produced goods that are in turn used as productive inputs for further production\" of goods and services.",
+   "desc": "Already-produced durable goods that are used in production of goods or services",
+   "p": [
+    "In economics, capital goods or capital are \"those durable produced goods that are in turn used as productive inputs for further production\" of goods and services. A typical example is the machinery used in a factory. At the macroeconomic level, \"the nation's capital stock includes buildings, equipment, software, and inventories during a given year.\" Capital is a broad economic concept representing produced assets used as inputs for further production or generating income.",
+    "What distinguishes capital goods from intermediate goods (e.g., raw materials, components, energy consumed during production) is their durability and the nature of their contribution. Capital provides a flow of productive services over multiple cycles, facilitating production processes repeatedly, rather than being immediately consumed, physically incorporated, or transformed into the final output within a single cycle. While historically often focused on its physical manifestation in physical capital goods, the modern understanding explicitly includes non-physical assets as well. The term \"capital equipment\" is often used interchangeably with \"capital goods\", and refers especially to significant, durable items—such as machinery, vehicles, or laboratory instruments—used by organizations to produce goods or deliver services.",
+    "Within economics, the capital stock is generally understood as the collection of these produced assets held by an individual,…"
    ],
-   "terms": [
-    {
-     "t": "Peaceful transfer of power",
-     "d": "handing over office after a loss without force."
-    },
-    {
-     "t": "Concession",
-     "d": "the losing side's public acceptance of the result."
-    }
-   ],
-   "think": "What makes it easier for you to accept losing a fair contest, and does that apply to politics?",
-   "further": {
-    "n": "Wikipedia on peaceful transition of power",
-    "u": "https://en.wikipedia.org/wiki/Peaceful_transition_of_power"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on peaceful transition of power",
-     "u": "https://en.wikipedia.org/wiki/Peaceful_transition_of_power"
-    },
-    {
-     "n": "Times of Israel liveblog, Dec 11",
-     "u": "https://www.timesofisrael.com/liveblog-december-11-2026/"
-    }
-   ]
+   "deck": "Glossary of philosophy",
+   "n": 792,
+   "of": 795
   }
  },
  "words": [
   {
-   "w": "coalition",
-   "pos": "noun",
-   "story": "Israel's new government",
-   "sense": "A temporary alliance, especially of political parties forming a government.",
-   "ety": "From Medieval Latin coalitio, 'a growing together', from Latin coalescere, 'to grow together': co-, 'together', and alescere, 'to grow'. Coalesce comes from the same root.",
-   "hist": "It first meant the physical joining of parts into one body. The political sense took hold in the late 1700s, when European powers formed coalitions against revolutionary France."
+   "w": "rebuild",
+   "pos": "verb",
+   "ipa": "/ɹiːˈbɪld/",
+   "origin": "Latin",
+   "sense": "To build again or anew.",
+   "ety": "From re- + build.",
+   "story": "Modi visits Toronto as Canada and India rebuild ties",
+   "etymon": "https://updownupdown.github.io/etymon/#word/rebuild"
   },
   {
-   "w": "cipher",
-   "pos": "noun",
-   "story": "the call for quantum-safe encryption",
-   "sense": "A method of disguising a message; also, an old word for zero or for a person of no importance.",
-   "ety": "From Medieval Latin cifra, from Arabic ṣifr, 'empty, zero', a translation of the Sanskrit śūnya. Zero comes from the same Arabic word by another route, through Italian.",
-   "hist": "When Arabic numerals reached Europe, the strange symbol for nothing seemed mysterious, and 'cipher' came to mean any secret code by the 1500s."
-  },
-  {
-   "w": "quantum",
-   "pos": "noun",
-   "story": "the call for quantum-safe encryption",
-   "sense": "The smallest amount of a physical quantity, like energy, that can exist on its own.",
-   "ety": "From Latin quantum, 'how much', the neuter of quantus, 'how great'. Quantity shares the root.",
-   "hist": "It meant simply 'an amount' or 'a share' in English from the 1600s. Max Planck used it in 1900 for packets of energy, and quantum mechanics grew from there. 'Quantum leap' in everyday speech means a huge change, though in physics it's a tiny one."
+   "w": "stolen",
+   "pos": "adjective",
+   "ipa": "/ˈstoʊ.ln̩/",
+   "origin": "Germanic",
+   "sense": "That has been stolen.",
+   "ety": "From Middle English stolen, istolen, from Old English stolen, ġestolen, from Proto-Germanic *stulanaz, past participle of Proto-Germanic *stelaną (“to steal”), equivalent to stole + -en. Cognate with Scots stellin, stollin (“stolen”), Saterland Frisian stäälen (“stolen”), West Frisian stellen (“stolen”), Dutch gestolen (“stolen”), German Low German stohlen (“stolen”), German gestohlen (“stolen”), Swedish stulen…",
+   "story": "OpenAI and Google urge a move to quantum-safe encryption now",
+   "etymon": "https://updownupdown.github.io/etymon/#word/stolen"
   }
  ],
  "wiki": [
   {
-   "t": "reactance",
-   "w": "Reactance (psychology)"
+   "t": "Gadi Eisenkot",
+   "w": "Gadi Eisenkot"
   },
   {
-   "t": "post-quantum cryptography",
-   "w": "Post-quantum cryptography"
+   "t": "OpenAI",
+   "w": "OpenAI"
   },
   {
-   "t": "harvest now, decrypt later",
-   "w": "Harvest now, decrypt later"
+   "t": "Jensen Huang",
+   "w": "Jensen Huang"
   },
   {
-   "t": "Shor's algorithm",
-   "w": "Shor's algorithm"
+   "t": "Nvidia",
+   "w": "Nvidia"
   },
   {
-   "t": "Benjamin Netanyahu",
-   "w": "Benjamin Netanyahu"
+   "t": "Stellantis",
+   "w": "Stellantis"
   },
   {
-   "t": "peaceful transfer of power",
-   "w": "Peaceful transition of power"
-  },
-  {
-   "t": "cipher",
-   "w": "Cipher"
+   "t": "Brampton",
+   "w": "Brampton"
   }
  ]
 }

@@ -1,380 +1,241 @@
 {
+ "v": 2,
  "date": "2026-12-08",
- "refreshed": "Backfilled Sunday, December 13, 2026, from news reported on Tuesday, December 8, so the archive has a full week.",
+ "refreshed": "Rebuilt from this day's 6 stories, with Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
  "stories": [
   {
-   "kind": "Canada",
-   "top": true,
+   "id": "s1",
    "title": "The US plans to drop Canada's military from key American-led exercises",
-   "why": "The New York Times, citing internal US communications, describes a deepening rift between the two militaries. Canada and the US have trained together and defended North America jointly since the Second World War, so even partial exclusion would mark a real break in one of the world's closest defence partnerships. Ottawa's response wasn't part of the report.",
-   "src": "The New York Times (via WeSearch), Dec 8",
-   "url": "https://wesearch.press/s/us-plans-to-oust-canadian-military-from-key-american-led-exe-764e99bb"
+   "sec": "canada",
+   "score": 0,
+   "sources": [
+    {
+     "n": "The New York Times",
+     "u": "https://wesearch.press/s/us-plans-to-oust-canadian-military-from-key-american-led-exe-764e99bb",
+     "h": "The US plans to drop Canada's military from key American-led exercises",
+     "l": "The New York Times, citing internal US communications, describes a deepening rift between the two militaries."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "AI and being human",
+   "id": "s2",
    "title": "Nvidia's crisis deepens as it delays its quarterly filing",
-   "why": "Nvidia shares fell about 6% after the delay, and other AI stocks, including Anthropic and CoreWeave, fell with it. Nvidia's top lawyer told lawmakers he was no longer sure of CEO Jensen Huang's motives after Huang admitted an affair with a woman linked to Chinese intelligence, amid questions about how its chips reached a China-linked firm. The Nasdaq is now more than 13% below its October high.",
-   "src": "Semafor, WSJ, NYT (via WeSearch), Dec 8",
-   "url": "https://wesearch.press/s/nvidias-top-lawyer-says-he-wonders-if-affair-colored-jensen-436118a4"
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Semafor, WSJ, NYT",
+     "u": "https://wesearch.press/s/nvidias-top-lawyer-says-he-wonders-if-affair-colored-jensen-436118a4",
+     "h": "Nvidia's crisis deepens as it delays its quarterly filing",
+     "l": "Nvidia shares fell about 6% after the delay, and other AI stocks, including Anthropic and CoreWeave, fell with it."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
   },
   {
-   "kind": "World",
+   "id": "s3",
    "title": "Australia arrests a Sydney accountant on suspicion of spying for China",
-   "why": "Police say the 40-year-old hired a private investigator to look into a Hong Kong pro-democracy activist living in Australia, and built a file on Australian leaders. Cases like this show how pressure on critics abroad reaches into the countries where they've settled, Canada included.",
-   "src": "Reuters (via WeSearch), Dec 8",
-   "url": "https://wesearch.press/s/man-arrested-in-australia-accused-of-spying-for-china-reuter-8b792e85"
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Reuters",
+     "u": "https://wesearch.press/s/man-arrested-in-australia-accused-of-spying-for-china-reuter-8b792e85",
+     "h": "Australia arrests a Sydney accountant on suspicion of spying for China",
+     "l": "Police say the 40-year-old hired a private investigator to look into a Hong Kong pro-democracy activist living in Australia, and built a file on Australian leaders."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "AI and being human",
+   "id": "s4",
    "title": "Suno plans a 'human-authored' badge as YouTube stops paying for AI-made songs",
-   "why": "The AI music company says it agrees with the spirit of YouTube's move and will mark songs with verifiable human creativity. Whether a person made something is becoming a label platforms attach, not just something listeners guess at.",
-   "src": "TechCrunch (via WeSearch), Dec 8",
-   "url": "https://wesearch.press/s/suno-says-it-agrees-with-the-spirit-of-youtubes-move-to-demo-4a7fe26f"
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "TechCrunch",
+     "u": "https://wesearch.press/s/suno-says-it-agrees-with-the-spirit-of-youtubes-move-to-demo-4a7fe26f",
+     "h": "Suno plans a 'human-authored' badge as YouTube stops paying for AI-made songs",
+     "l": "The AI music company says it agrees with the spirit of YouTube's move and will mark songs with verifiable human creativity."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Suno",
+     "d": "Music generator",
+     "x": "Suno is a generative artificial intelligence music creation platform. It is designed to generate music that can include vocals and instrumentation. The platform was initially developed by Suno, Inc., of Cambridge, Massachusetts."
+    }
+   ]
   },
   {
-   "kind": "World",
+   "id": "s5",
    "title": "China's exports jump by about a third despite US and EU pushback",
-   "why": "The surge comes as Washington and Brussels push back on cheap Chinese goods, and a new round of US tariffs is expected to hit China harder than other trading partners. Goods turned away from the US often look for buyers elsewhere, Canada included.",
-   "src": "WeSearch, Dec 8",
-   "url": "https://wesearch.press/s/chinas-exports-jump-by-a-third-despite-pushback-from-eu-and-a03b046d"
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "WeSearch",
+     "u": "https://wesearch.press/s/chinas-exports-jump-by-a-third-despite-pushback-from-eu-and-a03b046d",
+     "h": "China's exports jump by about a third despite US and EU pushback",
+     "l": "The surge comes as Washington and Brussels push back on cheap Chinese goods, and a new round of US tariffs is expected to hit China harder than other trading partners."
+    }
+   ],
+   "count": 1
   },
   {
-   "kind": "Technology",
+   "id": "s6",
    "title": "Binance moves $15 billion of bitcoin to fresh wallets",
-   "why": "The exchange shifted the coins over a weekend. About 6.5 million bitcoin sit in older addresses whose public keys are already visible on the blockchain, which a large enough quantum computer could one day exploit. Moving coins to fresh addresses hides those keys again.",
-   "src": "CNBC (via WeSearch), Dec 8",
-   "url": "https://wesearch.press/s/binance-moved-15b-in-bitcoin-to-fresh-wallets-this-weekend-e-06e0e2c1"
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "CNBC",
+     "u": "https://wesearch.press/s/binance-moved-15b-in-bitcoin-to-fresh-wallets-this-weekend-e-06e0e2c1",
+     "h": "Binance moves $15 billion of bitcoin to fresh wallets",
+     "l": "The exchange shifted the coins over a weekend."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Binance",
+     "d": "International cryptocurrency exchange",
+     "x": "Binance Holdings Ltd., branded Binance, is the largest cryptocurrency exchange in terms of daily trading volume of cryptocurrencies. Binance was founded in 2017 by Changpeng Zhao. It was initially based in China, then moved to Japan, subsequently left Japan for Malta, and now has no official company headquarters."
+    }
+   ]
   }
  ],
- "deep": {
-  "kind": "Today's deep dive · Canada",
-  "title": "Neighbours in arms: Canada and US defence in a longer story",
-  "lede": "For more than 80 years Canada's defence has rested on a promise made on a summer afternoon in Kingston. Today's report is a test of how much of that promise is still there.",
-  "timeline": [
-   {
-    "y": "1938",
-    "t": "At Queen's University in Kingston, Franklin Roosevelt says the US 'will not stand idly by' if Canada is threatened. Mackenzie King replies that Canada won't let its land become a route for attacking the US.",
-    "s": ""
-   },
-   {
-    "y": "1940",
-    "t": "The Ogdensburg Agreement creates the Permanent Joint Board on Defence, which still meets today.",
-    "s": ""
-   },
-   {
-    "y": "1941",
-    "t": "The Hyde Park Declaration ties the two countries' war production together.",
-    "s": ""
-   },
-   {
-    "y": "1958",
-    "t": "NORAD is created: one command watching North America's skies, with a Canadian as deputy commander.",
-    "s": ""
-   },
-   {
-    "y": "1963",
-    "t": "A fight over US nuclear warheads on Canadian soil helps bring down John Diefenbaker's government.",
-    "s": ""
-   },
-   {
-    "y": "2003",
-    "t": "Canada declines to join the invasion of Iraq, while fighting alongside the US in Afghanistan.",
-    "s": ""
-   },
-   {
-    "y": "2025",
-    "t": "A trade war and talk of Canada as a '51st state' strain ties. Canada signs a defence partnership with the EU and agrees to NATO's new spending target.",
-    "s": ""
-   },
-   {
-    "y": "2026",
-    "t": "The US reportedly plans to drop Canada from key exercises, as Canada builds its own foreign intelligence service.",
-    "s": "",
-    "now": true
-   }
-  ],
-  "sections": [
-   {
-    "h": "A partnership built for one big threat",
-    "p": [
-     "Since 1940 the deal has been simple: the two countries defend one continent together. Canada provides territory, radar sites, a share of NORAD and forces that fit into American plans; the US provides the bulk of the power.",
-     "That arrangement let Canada spend less on its military than most allies, a point Washington has raised for decades. It also wove the two forces together. They use much of the same equipment, the same procedures and often the same headquarters."
-    ]
-   },
-   {
-    "h": "What exercises are for",
-    "p": [
-     "Large exercises are where that weaving happens. Ships, aircraft and staff practise working as one force: sharing radio channels, targeting data and command decisions. Canada has sailed in RIMPAC, the big Pacific naval exercise, since it began in 1971.",
-     "Being left out costs more than a missed training session. The skill of fighting together, which soldiers call interoperability, fades without practice, and so does the habit of trust."
-    ]
-   },
-   {
-    "h": "Where Canada goes from here",
-    "p": [
-     "Ottawa has been quietly widening its options: a defence partnership with the EU, more spending, and now a foreign intelligence service of its own. None of that replaces geography. Canada and the US still share the Arctic approaches, the airspace and NORAD, which no exercise list changes.",
-     "The report rests on internal communications, not an announcement, so what is actually decided, and for which exercises, is still unclear."
-    ]
-   }
-  ],
-  "watch": [
-   "Whether Washington confirms the plan, and which exercises it covers",
-   "Any effect on NORAD, which is a treaty command rather than an exercise",
-   "Canada's next steps on defence buying from Europe"
-  ],
-  "read": "A partnership this deep doesn't end with one decision. Look for small, practical signs: who is invited, who shares what data, and where Canada buys its next aircraft.",
-  "sources": [
-   {
-    "n": "The New York Times report, via WeSearch",
-    "u": "https://wesearch.press/s/us-plans-to-oust-canadian-military-from-key-american-led-exe-764e99bb"
-   },
-   {
-    "n": "Wikipedia on NORAD",
-    "u": "https://en.wikipedia.org/wiki/NORAD"
-   },
-   {
-    "n": "Wikipedia on the Ogdensburg Agreement",
-    "u": "https://en.wikipedia.org/wiki/Ogdensburg_Agreement"
-   }
-  ],
-  "note": "The history is from established sources, summarised. Today's report could not be read in full, only as summarised by WeSearch."
- },
+ "onthisday": [
+  {
+   "y": "2024",
+   "t": "The Syrian civil war ended when Bashar al-Assad's party, the Syrian Ba'ath Party, surrendered to the Syrian opposition.",
+   "w": "Syrian civil war"
+  },
+  {
+   "y": "2013",
+   "t": "After a fatal bus accident in the Little India subzone of Singapore, angry mobs of workers attacked the bus involved and emergency vehicles, the first riot in the country in over 40 years.",
+   "w": "Little India, Singapore"
+  },
+  {
+   "y": "2013",
+   "t": "Metallica (pictured) played a concert in Antarctica, becoming the first band to perform on all seven continents.",
+   "w": "Metallica"
+  },
+  {
+   "y": "2010",
+   "t": "The Japanese experimental spacecraft IKAROS flew by Venus at a distance of 80,800 km (50,200 mi), completing its planned mission to demonstrate solar-sail technology.",
+   "w": "IKAROS"
+  }
+ ],
  "learn": {
   "mind": {
-   "concept": "The effort heuristic",
-   "story": "Suno's 'human-authored' badge",
-   "oneline": "We judge things as better when we believe more effort went into them, even when the thing itself is exactly the same.",
-   "sections": [
-    {
-     "h": "The experiment",
-     "p": [
-      "In 2004 Justin Kruger and colleagues gave people the same poem to rate. Those told it took the poet 18 hours to write rated it higher than those told it took 4. The same happened with paintings and suits of armour: more effort, as described, meant better, as judged.",
-      "The effect was strongest when people found the work hard to judge on its own. When we can't tell quality directly, effort stands in for it."
-     ]
-    },
-    {
-     "h": "AI art and the effort gap",
-     "p": [
-      "Studies since 2023 find that people rate art lower once told an AI made it, even when they couldn't tell the difference beforehand. One study, by Lucas Bellaiche and colleagues, suggested that part of the reason is perceived effort: people assume the AI's piece took none.",
-      "That isn't only a bias. Effort can carry meaning: a hand-knit scarf means something a shop scarf doesn't, because of the hours it stands for."
-     ]
-    },
-    {
-     "h": "Why it fits today's story",
-     "p": [
-      "Suno's badge and YouTube's payment rule turn this instinct into policy. They bet that listeners care not just how a song sounds but whether someone laboured over it, and that knowing changes how the song feels."
-     ]
-    }
+   "concept": "Worse-than-average effect",
+   "wiki": "Worse-than-average effect",
+   "oneline": "The worse-than-average effect or below-average effect is the human tendency to underestimate one's achievements and capabilities in relation to others.",
+   "desc": "Cognitive bias",
+   "p": [
+    "The worse-than-average effect or below-average effect is the human tendency to underestimate one's achievements and capabilities in relation to others.",
+    "It is the opposite of the usually pervasive better-than-average effect (in contexts where the two are compared or the overconfidence effect in other situations). It has been proposed more recently to explain reversals of that effect, where people instead underestimate their own desirable traits.",
+    "This effect seems to occur when chances of success are perceived to be extremely rare.  Traits which people tend to underestimate include juggling ability, the ability to ride a unicycle, the odds of living past 100 or of finding a U.S. twenty dollar bill on the ground in the next two weeks.",
+    "Some have attempted to explain this cognitive bias in terms of the regression fallacy or of self-handicapping. In a 2012 article in Psychological Bulletin it is suggested the worse-than-average effect (as well as other cognitive biases) can be explained by a simple information-theoretic generative mechanism that assumes a noisy conversion of objective evidence (observation) into subjective estimates (judgment).",
+    "The worse-than-average effect appears to depend on how difficult people find a task. In 2022, a replication of Kruger’s 1999 study found that people rated themselves above average on easy abilities, such as using a computer mouse or driving, but below average on harder ones, such as…"
    ],
-   "terms": [
-    {
-     "t": "Heuristic",
-     "d": "a mental shortcut that usually works but can mislead."
-    },
-    {
-     "t": "IKEA effect",
-     "d": "valuing things more because we built them ourselves."
-    },
-    {
-     "t": "Labour theory of value",
-     "d": "the old economic idea that a thing's worth comes from the work put into it."
-    }
-   ],
-   "think": "Would a song you love mean less to you if you learned no one struggled to make it?",
-   "further": {
-    "n": "Wikipedia on the effort heuristic",
-    "u": "https://en.wikipedia.org/wiki/Effort_heuristic"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on the effort heuristic",
-     "u": "https://en.wikipedia.org/wiki/Effort_heuristic"
-    },
-    {
-     "n": "The Suno report, via WeSearch",
-     "u": "https://wesearch.press/s/suno-says-it-agrees-with-the-spirit-of-youtubes-move-to-demo-4a7fe26f"
-    }
-   ],
-   "note": "The studies are summarised from published research."
+   "deck": "List of cognitive biases",
+   "n": 328,
+   "of": 334
   },
   "tech": {
-   "concept": "Why exposed public keys put old bitcoin at risk",
-   "story": "Binance's $15 billion move",
-   "oneline": "A bitcoin address hides its owner's public key until coins are spent from it. Once that key is public, a big enough quantum computer could in principle work back to the private key and take the coins.",
-   "sections": [
-    {
-     "h": "Keys and addresses",
-     "p": [
-      "Bitcoin uses elliptic curve cryptography. Your private key is a secret number; your public key is made from it by a calculation that's easy one way and, for ordinary computers, practically impossible to reverse.",
-      "Most addresses are a scrambled fingerprint (a hash) of the public key, not the key itself. The key only shows up on the public record when you spend from the address. Some early coins, from 2009 and 2010, were sent straight to public keys, so those keys have been visible all along."
-     ]
-    },
-    {
-     "h": "Where quantum computers come in",
-     "p": [
-      "In 1994 the mathematician Peter Shor showed that a quantum computer could reverse exactly this kind of calculation quickly. Today's quantum machines are far too small and error-prone; a 2017 estimate put the job at roughly 2,300 error-corrected qubits running a very long calculation, and today's machines are nowhere near that.",
-      "But the coins are sitting there either way. Estimates like the 6.5 million bitcoin in today's story count coins whose keys are already exposed, which is why holders move them to fresh addresses that haven't revealed theirs."
-     ]
-    },
-    {
-     "h": "Why it matters now",
-     "p": [
-      "This week's warnings from security agencies about AI speeding up attacks on cryptography have made a slow problem feel urgent. Bitcoin can switch to quantum-safe signatures, but only if its community agrees on a change, and coins whose owners have lost their keys can't be moved at all."
-     ]
-    }
+   "concept": "Artificial intelligence",
+   "wiki": "Artificial intelligence",
+   "oneline": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+   "desc": "Intelligence in machines",
+   "p": [
+    "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+    "Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).",
+    "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human."
    ],
-   "terms": [
-    {
-     "t": "Public key",
-     "d": "the shareable half of a key pair, used to check signatures."
-    },
-    {
-     "t": "Hash",
-     "d": "a one-way fingerprint of data."
-    },
-    {
-     "t": "Shor's algorithm",
-     "d": "a quantum method that breaks today's most common public-key cryptography."
-    }
-   ],
-   "think": "Who should decide what happens to coins whose owners can never move them to safety?",
-   "further": {
-    "n": "Wikipedia on Shor's algorithm",
-    "u": "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on Shor's algorithm",
-     "u": "https://en.wikipedia.org/wiki/Shor%27s_algorithm"
-    },
-    {
-     "n": "The Binance report, via WeSearch",
-     "u": "https://wesearch.press/s/binance-moved-15b-in-bitcoin-to-fresh-wallets-this-weekend-e-06e0e2c1"
-    }
-   ]
+   "deck": "List of emerging technologies",
+   "n": 689,
+   "of": 796,
+   "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
   },
   "ideas": {
-   "concept": "The principal-agent problem",
-   "story": "Nvidia's crisis",
-   "oneline": "When you hire someone to act for you, their interests never quite match yours, and they usually know more than you do about what they're doing.",
-   "sections": [
-    {
-     "h": "An old worry",
-     "p": [
-      "Adam Smith saw it in 1776. Directors of joint-stock companies, he wrote, manage 'other people's money', so they can't be expected to watch over it as anxiously as their own. In 1932 Adolf Berle and Gardiner Means showed that ownership and control of big American companies had come apart: shareholders owned them, managers ran them.",
-      "In 1976 Michael Jensen and William Meckling gave the problem its modern name and a price tag: the cost of watching agents, plus whatever slips through anyway."
-     ]
-    },
-    {
-     "h": "Two gaps",
-     "p": [
-      "The problem has two parts. Interests differ: the agent may want pay, power or comfort more than the principal's goals. And information differs: the agent sees things the principal can't, so even good monitoring misses a lot.",
-      "Boards, audits, bonuses tied to share prices and independent directors are all attempts to close those gaps. None closes them fully."
-     ]
-    },
-    {
-     "h": "Why it fits today's story",
-     "p": [
-      "Nvidia's board, acting for its shareholders, is trying to work out what its CEO knew and why. Its own lawyer saying he can't be sure of the CEO's motives is the information gap stated out loud."
-     ]
-    }
+   "concept": "Artificial intelligence",
+   "wiki": "Artificial intelligence",
+   "oneline": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
+   "desc": "Intelligence in machines",
+   "p": [
+    "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
+    "Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).",
+    "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human."
    ],
-   "terms": [
-    {
-     "t": "Principal",
-     "d": "the person whose interests are being served."
-    },
-    {
-     "t": "Agent",
-     "d": "the person acting on the principal's behalf."
-    },
-    {
-     "t": "Moral hazard",
-     "d": "taking more risk because someone else bears the cost."
-    }
-   ],
-   "think": "Where in your own life do you rely on someone whose interests aren't quite yours, and how do you check?",
-   "further": {
-    "n": "Wikipedia on the principal-agent problem",
-    "u": "https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on the principal-agent problem",
-     "u": "https://en.wikipedia.org/wiki/Principal%E2%80%93agent_problem"
-    },
-    {
-     "n": "The Nvidia report, via WeSearch",
-     "u": "https://wesearch.press/s/nvidias-top-lawyer-says-he-wonders-if-affair-colored-jensen-436118a4"
-    }
-   ]
+   "deck": "Glossary of philosophy",
+   "n": 60,
+   "of": 795,
+   "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
   }
  },
  "words": [
   {
-   "w": "espionage",
+   "w": "accountant",
    "pos": "noun",
-   "story": "the Sydney spying arrest",
-   "sense": "Spying, especially by governments to learn other governments' or companies' secrets.",
-   "ety": "From French espionnage, from espionner, 'to spy', from espion, 'spy', which came from Italian spione and ultimately from a Germanic root shared with English spy and spähen in German, 'to look out'.",
-   "hist": "English borrowed it in the 1790s, during the wars of the French Revolution, when spying on whole nations became a state business."
+   "ipa": "/əˈkaʊn.tənt/",
+   "origin": "French",
+   "sense": "One who renders account; one accountable.",
+   "ety": "From Middle English, from Middle French acuntant. Equivalent to account + -ant. First attested in the mid 15th century.",
+   "story": "Australia arrests a Sydney accountant on suspicion of spying for China",
+   "etymon": "https://updownupdown.github.io/etymon/#word/accountant"
   },
   {
-   "w": "alliance",
+   "w": "creativity",
    "pos": "noun",
-   "story": "Canada and US defence",
-   "sense": "A formal agreement between countries or groups to act together, especially in defence.",
-   "ety": "From Old French aliance, from alier, 'to bind together', from Latin alligare: ad-, 'to', and ligare, 'to bind'. Ligament and ligature come from the same Latin verb.",
-   "hist": "In Middle English it also meant a marriage bond between families, and it still keeps that sense of being tied by promise, not just by interest."
+   "ipa": "/kri.eɪˈtɪvɪti/",
+   "origin": "Latin",
+   "sense": "The ability to use imagination to produce a novel idea or product.",
+   "ety": "From creative + -ity.",
+   "story": "Suno plans a 'human-authored' badge as YouTube stops paying for AI-made songs",
+   "etymon": "https://updownupdown.github.io/etymon/#word/creativity"
   },
   {
-   "w": "authentic",
-   "pos": "adjective",
-   "story": "Suno's 'human-authored' badge",
-   "sense": "Genuine: really made by, or coming from, who or where it claims.",
-   "ety": "From Greek authentikos, 'original, principal', from authentēs, 'one who acts on their own authority', literally 'self-doer'. It came to English through Latin and Old French in the 1300s.",
-   "hist": "The Greek root could also mean a murderer acting with their own hand, a darker cousin of the same idea: the one who really did it."
+   "w": "bitcoin",
+   "pos": "noun",
+   "ipa": "/ˈbɪtˌkɔɪn/",
+   "origin": "French",
+   "sense": "A unit of the bitcoin (proper noun proper noun sense 1) cryptocurrency.",
+   "ety": "From bit (“binary digit”) + coin, coined by Satoshi Nakamoto, believed to be a pseudonym for one or more people, in the domain name bitcoin.org registered on 18 August 2008; and in the title of the white paper “Bitcoin: A Peer-to-Peer Electronic Cash System”, a link to which was posted on the cryptography mailing list metzdowd.com on October 31, 2008: see the quotation.",
+   "story": "Binance moves $15 billion of bitcoin to fresh wallets",
+   "etymon": "https://updownupdown.github.io/etymon/#word/bitcoin"
   }
  ],
  "wiki": [
   {
-   "t": "effort heuristic",
-   "w": "Effort heuristic"
+   "t": "Nvidia",
+   "w": "Nvidia"
   },
   {
-   "t": "principal-agent problem",
-   "w": "Principal–agent problem"
+   "t": "Suno",
+   "w": "Suno"
   },
   {
-   "t": "public key",
-   "w": "Public-key cryptography"
-  },
-  {
-   "t": "Shor's algorithm",
-   "w": "Shor's algorithm"
-  },
-  {
-   "t": "NORAD",
-   "w": "NORAD"
-  },
-  {
-   "t": "espionage",
-   "w": "Espionage"
-  },
-  {
-   "t": "moral hazard",
-   "w": "Moral hazard"
-  },
-  {
-   "t": "elliptic curve",
-   "w": "Elliptic-curve cryptography"
-  },
-  {
-   "t": "tariffs",
-   "w": "Tariff"
-  },
-  {
-   "t": "IKEA effect",
-   "w": "IKEA effect"
+   "t": "Binance",
+   "w": "Binance"
   }
  ]
 }

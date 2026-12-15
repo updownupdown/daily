@@ -1,403 +1,206 @@
 {
+ "v": 2,
  "date": "2026-12-07",
- "refreshed": "Backfilled Sunday, December 13, 2026, from news reported on Monday, December 7, so the archive has a full week.",
+ "refreshed": "Rebuilt from this day's 5 stories, with Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
  "stories": [
   {
-   "kind": "World",
-   "top": true,
+   "id": "s1",
    "title": "A 'super El Niño' brings 47°C heat to Australia and drought emergencies across the Pacific",
-   "why": "Parts of Australia's interior hit 47°C, more than 18°C above normal for the start of summer, under a heat dome that has sat still for days. Fiji, Tonga, Papua New Guinea and the Marshall Islands have declared national drought emergencies, and more than 90 villages in Fiji have lost clean drinking water. Scientists say this El Niño could rank among the strongest on record, and a warmer climate makes its effects worse.",
-   "src": "Informed Clearly, Dec 7",
-   "url": "https://informedclearly.com/en/environment/66815/super-el-nino-australia-heat-pacific-drought-2026"
-  },
-  {
-   "kind": "World",
-   "title": "Arms makers' sales hit a record, and two AI defence firms join the top 100",
-   "why": "The world's 100 largest arms producers took in a record €707 billion in 2025, up 7.7%, with European makers growing fastest as the continent rearms. Palantir and Anduril, both built around software and AI, entered the ranking for the first time, a sign of where military money is now going.",
-   "src": "Informed Clearly, Dec 7",
-   "url": "https://informedclearly.com/en/business/66813/record-arms-revenue-ai-top-100-2025"
-  },
-  {
-   "kind": "World",
-   "title": "A US F-16 is shot down by another American jet near the Strait of Hormuz",
-   "why": "The Pentagon blamed 'incorrect targeting' for the December 5 crash. The pilot ejected and was picked up by a sea drone. It shows how crowded and tense the air over the Gulf has become during the conflict with Iran.",
-   "src": "Informed Clearly, Dec 7",
-   "url": "https://informedclearly.com/en/war/66795/f16-friendly-fire-strait-hormuz"
-  },
-  {
-   "kind": "Mind and society",
-   "title": "French high school students keep walking out over crumbling classrooms",
-   "why": "Students have protested since September over overcrowding, teacher shortages and run-down buildings. France's public debt has reached a record €3.6 trillion, 119% of its economy, so President Macron is caught between spending on schools and the restraint that bond investors want.",
-   "src": "Informed Clearly, Dec 7",
-   "url": "https://informedclearly.com/en/economy/66789/french-school-protests-fiscal-bond-market-2026"
-  },
-  {
-   "kind": "AI and being human",
-   "title": "AI's appetite for power is pushing tech giants toward nuclear",
-   "why": "Data centres for AI are projected to use more than 1,000 terawatt-hours a year, more than all of Japan. Cloud companies have signed nuclear power deals worth about 9.8 gigawatts across 13 projects, and US regulators have finished new rules meant to make new reactor designs easier to license.",
-   "src": "Informed Clearly, Dec 7",
-   "url": "https://informedclearly.com/en/ai/66801/ai-power-crisis-nuclear-data-center-2026"
-  }
- ],
- "deep": {
-  "kind": "Today's deep dive · World",
-  "title": "The Christmas current: El Niño in a longer story",
-  "lede": "Fishermen in Peru named a warm current after the Christ child. Understanding it took a famine, a colonial statistician and the discovery that the Pacific's ocean and sky work as one machine.",
-  "timeline": [
-   {
-    "y": "1877",
-    "t": "The monsoon fails across India, China and Brazil, and famine kills millions. Later research ties the droughts to a strong El Niño.",
-    "s": ""
-   },
-   {
-    "y": "1892",
-    "t": "A Peruvian navy captain, Camilo Carrillo, tells Lima's Geographical Society that sailors call the warm current that arrives around Christmas 'El Niño'.",
-    "s": ""
-   },
-   {
-    "y": "1924",
-    "t": "Gilbert Walker, a British statistician in India hunting for a way to predict the monsoon, names the 'Southern Oscillation', a seesaw of air pressure across the Pacific.",
-    "s": ""
-   },
-   {
-    "y": "1969",
-    "t": "Jacob Bjerknes shows that Walker's seesaw and the warm current are one system: warm water weakens the trade winds, and weaker winds let more warm water spread east.",
-    "s": ""
-   },
-   {
-    "y": "1982",
-    "t": "A huge El Niño that nobody predicted leads to a line of buoys across the Pacific, finished in 1994, that still feeds forecasts.",
-    "s": ""
-   },
-   {
-    "y": "1997",
-    "t": "One of the strongest El Niños on record, and the first forecast months ahead.",
-    "s": ""
-   },
-   {
-    "y": "2016",
-    "t": "After another very strong event, 2016 becomes the hottest year then measured.",
-    "s": ""
-   },
-   {
-    "y": "2026",
-    "t": "A 'super El Niño' brings record heat to Australia and drought emergencies to Pacific islands.",
-    "s": "",
-    "now": true
-   }
-  ],
-  "sections": [
-   {
-    "h": "How it works",
-    "p": [
-     "In a normal year the trade winds blow from east to west along the equator. They pile warm water up near Indonesia and draw cold, nutrient-rich water up off South America, which is why Peru's fisheries are so rich.",
-     "In an El Niño the winds slacken and the warm water sloshes back east. Rain follows warm water, so Indonesia, Australia and the western Pacific islands dry out while Peru and Ecuador flood. La Niña is the opposite swing. The whole cycle, called ENSO, comes around every two to seven years, and forecasters call an event 'super' when the central Pacific runs more than about 2°C above normal."
-    ]
-   },
-   {
-    "h": "Why it reaches so far",
-    "p": [
-     "Moving the tropics' biggest rainstorms shifts the jet streams that steer weather around the world. That's how a warm patch of ocean near the equator changes harvests in Africa and fire seasons in Australia.",
-     "For Canada, a strong El Niño usually means a milder winter across the west and the Prairies, often with less snow."
-    ]
-   },
-   {
-    "h": "What's different now",
-    "p": [
-     "El Niño adds heat to a world that is already warming, which is why record years like 1998, 2016 and 2024 tend to follow El Niños. Whether warming makes El Niños themselves stronger is still debated, though some climate models suggest extreme events may become more frequent.",
-     "Small island nations feel it first. Many depend on rain for drinking water, and when rain stops, the thin layers of fresh groundwater under coral islands turn salty."
-    ]
-   }
-  ],
-  "watch": [
-   "Whether the event peaks this month, as forecasts suggest, and how fast it fades through the spring",
-   "Bushfire risk in eastern Australia through January",
-   "A milder, drier winter for much of western Canada"
-  ],
-  "read": "When a headline says 'super El Niño', read it as a story about rain moving, not just heat. The harm comes from water arriving in the wrong places: drought where people live on rainwater, floods where the ground can't take it.",
-  "sources": [
-   {
-    "n": "Informed Clearly on the heat and drought",
-    "u": "https://informedclearly.com/en/environment/66815/super-el-nino-australia-heat-pacific-drought-2026"
-   },
-   {
-    "n": "Wikipedia on ENSO",
-    "u": "https://en.wikipedia.org/wiki/El_Ni%C3%B1o%E2%80%93Southern_Oscillation"
-   },
-   {
-    "n": "NOAA's ENSO pages",
-    "u": "https://www.climate.gov/enso"
-   }
-  ],
-  "note": "The history and science are from established climate research, summarised."
- },
- "learn": {
-  "mind": {
-   "concept": "Psychological distance",
-   "story": "the super El Niño",
-   "oneline": "The farther away something feels, in time, place, people or likelihood, the more abstractly we think about it, and the less it tends to move us.",
-   "sections": [
-    {
-     "h": "Four kinds of far",
-     "p": [
-      "Psychologists Yaacov Trope and Nira Liberman built construal level theory around a simple idea: distance comes in four kinds. Something can be far off in time, far away in space, happening to people unlike us, or merely possible.",
-      "Far things get thought about in broad strokes: why they matter, what they mean. Near things get thought about in detail: how, when, what to do next. A holiday a year away is 'a break'; the same holiday next week is packing and flights."
-     ]
-    },
-    {
-     "h": "Climate change, near and far",
-     "p": [
-      "Climate change looked like a textbook case of distance: gradual, global, and worst for people elsewhere or not yet born. A 2012 study by Alexa Spence and colleagues found that people who saw it as nearer were more concerned and more willing to act.",
-      "Later work complicates the picture. A 2023 review by Anne van Valkengoed and colleagues argued that most people already see climate change as near and real, and that making it feel closer doesn't reliably change what they do. Distance matters, but it isn't the only brake."
-     ]
-    },
-    {
-     "h": "Why it fits today's story",
-     "p": [
-      "A heat dome over Australia and dry taps in Fiji are as near as anything can be for the people living them, and far for almost everyone reading about them. The same event sits at two distances at once, which is part of why it's hard to feel the right amount about it."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Construal level",
-     "d": "how abstractly or concretely you represent something in your mind."
-    },
-    {
-     "t": "Temporal discounting",
-     "d": "valuing things less the further in the future they are."
-    },
-    {
-     "t": "Psychological distance",
-     "d": "how removed something feels from you, here and now."
-    }
-   ],
-   "think": "Which worry in your own life do you keep at a comfortable distance, and what would make it concrete enough to act on?",
-   "further": {
-    "n": "Trope and Liberman, 'Construal-level theory of psychological distance' (2010)",
-    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3152826/",
-    "why": "The main review, long but clear"
-   },
+   "sec": "world",
+   "score": 0,
    "sources": [
     {
-     "n": "Wikipedia on construal level theory",
-     "u": "https://en.wikipedia.org/wiki/Construal_level_theory"
-    },
-    {
-     "n": "The 2010 review",
-     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3152826/"
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/environment/66815/super-el-nino-australia-heat-pacific-drought-2026",
+     "h": "A 'super El Niño' brings 47°C heat to Australia and drought emergencies across the Pacific",
+     "l": "Parts of Australia's interior hit 47°C, more than 18°C above normal for the start of summer, under a heat dome that has sat still for days."
     }
    ],
-   "note": "The climate studies are summarised from established research."
-  },
-  "tech": {
-   "concept": "Capacity factor, and why AI wants nuclear",
-   "story": "AI's power appetite",
-   "oneline": "A power plant's capacity factor is how much electricity it actually makes in a year compared with what it could make running flat out. Nuclear plants run above 90%, which suits data centres that never sleep.",
-   "factsTitle": "Typical US capacity factors",
-   "facts": [
+   "count": 1,
+   "bg": [
     {
-     "k": "Nuclear",
-     "v": "about 90 to 93%"
-    },
-    {
-     "k": "Gas, combined cycle",
-     "v": "about 55 to 60%"
-    },
-    {
-     "k": "Wind",
-     "v": "about 35%"
-    },
-    {
-     "k": "Solar",
-     "v": "about 25%"
-    }
-   ],
-   "sections": [
-    {
-     "h": "What the number means",
-     "p": [
-      "A 1-gigawatt plant running every hour of the year would make 8,760 gigawatt-hours. If it actually makes 7,900, its capacity factor is 90%. The gap comes from maintenance, refuelling, owners choosing not to run, and for wind and solar, the weather and the night."
-     ]
-    },
-    {
-     "h": "Why data centres care",
-     "p": [
-      "A data centre draws almost the same power at 3 AM as at 3 PM. A gigawatt of solar panels and a gigawatt of nuclear are not the same thing: to match the nuclear plant around the clock, you'd need several times the solar plus a lot of storage.",
-      "Nuclear also emits almost no carbon while running. That combination is why Microsoft signed a deal in 2024 to restart a reactor at Three Mile Island, and why Google and Amazon have backed companies building small modular reactors."
-     ]
-    },
-    {
-     "h": "The catch",
-     "p": [
-      "New reactors are slow and costly to build. The two new units at Plant Vogtle in Georgia came online in 2023 and 2024, years late and at roughly double the planned cost. Small modular reactors promise faster, factory-style building, but very few are running yet. The US rules mentioned in today's story are meant to fit these new designs, which the old licensing system was never written for."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Baseload",
-     "d": "the steady minimum demand on a grid, around the clock."
-    },
-    {
-     "t": "Power purchase agreement (PPA)",
-     "d": "a long contract to buy a plant's electricity at an agreed price, which helps it get built."
-    },
-    {
-     "t": "Small modular reactor (SMR)",
-     "d": "a smaller nuclear reactor designed to be built in factories and assembled on site."
-    }
-   ],
-   "think": "If a technology's benefits arrive now and its power plants arrive in ten years, who should pay for the gap?",
-   "further": {
-    "n": "US Energy Information Administration, capacity factors by source",
-    "u": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_b",
-    "why": "The official monthly numbers"
-   },
-   "sources": [
-    {
-     "n": "EIA table of capacity factors",
-     "u": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_b"
-    },
-    {
-     "n": "Wikipedia on capacity factor",
-     "u": "https://en.wikipedia.org/wiki/Capacity_factor"
-    },
-    {
-     "n": "Informed Clearly on AI and nuclear",
-     "u": "https://informedclearly.com/en/ai/66801/ai-power-crisis-nuclear-data-center-2026"
-    }
-   ],
-   "note": "Figures are rounded, typical recent US values."
-  },
-  "ideas": {
-   "concept": "The security dilemma",
-   "story": "record arms sales",
-   "oneline": "When one country arms to feel safe, its neighbours feel less safe and arm too, so everyone can end up spending more and feeling worse without anyone meaning harm.",
-   "sections": [
-    {
-     "h": "Where the idea comes from",
-     "p": [
-      "The political scientist John Herz named it in 1950, and the historian Herbert Butterfield described the same trap around the same time. The core is old: Thucydides wrote that what made war between Athens and Sparta inevitable was 'the growth of Athenian power and the fear which this caused in Sparta'.",
-      "The tragedy is that no villain is needed. Each side reads the other's defences as a possible threat, because it can't see inside the other's intentions."
-     ]
-    },
-    {
-     "h": "When it gets worse, and better",
-     "p": [
-      "In 1978 Robert Jervis asked when the dilemma bites hardest. His answer: when attacking is easier than defending, and when you can't tell defensive weapons from offensive ones. A fortress worries nobody; a fleet of bombers worries everyone.",
-      "That suggests ways out: arms control treaties, inspections, hotlines like the one Washington and Moscow set up in 1963, and choosing weapons that clearly can only defend."
-     ]
-    },
-    {
-     "h": "Why it fits today's story",
-     "p": [
-      "Arms sales hit a record €707 billion as Europe rearms after Russia's invasion of Ukraine. The arrival of AI firms like Palantir and Anduril adds a twist: software that finds targets or flies drones is very hard to label as purely defensive, which by Jervis's logic makes the dilemma sharper."
-     ]
-    }
-   ],
-   "terms": [
-    {
-     "t": "Arms race",
-     "d": "rivals building up weapons in response to each other."
-    },
-    {
-     "t": "Offence-defence balance",
-     "d": "whether current technology favours attacking or defending."
-    },
-    {
-     "t": "Confidence-building measures",
-     "d": "steps like notifying exercises or sharing data that make intentions easier to read."
-    }
-   ],
-   "think": "Can a weapon be purely defensive, or does every shield look like a sword to someone on the other side?",
-   "further": {
-    "n": "Robert Jervis, 'Cooperation under the Security Dilemma' (1978)",
-    "u": "https://www.jstor.org/stable/2009958",
-    "why": "The classic paper; JSTOR offers free reading with an account"
-   },
-   "sources": [
-    {
-     "n": "Wikipedia on the security dilemma",
-     "u": "https://en.wikipedia.org/wiki/Security_dilemma"
-    },
-    {
-     "n": "Informed Clearly on arms sales",
-     "u": "https://informedclearly.com/en/business/66813/record-arms-revenue-ai-top-100-2025"
+     "t": "Pacific Ocean",
+     "d": "Largest ocean on Earth",
+     "x": "The Pacific Ocean is the largest and deepest of Earth's five oceanic divisions. It stretches from the Arctic Ocean in the north to the Southern Ocean, or, depending on the definition, to Antarctica in the south, and is bounded by the continents of Asia and Australia in the west and the Americas in the east.\nAt 165,250,000 square kilometers (63,800,000 square miles) in area (as defined with a southern Antarctic…"
     }
    ]
+  },
+  {
+   "id": "s2",
+   "title": "Arms makers' sales hit a record, and two AI defence firms join the top 100",
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/business/66813/record-arms-revenue-ai-top-100-2025",
+     "h": "Arms makers' sales hit a record, and two AI defence firms join the top 100",
+     "l": "The world's 100 largest arms producers took in a record €707 billion in 2025, up 7.7%, with European makers growing fastest as the continent rearms."
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s3",
+   "title": "A US F-16 is shot down by another American jet near the Strait of Hormuz",
+   "sec": "world",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/war/66795/f16-friendly-fire-strait-hormuz",
+     "h": "A US F-16 is shot down by another American jet near the Strait of Hormuz",
+     "l": "The Pentagon blamed 'incorrect targeting' for the December 5 crash."
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Strait",
+     "d": "Waterway connecting two bodies of water",
+     "x": "A strait is a water body connecting two seas or water basins. The surface water is, for the most part, at the same elevation on both sides and can flow through the strait in either direction, although the topography generally constricts the flow somewhat. In some straits, there is a dominant directional current."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "French high school students keep walking out over crumbling classrooms",
+   "sec": "science",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/economy/66789/french-school-protests-fiscal-bond-market-2026",
+     "h": "French high school students keep walking out over crumbling classrooms",
+     "l": "Students have protested since September over overcrowding, teacher shortages and run-down buildings."
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s5",
+   "title": "AI's appetite for power is pushing tech giants toward nuclear",
+   "sec": "tech",
+   "score": 0,
+   "sources": [
+    {
+     "n": "Informed Clearly",
+     "u": "https://informedclearly.com/en/ai/66801/ai-power-crisis-nuclear-data-center-2026",
+     "h": "AI's appetite for power is pushing tech giants toward nuclear",
+     "l": "Data centres for AI are projected to use more than 1,000 terawatt-hours a year, more than all of Japan."
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2015",
+   "t": "The JAXA space probe Akatsuki  entered into orbit around Venus to study the planet's atmosphere, five years after its first attempt failed.",
+   "w": "JAXA"
+  },
+  {
+   "y": "2014",
+   "t": "The annual furry convention Midwest FurFest was targeted in an unsolved chlorine gas attack.",
+   "w": "Furry convention"
+  },
+  {
+   "y": "2011",
+   "t": "Iraq War: The last American base in the Al Anbar Governorate was transferred to the Iraqi government, ending the Anbar campaign against insurgents.",
+   "w": "Iraq War"
+  },
+  {
+   "y": "1995",
+   "t": "The Galileo spacecraft arrived at Jupiter, a little more than six years after it was launched by Space Shuttle Atlantis during Mission STS-34.",
+   "w": "Galileo (spacecraft)"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Actor–observer asymmetry",
+   "wiki": "Actor–observer asymmetry",
+   "oneline": "Actor–observer asymmetry (also actor–observer bias or actor–observer difference) is a bias one exhibits when forming attributions about the behavior of others or themselves.",
+   "desc": "Cognitive bias",
+   "p": [
+    "Actor–observer asymmetry (also actor–observer bias or actor–observer difference) is a bias one exhibits when forming attributions about the behavior of others or themselves. When explaining their own behavior, people are more likely to attribute their actions to the particular situation rather than their personality, also known as a situational attribution. However, when an observer is explaining the behavior of another person, they are more likely to attribute this behavior to the actors' personality rather than situational factors, also known as dispositional attribution. For example, a politician explaining why they voted against war may say it is because war is not needed, a situational factor. On the other hand, a person judging why the politician voted in this way may say it is because the politician is too liberal, a personality trait.",
+    "Sometimes, the actor–observer asymmetry is defined as the fundamental attribution error, defined as when people tend to explain behavior using internal, personal characteristics rather than the external factors or situational influences. However, Bertram F. Malle (2006) highlights that these two phenomena should be distinguished because the fundamental attribution error refers to inferring stable internal traits from behaviour, whereas actor-observer asymmetry specifically refers to explanations of behaviour.",
+    "Actor–observer asymmetry is often explained using perspectives and…"
+   ],
+   "deck": "List of cognitive biases",
+   "n": 327,
+   "of": 334
+  },
+  "tech": {
+   "concept": "DALL-E",
+   "wiki": "DALL-E",
+   "oneline": "DALL-E, DALL-E 2, and DALL-E 3 (stylised DALL·E) are text-to-image models developed by OpenAI using deep learning methodologies to generate digital images from natural language descriptions known as prompts.",
+   "desc": "Image-generating deep learning model",
+   "p": [
+    "DALL-E, DALL-E 2, and DALL-E 3 (stylised DALL·E) are text-to-image models developed by OpenAI using deep learning methodologies to generate digital images from natural language descriptions known as prompts.",
+    "The first version of DALL-E was announced in January 2021. In the following year, its successor DALL-E 2 was released. DALL-E 3 was released natively into ChatGPT for ChatGPT Plus and ChatGPT Enterprise customers in October 2023, with availability via OpenAI's API and \"Labs\" platform provided in early November. Microsoft implemented the model in Bing's Image Creator tool and plans to implement it into their Designer app. With Bing's Image Creator tool, Microsoft Copilot runs on DALL-E 3. In March 2025, DALL-E 3 was replaced in ChatGPT by GPT Image's native image-generation capabilities."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 789,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Thomism",
+   "wiki": "Thomism",
+   "oneline": "Thomism is the philosophical and theological school which arose as a legacy of the work and thought of Thomas Aquinas (1225–1274), a Dominican philosopher, theologian, and Doctor of the Church.",
+   "desc": "Philosophical system originating from Thomas Aquinas",
+   "p": [
+    "Thomism is the philosophical and theological school which arose as a legacy of the work and thought of Thomas Aquinas (1225–1274), a Dominican philosopher, theologian, and Doctor of the Church.",
+    "In philosophy, Thomas's disputed questions and commentaries on Aristotle are perhaps his best-known works. In theology, his Summa Theologica is amongst the most influential documents in medieval theology and continues to be the central point of reference for the philosophy and theology of the Catholic Church. In the 1914 motu proprio Doctoris Angelici, Pope Pius X cautioned that the teachings of the Church cannot be understood without the basic philosophical underpinnings of Thomas's major theses:",
+    "The capital theses in the philosophy of St. Thomas are not to be placed in the category of opinions capable of being debated one way or another, but are to be considered as the foundations upon which the whole science of natural and divine things is based; if such principles are once removed or in any way impaired, it must necessarily follow that students of the sacred sciences will ultimately fail to perceive so much as the meaning of the words in which the dogmas of divine revelation are proposed by the magistracy of the Church."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 788,
+   "of": 795
   }
  },
  "words": [
   {
    "w": "drought",
    "pos": "noun",
-   "story": "the super El Niño",
-   "sense": "A long stretch with much less rain than usual, enough to dry up water supplies and crops.",
-   "ety": "Old English drūgath, 'dryness, dry ground', from drūgian, 'to dry up', from the same Germanic root as dry. A sister form, drouth, survives in Scots and some American dialects.",
-   "hist": "In Middle English it could also mean thirst. Its loose sense, a long lack of anything, as in a scoring drought, came later and is now everyday sports talk."
+   "ipa": "/dɹaʊt/",
+   "origin": "Germanic",
+   "sense": "A period of unusually low rainfall, longer and more severe than a dry spell.",
+   "ety": "From Middle English droughte, droghte, drouȝte, from Old English drūgaþ. Cognate with Dutch droogte, Low German Dröögde. By surface analysis, dry + -t (abstract nominal suffix).",
+   "story": "A 'super El Niño' brings 47°C heat to Australia and drought emergencies across the Pacific",
+   "etymon": "https://updownupdown.github.io/etymon/#word/drought"
   },
   {
-   "w": "arsenal",
-   "pos": "noun",
-   "story": "record arms sales",
-   "sense": "A store of weapons, or the place where they are made and kept; also any set of resources ready to use.",
-   "ety": "From Italian arzanale and Venetian arsenà, from Arabic dār aṣ-ṣināʿa, 'house of making'. The word came to Europe through Mediterranean trade.",
-   "hist": "The Venetian Arsenal, the city's state shipyard, was one of the largest industrial sites in medieval Europe and could turn out a war galley a day at its peak. The London football club took the name from the Royal Arsenal at Woolwich, where its first players worked."
+   "w": "incorrect",
+   "pos": "adjective",
+   "ipa": "/ˌɪn.kəˈɹɛkt/",
+   "origin": "French",
+   "sense": "Not correct; erroneous or wrong.",
+   "ety": "From Middle French incorrect. By surface analysis, in- + correct.",
+   "story": "A US F-16 is shot down by another American jet near the Strait of Hormuz",
+   "etymon": "https://updownupdown.github.io/etymon/#word/incorrect"
   },
   {
-   "w": "deficit",
+   "w": "appetite",
    "pos": "noun",
-   "story": "France's debt and school protests",
-   "sense": "The amount by which spending is more than income, or by which anything falls short.",
-   "ety": "Latin dēficit, 'it is lacking', from dēficere, 'to fail, to be wanting'. Clerks wrote it in inventories beside items that were missing, and it came into English through French as a noun in the 1780s, first in money matters.",
-   "hist": "It arrived just as France's own public deficit was helping bring on the Revolution of 1789, which makes today's story an old one in a new form."
+   "ipa": "/ˈæp.əˌtaɪt/",
+   "origin": "Latin",
+   "sense": "A desire to eat food or consume drinks.",
+   "ety": "From Middle English appetit, from Old French apetit (French appétit), from Latin appetitus, from appetere (“to strive after, long for”); ad + petere (“to seek”). See petition, and compare with appetence.",
+   "story": "AI's appetite for power is pushing tech giants toward nuclear",
+   "etymon": "https://updownupdown.github.io/etymon/#word/appetite"
   }
  ],
  "wiki": [
   {
-   "t": "El Niño",
-   "w": "El Niño–Southern Oscillation"
-  },
-  {
-   "t": "La Niña",
-   "w": "La Niña"
-  },
-  {
-   "t": "psychological distance",
-   "w": "Construal level theory"
-  },
-  {
-   "t": "capacity factor",
-   "w": "Capacity factor"
-  },
-  {
-   "t": "security dilemma",
-   "w": "Security dilemma"
-  },
-  {
-   "t": "small modular reactor",
-   "w": "Small modular reactor"
-  },
-  {
-   "t": "trade winds",
-   "w": "Trade winds"
-  },
-  {
-   "t": "Strait of Hormuz",
-   "w": "Strait of Hormuz"
-  },
-  {
-   "t": "baseload",
-   "w": "Base load"
-  },
-  {
-   "t": "arms race",
-   "w": "Arms race"
-  },
-  {
-   "t": "drought",
-   "w": "Drought"
+   "t": "Strait",
+   "w": "Strait"
   }
  ]
 }
