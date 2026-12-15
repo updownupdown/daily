@@ -162,19 +162,18 @@
    "of": 334
   },
   "tech": {
-   "concept": "Artificial intelligence",
-   "wiki": "Artificial intelligence",
-   "oneline": "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making.",
-   "desc": "Intelligence in machines",
+   "concept": "Lithium iron phosphate battery",
+   "wiki": "Lithium iron phosphate battery",
+   "oneline": "The lithium iron phosphate battery (LiFePO4 battery) or LFP battery (lithium ferrophosphate) is a type of lithium-ion battery using  lithium iron phosphate (LiFePO4) as the cathode material, and a graphitic carbon electrode with a metallic backing as the anode.",
+   "desc": "Type of rechargeable battery without cobalt",
    "p": [
-    "Artificial intelligence (AI) is the capability of computational systems to perform tasks typically associated with human intelligence, such as learning, reasoning, problem-solving, perception, and decision-making. It is also a field of research spanning computer science, engineering, and mathematics that develops and studies methods and software enabling machines to perceive their environment and use learning and intelligence to take actions that maximize their chances of achieving defined goals.",
-    "Prominent applications of AI include advanced web search engines, chatbots, virtual assistants, autonomous vehicles, play and analysis in strategy games (e.g., chess and Go), and content generation (e.g., text, images, audio, and videos).",
-    "The traditional goals of AI research include learning, reasoning, knowledge representation, planning, natural language processing, and perception, as well as support for robotics. To reach these goals, AI researchers use techniques including state space search and mathematical optimization, formal logic, artificial neural networks, and methods based on statistics, operations research, and economics. AI also draws upon psychology, linguistics, philosophy, neuroscience, and other fields. Some companies, such as OpenAI, Google DeepMind, and Meta, aim to create artificial general intelligence (AGI)—AI that can complete nearly any cognitive task at least as well as a human."
+    "The lithium iron phosphate battery (LiFePO4 battery) or LFP battery (lithium ferrophosphate) is a type of lithium-ion battery using  lithium iron phosphate (LiFePO4) as the cathode material, and a graphitic carbon electrode with a metallic backing as the anode. Because of their low cost, high safety, low toxicity, long cycle life and other factors, LFP batteries are finding a number of roles in vehicle use, utility-scale stationary applications, and backup power. As of September 2022, LFP type battery market share for EVs reached 31%, and of that, 68% were from EV makers Tesla and BYD alone.",
+    "In 2022, Chinese manufacturers held a near-monopoly of LFP battery type production. With patents having started to expire in 2022 and the increased demand for cheaper EV batteries, LFP type production is expected to rise further and surpass lithium nickel manganese cobalt oxides (NMC) type batteries.",
+    "The specific energy of LFP batteries is lower than that of other common lithium-ion battery types such as nickel manganese cobalt (NMC) and nickel cobalt aluminum (NCA). As of 2024, the specific energy of CATL's LFP battery is claimed to be 205 watt-hours per kilogram (Wh/kg) on the cell level. BYD's LFP battery specific energy is 150 Wh/kg. The best NMC batteries exhibit specific energy values of over 300 Wh/kg."
    ],
    "deck": "List of emerging technologies",
-   "n": 689,
-   "of": 796,
-   "why": "Linked from Wikipedia's article on Nvidia, behind the story “Nvidia's crisis deepens as it delays its quarterly filing”."
+   "n": 790,
+   "of": 796
   },
   "ideas": {
    "concept": "Navel",

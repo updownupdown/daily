@@ -73,6 +73,11 @@
      "t": "The New York Times",
      "d": "American daily newspaper",
      "x": "The New York Times (NYT) is a newspaper based in Manhattan, New York City. The New York Times covers domestic, national, and international news, and publishes opinion pieces and reviews. The Times is one of the longest-running newspapers in the United States and one of the country's newspapers of record."
+    },
+    {
+     "t": "Grok",
+     "d": "Neologism coined by Robert Heinlein",
+     "x": "Grok () is a neologism coined by the American writer Robert A. Heinlein in his 1961 science fiction novel Stranger in a Strange Land. The Oxford English Dictionary summarizes the meaning of grok as \"to understand intuitively or by empathy, to establish rapport with\", and \"to empathize or communicate sympathetically (with); also, to experience enjoyment\"."
     }
    ]
   },
@@ -186,18 +191,19 @@
    "of": 796
   },
   "ideas": {
-   "concept": "Perception",
-   "wiki": "Perception",
-   "oneline": "Perception (from Latin  perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment.",
-   "desc": "Interpretation of sensory information",
+   "concept": "Science fiction",
+   "wiki": "Science fiction",
+   "oneline": "Science fiction (often shortened to sci-fi or abbreviated SF) is the genre of speculative fiction that imagines advanced and futuristic changes in technology, scientific knowledge, or biological systems.",
+   "desc": "Literary genre",
    "p": [
-    "Perception (from Latin  perceptio 'gathering, receiving') is the identification, interpretation and organization of sensory information, in order to represent and understand the presented information or environment. All perception involves signals that go through the nervous system, which in turn result from physical or chemical stimulation of the sensory system. Vision involves light striking the retina of the eye; smell is mediated by odor molecules; and hearing involves pressure waves.",
-    "Perception is not only the passive receipt of these signals, but it is also shaped by the recipient's learning, memory, expectation, and attention. Sensory input is a process that transforms this low-level information to higher-level information (e.g., extracts shapes for object recognition). The following process connects a person's concepts and expectations (or knowledge) with restorative and selective mechanisms, such as attention, that influence perception.",
-    "Perception depends on complex functions of the nervous system, but subjectively seems mostly effortless because this processing happens outside conscious awareness. Since the rise of experimental psychology in the 19th century, psychology's understanding of perception has progressed by combining a variety of techniques. Psychophysics quantitatively describes the relationships between the physical qualities of the sensory input and perception."
+    "Science fiction (often shortened to sci-fi or abbreviated SF) is the genre of speculative fiction that imagines advanced and futuristic changes in technology, scientific knowledge, or biological systems. The elements common to science fiction have increased over time: from space exploration, extraterrestrial life, time travel, and robotics; to parallel universes, dystopian societies, and biological manipulations; and, most recently, to information technology, transhumanism, posthumanism, and environmental challenges. Science fiction frequently examines human reactions to the consequences of projected or imagined scientific advancements.",
+    "The precise definition of science fiction has long been disputed among authors, critics, scholars, and readers. It contains many subgenres, including hard science fiction, which emphasizes scientific accuracy, and soft science fiction, which focuses on social sciences. Other notable subgenres are: space opera, which emphasizes pure adventure in a universe in which space travel is common; cyberpunk, which explores the interface between technology and society; and climate fiction, which addresses environmental issues.",
+    "Precedents for science fiction are claimed to exist as far back as antiquity. Some books written in the Scientific Revolution and the Enlightenment Age were considered early science-fantasy stories."
    ],
    "deck": "Glossary of philosophy",
-   "n": 790,
-   "of": 795
+   "n": 200,
+   "of": 795,
+   "why": "Linked from Wikipedia's article on Grok, behind the story “The New York Times sues SpaceXSI over how its Grok chatbot was trained”."
   }
  },
  "words": [
@@ -244,6 +250,10 @@
   {
    "t": "The New York Times",
    "w": "The New York Times"
+  },
+  {
+   "t": "Grok",
+   "w": "Grok"
   },
   {
    "t": "Kherson",

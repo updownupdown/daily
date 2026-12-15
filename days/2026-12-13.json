@@ -188,20 +188,20 @@
    "of": 796
   },
   "ideas": {
-   "concept": "Mathematics",
-   "wiki": "Mathematics",
-   "oneline": "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities.",
-   "desc": "Field of knowledge",
+   "concept": "Necessitarianism",
+   "wiki": "Necessitarianism",
+   "oneline": "Necessitarianism is a metaphysical principle that denies all mere possibility; there is exactly one way for the world to be.",
+   "desc": "Metaphysical principle",
    "p": [
-    "Mathematics is a field of knowledge concerned with abstract concepts such as numbers, geometric shapes, sets, functions, and probabilities. It uses logical reasoning and proof to study and establish their properties, often expressed as theorems, formulas, and equations. Mathematics is widely used to model and solve problems in science, engineering, technology, economics, and everyday life.",
-    "There are many areas of mathematics, including number theory (the study of integers and their properties), algebra (the study of operations and the structures they form), geometry (the study of shapes and spaces that contain them), analysis (the quantitative study of approximation and convergence), and set theory (presently used as a foundation for all mathematics).",
-    "Mathematics involves the description and manipulation of abstract objects that are either abstractions from nature or purely abstract entities that are stipulated to have certain properties, called axioms. Mathematics uses pure reason to prove the properties of objects through proofs, which consist of a succession of applications of deductive rules to already established results. These results, called theorems, include previously proved theorems, axioms, and—in case of abstraction from nature—some basic properties that are considered true starting points of the theory under consideration.",
-    "Mathematics is essential in science and engineering; it is widely used in every…"
+    "Necessitarianism is a metaphysical principle that denies all mere possibility; there is exactly one way for the world to be.",
+    "It is the strongest member of a family of principles, including hard determinism, each of which deny libertarian free will, reasoning that human actions are predetermined by external or internal antecedents. Necessitarianism is stronger than hard determinism, because even the hard determinist would grant that the causal chain constituting the world might have been different as a whole, even though each member of that series could not have been different, given its antecedent causes.",
+    "The most famous defender of necessitarianism in the history of philosophy is Spinoza.",
+    "Anthony Collins was also known for his defense of necessitarianism. His brief Inquiry Concerning Human Liberty (1715) was a  key statement of the necessitarianist standpoint.",
+    "The Century Dictionary defined it in 1889–91 as belief that the will is not free, but instead subject to external antecedent causes or natural laws of cause and effect."
    ],
    "deck": "Glossary of philosophy",
-   "n": 641,
-   "of": 795,
-   "why": "Linked from Wikipedia's article on Riemann hypothesis, behind the story “Mathematicians confirm an AI-made proof of the Riemann hypothesis, but can't yet explain it”."
+   "n": 794,
+   "of": 795
   }
  },
  "words": [
