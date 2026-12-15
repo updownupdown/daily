@@ -150,6 +150,7 @@ for (const s of stories) {
     if (!x || x.disambig || !x.extract || bg.some((b) => b.t === x.title)) continue;
     // Everyday words, nationalities, languages and surnames make poor background ("Rescue", "Serbian").
     if (!x.title.includes(' ') && COMMON.has(x.title.toLowerCase())) continue;
+    if (/^Topics referred to by the same term/i.test(x.desc) || /^\S+(\s\S+){0,3} (may|most often|commonly) refers? to\b/i.test(x.extract)) continue;
     if (/\b(language|languages|ethnic group|nationality|demonym|surname|given name|family name|people of)\b/i.test(x.desc)) continue;
     bg.push({ t: x.title, d: x.desc, x: clip(x.extract, 420) });
     // Underline the article's name where the headline uses it word for word.

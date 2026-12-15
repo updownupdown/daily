@@ -61,7 +61,7 @@ export async function intros(titles, { sentences = 0 } = {}) {
     for (const n of r?.query?.redirects || []) alias.set(n.to, alias.get(n.from) || n.from);
     for (const p of r?.query?.pages || []) {
       if (p.missing || p.invalid) continue;
-      const info = { title: p.title, extract: (p.extract || '').trim(), desc: p.description || '', disambig: !!p.pageprops?.disambiguation };
+      const info = { title: p.title, extract: (p.extract || '').trim(), desc: p.description || '', disambig: p.pageprops?.disambiguation !== undefined || /^Topics referred to by the same term/i.test(p.description || '') };
       out.set(p.title, info);
       if (alias.has(p.title)) out.set(alias.get(p.title), info);
     }
