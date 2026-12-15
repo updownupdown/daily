@@ -209,7 +209,8 @@ for (const tab of ['mind', 'tech', 'ideas']) {
     continue;
   }
   const cards = deck.cards;
-  const used = new Set(recent.map((d) => d.learn?.[tab]?.wiki || d.learn?.[tab]?.concept).filter(Boolean));
+  // Not a card shown on another day, or in another tab today ("Artificial intelligence" sits in two decks).
+  const used = new Set([...recent.map((d) => d.learn?.[tab]?.wiki || d.learn?.[tab]?.concept), ...Object.values(learn).map((l) => l.wiki)].filter(Boolean));
   let pick = null;
   let why = '';
   // A card that today's news links to comes first, if one hasn't been shown yet.
@@ -259,7 +260,9 @@ try {
       if (w.length < 5 || (i > 0 && /^[A-Z]/.test(w))) return; // leave names out
       const t = byWord.get(w.toLowerCase());
       const lw = w.toLowerCase();
-      if (!t || t[5] === 1 || usedW.has(lw) || common.has(lw) || common.has(lw.replace(/(es|s|ed|ing)$/, ''))) return;
+      // Not an everyday word, or one with a plain prefix or ending ("incorrect", "warmer", "wholly").
+      const plainForm = [lw.replace(/(es|s|ed|ing|er|est|ly|en|ness|ment)$/, ''), lw.replace(/^(in|un|re|dis|mis|non|over|under)/, ''), lw.replace(/ly$/, 'le'), lw.replace(/ily$/, 'y'), lw.replace(/ier$/, 'y'), lw.replace(/ied$/, 'y')];
+      if (!t || t[5] === 1 || usedW.has(lw) || common.has(lw) || plainForm.some((x) => x !== lw && common.has(x))) return;
       cands.push({ t, story: s.title, score: t[5] * 10 - si });
     });
   });
