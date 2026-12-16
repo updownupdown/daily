@@ -480,7 +480,9 @@ function viewWire(day, date) {
   </div>`;
 }
 function footerWire(day) {
-  return `<footer class="site"><p>${esc(day.refreshed || '')}</p><p>Headlines are each outlet's own. Background and concepts are from Wikipedia, and word histories from Etymon.</p></footer>`;
+  // Days before Dec 15 were rebuilt from the earlier brief, whose headlines were written for it.
+  const heads = /^Rebuilt/.test(day.refreshed || '') ? "Headlines are from this day's earlier brief." : "Headlines are each outlet's own.";
+  return `<footer class="site"><p>${esc(day.refreshed || '')}</p><p>${heads} Background and concepts are from Wikipedia, and word histories from Etymon.</p></footer>`;
 }
 
 async function fillStory(arg) {
