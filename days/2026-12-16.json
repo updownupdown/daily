@@ -1,0 +1,791 @@
+{
+ "v": 2,
+ "date": "2026-12-16",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+   "sec": "world",
+   "score": 19.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap",
+     "h": "Russia and Ukraine say they've exchanged 500 prisoners from each side",
+     "l": "Ukraine and Russia exchanged 500 prisoners of war from each side on Tuesday, in the first stage of what is expected to be the largest such swap of captives in the nearly 5-year-old war.",
+     "t": "2026-12-16T06:48:18.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+     "h": "Russia and Ukraine begin largest prisoner exchange of the war",
+     "l": "The first part of the exchange has taken place in Belarus on Tuesday, after the swap was agreed during talks in Abu Dhabi last month.",
+     "t": "2026-12-15T21:32:38.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss",
+     "h": "Russia hits Ukraine with deadly attacks as biggest prisoner swap under way",
+     "l": "Peace talks are stalled, but more than 3,000 prisoners are to be exchanged over two days.",
+     "t": "2026-12-16T09:11:53.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-trump-questions-zelenskyy-s-interest-in-russia-peace-deal/live-80226795?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine: Trump questions Zelenskyy's interest in Russia peace deal",
+     "l": "US President Donald Trump said Russia appeared more interested in a peace deal than Ukrainian President Zelenskyy. Meanwhile, Russia and Ukraine held their biggest prisoner swap since the full-scale invasion in 2022.",
+     "t": "2026-12-15T23:41:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-ukraine-war-prisoner-swap/",
+     "h": "Russia, Ukraine exchange 500 POWs each in first stage of prisoner swap",
+     "l": "Agreement came in latest round of talks involving U.S. envoys in Abu Dhabi in November",
+     "t": "2026-12-15T20:39:01.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says",
+     "h": "Russia, Ukraine exchange 500 prisoners of war each in first leg of major swap",
+     "l": "Ukraine and Russia on Tuesday both confirmed they had exchanged 500 prisoners of war each in the largest ever prisoner swap since the start of the almost five-year ⁠war.",
+     "t": "2026-12-15T14:38:06.000Z"
+    }
+   ],
+   "count": 6
+  },
+  {
+   "id": "s2",
+   "title": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "sec": "world",
+   "score": 10.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss",
+     "h": "Australian retail giant Woolworths says hacked websites will be down until next year",
+     "l": "Dozens of Australian organisations have been hit by cyber-security incidents in recent weeks.",
+     "t": "2026-12-16T07:42:40.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027",
+     "h": "Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027",
+     "l": "Australia's ​Woolworths on Wednesday said its online shopping services would ​not resume until the new year after the retail giant suffered a cyberattack early December that exposed its database containing 14 million customer records.",
+     "t": "2026-12-16T07:52:41.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/15/nx-s1-6079614/cyberattack-leaves-shelves-empty-australian-store",
+     "h": "Cyberattack leaves shelves empty and halts online shopping at Australia's Woolworths grocery stores",
+     "l": "Australian shoppers are dealing with empty shelves at some Woolworths stores after cyberattacks exposed customer data and disrupted logistics.",
+     "t": "2026-12-15T09:30:15.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Woolworths Group",
+     "d": "Australian retail conglomerate",
+     "x": "Woolworths Group Limited is an Australian multinational retail and financial services company, currently headquartered in Bella Vista, New South Wales, a suburb of Sydney.\nThe group operates the Woolworths supermarket chain in Australia and New Zealand, as well as the smaller Woolworths Metro chain. The group operates the Big W discount department store chain in Australia."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "sec": "world",
+   "score": 10.1,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/15/g-s1-159266/rescuers-in-india-race-to-reach-dozens-trapped-underground-after-mine-blast",
+     "h": "Rescuers in India race to reach dozens trapped underground after mine blast",
+     "l": "The explosion Sunday evening ripped through the mine in the state's Kulti area near the city of Asansol.",
+     "t": "2026-12-15T13:58:16.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "h": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+     "l": "The remains of 10 miners have been located inside the blast-struck mine in West Bengal. Seven \"severely decomposed\" bodies were recovered earlier in the morning. DW has the latest.",
+     "t": "2026-12-16T05:22:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
+     "h": "India coal mine blast death toll rises to 18",
+     "l": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
+     "t": "2026-12-16T06:55:11.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "The Rescuers",
+     "d": "1977 American animated film",
+     "x": "The Rescuers is a 1977 American animated adventure film produced by Walt Disney Productions and released by Buena Vista Distribution. Bob Newhart and Eva Gabor respectively star as Bernard and Bianca, two mice who are members of the Rescue Aid Society, an international mouse organization dedicated to helping abduction victims around the world."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "U.S. Border Patrol agent charged in shooting death of Alex Pretti in Minneapolis",
+   "sec": "world",
+   "score": 7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ice-alex-pretti-minneapolis-shooting/",
+     "h": "U.S. Border Patrol agent charged in shooting death of Alex Pretti in Minneapolis",
+     "l": "Jesus Ochoa, 44, is charged with second-degree murder in January killing of intensive care nurse that sparked daily protests",
+     "t": "2026-12-15T19:48:41.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-ice-agent-who-killed-alex-pretti-charged-with-murder/a-80235612?maca=en-rss-en-all-1573-rdf",
+     "h": "US: ICE agent who killed Alex Pretti charged with murder",
+     "l": "Pretti's killing prompted a nationwide outcry. He was one of several people killed by immigration and border patrol agents during President Trump's \"Operation Metro Surge.\"",
+     "t": "2026-12-16T05:47:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s5",
+   "title": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+   "sec": "world",
+   "score": 6.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-two-laguardia-controllers-were-fired-for-leaving-early-on-night-air/",
+     "h": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+     "l": "Firings part of a wider investigation into timecard fraud, memo by U.S. Department of Transportation’s inspector general’s office says",
+     "t": "2026-12-16T03:01:49.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194270/laguardia-controllers-fired-air-canada-crash/",
+     "h": "2 air traffic controllers fired after deadly Air Canada crash at LaGuardia",
+     "l": "Six air traffic controllers have been fired for timecard fraud after an ​investigation sparked by a deadly Air Canada ground collision at New York's LaGuardia airport ‌in March.",
+     "t": "2026-12-16T01:36:45.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Air Canada",
+     "d": "National airline of Canada",
+     "x": "Air Canada is the flag carrier and the largest airline of Canada by fleet size and passengers carried. Headquartered in the borough of Saint-Laurent in Montreal, the airline was founded in 1937 and operates a fleet of 335 aircraft serving 208 destinations worldwide through its major hubs at Montréal–Trudeau, Toronto–Pearson and Vancouver. It is a founding member of Star Alliance."
+    },
+    {
+     "t": "LaGuardia Airport",
+     "d": "Airport in East Elmhurst, Queens, New York City, U.S.",
+     "x": "LaGuardia Airport (IATA: LGA, ICAO: KLGA, FAA LID: LGA) is a civil airport in East Elmhurst, Queens, New York City, United States, situated on the northwestern shore of Long Island, bordering Flushing Bay. It covers 680 acres (280 ha) as of July 1, 2026. The facility was established in 1929 and began operating as a public airport in 1939."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+   "sec": "world",
+   "score": 6.9,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/germany-news-parties-criticize-afd-s-saxony-anhalt-remigration-plan/live-80235752?maca=en-rss-en-all-1573-rdf",
+     "h": "Germany news: Parties criticize AfD's Saxony-Anhalt 'remigration' plan",
+     "l": "The governing coalition is criticizing Alternative for Germany's plan to establish a \"remigration\" office. Elsewhere, a man suspected of planning an attack on a high-speed train is set to be sentenced. DW has more.",
+     "t": "2026-12-16T07:45:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+     "h": "AfD premier plans office to organise 'remigration' from eastern German state",
+     "l": "Ulrich Siegmund announces a string of policies including the highly contentious migrant plan in first speech as Saxony-Anhalt leader.",
+     "t": "2026-12-15T17:02:38.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s7",
+   "title": "No progress made on Washington deal, Carney says, but touts trade beyond U.S.",
+   "sec": "canada",
+   "score": 6.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-us-canada-trade-deal-g20-summit-carney-trump/",
+     "h": "No progress made on Washington deal, Carney says, but touts trade beyond U.S.",
+     "l": "Prime Minister had discussions with Trump on a range of subjects, but no formal talks on trade",
+     "t": "2026-12-15T14:17:31.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194087/donald-trump-trade-deal-canada-mark-carney-no-progress/",
+     "h": "Trump says U.S. will ‘probably’ make Canada deal as Carney says no progress",
+     "l": "Earlier in the day, Prime Minister Mark Carney told reporters that the two countries were no closer to finalizing a new trade deal than they had been in China a month ago.",
+     "t": "2026-12-15T23:55:16.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s8",
+   "title": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+   "sec": "world",
+   "score": 6.2,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss",
+     "h": "Argentina’s Milei rejects AI regulation at G20, backs Trump’s stance",
+     "l": "Argentina's Milei rejects AI regulation at G20, backs Trump's stance",
+     "t": "2026-12-16T08:17:07.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach",
+     "h": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+     "l": "US President Donald Trump on Tuesday rejected calls for international regulation of artificial intelligence, arguing that Washington and Beijing should take the lead in setting any safeguards.",
+     "t": "2026-12-16T00:54:53.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "G20",
+     "d": "Intergovernmental forum",
+     "x": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.\nThe 19 member states of the G20 account for around…"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+   "sec": "world",
+   "score": 5.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+     "h": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+     "l": "The US president is expected to sit for his deposition from 19 January after lawyers reached an agreement on Tuesday.",
+     "t": "2026-12-15T18:22:58.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-trump-deposition-defamation-lawsuit-bbc/",
+     "h": "Trump set for January deposition in US$10-billion defamation lawsuit against BBC",
+     "l": "U.S. President’s participation could conflict with his attendance at the World Economic Forum in Davos, Switzerland, from Jan. 18-22",
+     "t": "2026-12-15T19:33:23.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+   "sec": "world",
+   "score": 5.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261216-three-salvadoran-soldiers-killed-in-clashes-with-gangs-in-haiti",
+     "h": "Three Salvadoran soldiers killed in clashes with gangs in Haiti",
+     "l": "Three Salvadoran soldiers deployed to Haiti by President Nayib Bukele were killed in clashes with local gangs, the military said Tuesday.",
+     "t": "2026-12-16T03:18:17.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+     "h": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+     "l": "UN has expressed concern over the high death toll in an ongoing offensive in Carrefour, west of Port-au-Prince.",
+     "t": "2026-12-16T04:49:01.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Haiti",
+     "d": "Country in the Caribbean",
+     "x": "Haiti, officially the Republic of Haiti, is a country in the Caribbean on the island of Hispaniola in the Caribbean Sea, east of Cuba and Jamaica and south of the Bahamas. It occupies the western side of the island, which it shares with the Dominican Republic. Haiti is the third largest country in the Caribbean by area, and with an estimated population of 11.4 million, it is the most populous Caribbean country."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "🔴Live: President Trump give press conference to conclude G20 summit",
+   "sec": "world",
+   "score": 5.3,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+     "h": "🔴Live: President Trump give press conference to conclude G20 summit",
+     "l": "",
+     "t": "2026-12-15T21:59:02.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss",
+     "h": "Why Trump's G20 press conference remarks matter for Ukraine",
+     "l": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+     "t": "2026-12-16T02:42:29.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "G20",
+     "d": "Intergovernmental forum",
+     "x": "The Group of 20 (G20) is an intergovernmental forum comprising 19 sovereign countries, the European Union (EU), and the African Union (AU). It works to address major issues related to the global economy, such as international financial stability, climate change mitigation and sustainable development, through annual meetings of heads of state and heads of government.\nThe 19 member states of the G20 account for around…"
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "Mild December weather leaves Quebec ski hills closed, winter activities on hold",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194326/quebec-mild-december-weather-ski-hills-winter-activities/",
+     "h": "Mild December weather leaves Quebec ski hills closed, winter activities on hold",
+     "l": "Ski hill operators are struggling to make snow, while municipalities warn outdoor skating and sledding activities may not begin until January.",
+     "t": "2026-12-16T11:00:50.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s13",
+   "title": "Raptors at ROM’s new dinosaur exhibit flip the script on Jurassic Park",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-raptors-at-roms-new-dinosaur-exhibit-flip-the-script-on-jurassic-park/",
+     "h": "Raptors at ROM’s new dinosaur exhibit flip the script on Jurassic Park",
+     "l": "Forget what pop culture has told you about these Mesozoic meat-eaters. Starting Saturday, you can see how the Toronto raptors really play",
+     "t": "2026-12-16T10:11:47.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Jurassic Park",
+     "d": "1993 film by Steven Spielberg",
+     "x": "Jurassic Park is a 1993 American science fiction film directed by Steven Spielberg and written by Michael Crichton and David Koepp, based on Crichton's 1990 novel of the same name. Starring Sam Neill, Laura Dern, Jeff Goldblum, and Richard Attenborough, the film follows a group of visitors struggling to survive after sabotage disables the security systems of a dinosaur theme park, releasing the dinosaurs.\nSpielberg…"
+    },
+    {
+     "t": "Toronto Raptors",
+     "d": "National Basketball Association team in Toronto, Ontario",
+     "x": "The Toronto Raptors are a Canadian professional basketball team based in Toronto. The Raptors compete in the National Basketball Association (NBA) as a member of the Atlantic Division of the Eastern Conference. The team plays its home games at Scotiabank Arena, which it shares with the Toronto Maple Leafs of the National Hockey League (NHL)."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "Dunkin’ to make Canadian comeback with first locations planned for Montreal",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194335/dunkin-canada-comeback-montreal-restaurants/",
+     "h": "Dunkin’ to make Canadian comeback with first locations planned for Montreal",
+     "l": "The American coffee and doughnut chain is planning to open about a dozen locations across Canada in the coming months, including six in Quebec.",
+     "t": "2026-12-16T11:00:14.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Dunkin' Donuts",
+     "d": "American multinational food company",
+     "x": "Dunkin' LLC, formerly known as Dunkin' Donuts, is an American multinational fast-food restaurant chain specializing in coffee and doughnuts. It was founded by Bill Rosenberg in Quincy, Massachusetts, in 1950. \nWith approximately 14,200 locations in 39 countries and $14.5 billion in system sales, Dunkin' is one of the largest coffee shop and doughnut shop chains in the world."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "$1.3-billion in OSAP funding went to students at three private career college chains",
+   "sec": "canada",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-13-billion-in-osap-funding-went-to-students-at-three-private-career/",
+     "h": "$1.3-billion in OSAP funding went to students at three private career college chains",
+     "l": "New internal government data shows majority of student aid in for-profit college sector was funnelled to small number of private companies",
+     "t": "2026-12-16T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "'Deepfake' among 100 new AI terms developed for BSL users",
+   "sec": "tech",
+   "score": 4.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss",
+     "h": "'Deepfake' among 100 new AI terms developed for BSL users",
+     "l": "New dedicated signs have been developed for 100 artificial intelligence terms in British Sign Language (BSL).",
+     "t": "2026-12-16T06:21:05.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+   "sec": "tech",
+   "score": 4.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "h": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+     "l": "Howard Lutnick will testify before the Senate Banking Committee and can expect to be pressed on Nvidia's chips and China.",
+     "t": "2026-12-16T05:55:59.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "title": "Sky blue is the future of LG’s RGB LED TVs",
+   "sec": "tech",
+   "score": 4.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+     "h": "Sky blue is the future of LG’s RGB LED TVs",
+     "l": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green,…",
+     "t": "2026-12-16T01:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s19",
+   "title": "Kelowna’s top cop replaced following public dispute over policing resources",
+   "sec": "canada",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194100/kelownas-top-cop-replaced/",
+     "h": "Kelowna’s top cop replaced following public dispute over policing resources",
+     "l": "The city also requested a meeting with senior RCMP officials in B.C. following the publication of Goebel's op-ed.",
+     "t": "2026-12-16T04:41:11.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "FDA approves unproven blood test for multiple cancers; experts wary",
+   "sec": "tech",
+   "score": 4,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
+     "h": "FDA approves unproven blood test for multiple cancers; experts wary",
+     "l": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
+     "t": "2026-12-15T23:33:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Gemini’s computer use is now free on Mac",
+   "sec": "tech",
+   "score": 3.7,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+     "h": "Gemini’s computer use is now free on Mac",
+     "l": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app.",
+     "t": "2026-12-15T21:45:14.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "sec": "tech",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+     "h": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+     "l": "Cases of the parasitic flies have tripled since the start of November.",
+     "t": "2026-12-15T19:44:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+   "sec": "science",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261212012822.htm",
+     "h": "NASA’s Roman Telescope reveals the orion nebula bursting with newborn stars",
+     "l": "NASA’s Roman Space Telescope has pierced the dusty veil of the Orion Nebula, revealing newborn stars, planet-forming disks, and spectacular stellar jets across an unprecedented high-resolution panorama.",
+     "t": "2026-12-15T11:21:03.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Scientists discover the brain’s secret weapon against cancer",
+   "sec": "science",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261211205622.htm",
+     "h": "Scientists discover the brain’s secret weapon against cancer",
+     "l": "Scientists have discovered that the brain may possess a natural defense against aggressive brain tumors. While previous research has shown that certain types of brain activity can fuel cancer growth, researchers have now identified neural…",
+     "t": "2026-12-16T03:15:28.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+     "h": "A scorpion the size of a coffee table roamed Earth before trees existed",
+     "l": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years.",
+     "t": "2026-12-15T12:52:46.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Ursid meteor shower to light up the night sky this week",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/cq99ed887zpro?at_medium=RSS&at_campaign=rss",
+     "h": "Ursid meteor shower to light up the night sky this week",
+     "l": "How, when and where can I best view the Ursid meteor shower?",
+     "t": "2026-12-15T16:26:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261214203101.htm",
+     "h": "Simple amino acid supplement dramatically reduces Alzheimer’s damage in mice",
+     "l": "A naturally occurring amino acid that is inexpensive and widely available may hold unexpected promise in the fight against Alzheimer’s disease.",
+     "t": "2026-12-15T10:38:55.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "Earth’s oldest crystals are rewriting our planet’s origin story",
+   "sec": "science",
+   "score": 2.7,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261212075415.htm",
+     "h": "Earth’s oldest crystals are rewriting our planet’s origin story",
+     "l": "Ancient crystals from Western Australia have revealed compelling evidence that Earth may have been forming continents and recycling its crust more than 4 billion years ago.",
+     "t": "2026-12-15T12:37:07.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2014",
+   "t": "A hostage crisis in a Lindt chocolate café in Martin Place, Sydney, Australia, ended with police storming the building, killing the perpetrator and one of the hostages.",
+   "w": "Lindt Cafe siege"
+  },
+  {
+   "y": "2012",
+   "t": "A woman was gang-raped and fatally assaulted on a bus in Delhi, generating protests across India against inadequate security for women.",
+   "w": "2012 Delhi gang rape and murder"
+  },
+  {
+   "y": "2011",
+   "t": "Striking oil workers and protesters clashed with police before planned Independence Day celebrations in Zhanaozen, Kazakhstan, leading to at least 14 deaths and dozens of injuries.",
+   "w": "Zhanaozen massacre"
+  },
+  {
+   "y": "1997",
+   "t": "Amid an outbreak of bovine spongiform encephalopathy, the British government banned the sale of beef on the bone for human consumption.",
+   "w": "United Kingdom BSE outbreak"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Missing letter effect",
+   "wiki": "Missing letter effect",
+   "oneline": "In cognitive psychology, the missing letter effect refers to the finding that, when people are asked to consciously detect target letters while reading text, they miss more letters in frequent function words (e.g.",
+   "desc": "Cognitive phenomenon in reading",
+   "p": [
+    "In cognitive psychology, the missing letter effect refers to the finding that, when people are asked to consciously detect target letters while reading text, they miss more letters in frequent function words (e.g. the letter \"h\" in \"the\") than in less frequent, content words. Understanding how, why and where this effect arises becomes useful in explaining the range of cognitive processes that are associated with reading text. The missing letter effect has also been referred to as the reverse word superiority effect, since it describes a phenomenon where letters in more frequent words fail to be identified, instead of letter identification benefitting from increased word frequency.",
+    "The method in which researchers utilise to measure this effect is termed a letter detection task. This involves a paper-and-pencil procedure, where readers are asked to circle a target letter, such as \"t\" every time they come across it while reading a prose passage or text. Researchers measure the number of letter detection errors, or missed circled target letters, in the texts. The missing letter effect is more likely to appear when reading words that are part of a normal sequence, than when words are embedded in a mixed-up sequence (e.g. readers asked to read backwards).",
+    "Despite the missing letter effect being a common phenomenon, there are different factors that have influence on the magnitude of this effect."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 2,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Soft computing",
+   "wiki": "Soft computing",
+   "oneline": "Soft computing is an umbrella term used to describe types of algorithms that produce approximate solutions to unsolvable high-level problems in computer science.",
+   "desc": "Types of approximate algorithm",
+   "p": [
+    "Soft computing is an umbrella term used to describe types of algorithms that produce approximate solutions to unsolvable high-level problems in computer science. Typically, traditional hard-computing algorithms heavily rely on concrete data and mathematical models to produce solutions to problems. Soft computing was coined in the late 20th century. During this period, revolutionary research in three fields greatly impacted soft computing. Fuzzy logic is a computational paradigm that entertains the uncertainties in data by using levels of truth rather than rigid 0s and 1s in binary. Next, neural networks which are computational models influenced by human brain functions. Finally, evolutionary computation is a term to describe groups of algorithm that mimic natural processes such as evolution and natural selection.",
+    "In the context of artificial intelligence and machine learning, soft computing provides tools to handle real-world uncertainties. Its methods supplement preexisting methods for better solutions. Today, the combination with artificial intelligence has led to hybrid intelligence systems that merge various computational algorithms. Expanding the applications of artificial intelligence, soft computing leads to robust solutions. Key points include tackling ambiguity, flexible learning, grasping intricate data, real-world applications, and ethical artificial intelligence."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 2,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Illicit minor",
+   "wiki": "Illicit minor",
+   "oneline": "Illicit minor is a formal fallacy committed in a categorical syllogism that is invalid because its minor term is undistributed in the minor premise.",
+   "desc": "Type of formal fallacy in syllogism",
+   "p": [
+    "Illicit minor is a formal fallacy committed in a categorical syllogism that is invalid because its minor term is undistributed in the minor premise.",
+    "This fallacy has the following argument form:",
+    "All A are B.",
+    "All A are C.",
+    "Therefore, all C are B.",
+    "Example:",
+    "All cats are felines.",
+    "All cats are mammals.",
+    "Therefore, all mammals are felines.",
+    "The minor term here is mammal, which is not distributed in the minor premise \"All cats are mammals\", because this premise is only defining a property of possibly some mammals (i.e., that they're cats.) However, in the conclusion \"All mammals are felines\", mammal is distributed (it is talking about all mammals being felines).  It is shown to be false by any mammal that is not a feline; for example, a dog.",
+    "Example:",
+    "Pie is good.",
+    "Pie is unhealthy.",
+    "Thus, all good things are unhealthy."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 2,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "cyberattack",
+   "pos": "noun",
+   "ipa": "/ˈsaɪ.bə.ɹəˌtæk/",
+   "origin": "French",
+   "sense": "An attack or intrusion by means of a computer network such as the Internet, often for the purpose of spying.",
+   "ety": "From cyber- + attack.",
+   "story": "Australian retail giant Woolworths says hacked websites will be down until next year",
+   "etymon": "https://updownupdown.github.io/etymon/#word/cyberattack"
+  },
+  {
+   "w": "explosion",
+   "pos": "noun",
+   "ipa": "/ɛkˈsploʊ.ʒən/",
+   "origin": "Latin",
+   "sense": "A violent release of energy (sometimes mechanical, nuclear, or chemical); an act or instance of exploding.",
+   "ety": "From French explosion, from Latin explōsio, from explōdo (“to drive out by clapping”), from ex- and plōdo (“to clap or strike”). For more information see explode.",
+   "story": "Rescuers in India race to reach dozens trapped underground after mine blast",
+   "etymon": "https://updownupdown.github.io/etymon/#word/explosion"
+  },
+  {
+   "w": "fired",
+   "pos": "adjective",
+   "ipa": "/ˈfaɪɚd/",
+   "origin": "Germanic",
+   "sense": "dismissed, terminated from employment.",
+   "ety": "From fire + -ed.",
+   "story": "Two LaGuardia controllers were fired for leaving early on night Air Canada jet collided with truck, memo shows",
+   "etymon": "https://updownupdown.github.io/etymon/#word/fired"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Air Canada",
+   "w": "Air Canada"
+  },
+  {
+   "t": "G20",
+   "w": "G20"
+  },
+  {
+   "t": "Haiti",
+   "w": "Haiti"
+  },
+  {
+   "t": "Jurassic Park",
+   "w": "Jurassic Park"
+  },
+  {
+   "t": "Nvidia",
+   "w": "Nvidia"
+  }
+ ]
+}
