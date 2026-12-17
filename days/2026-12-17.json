@@ -1,0 +1,887 @@
+{
+ "v": 2,
+ "date": "2026-12-17",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Trump vetoes bill requiring release of more Epstein files",
+   "sec": "world",
+   "score": 19.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+     "h": "Trump vetoes Epstein files bill minutes before deadline",
+     "l": "The bill, which mandates the release of more documents, could still become law if Congress votes to override the veto.",
+     "t": "2026-12-17T09:31:08.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-trump-vetoes-bill-requiring-release-of-more-epstein-files/",
+     "h": "Trump vetoes bill requiring release of more Epstein files",
+     "l": "In a long message sent to Congress, the U.S. President called the bill ‘unconstitutional’",
+     "t": "2026-12-17T05:10:48.000Z"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+     "h": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+     "l": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+     "t": "2026-12-16T15:14:56.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline",
+     "h": "Trump vetoes Epstein files bill minutes before deadline",
+     "l": "The Epstein Files Transparency Act II was set to automatically pass into law early Thursday before US President Donald Trump vetoed the bill that was overwhelmingly approved by Congress.",
+     "t": "2026-12-17T05:45:15.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-president-donald-trump-vetoes-epstein-files-bill/a-80246739?maca=en-rss-en-all-1573-rdf",
+     "h": "US President Donald Trump vetoes Epstein files bill",
+     "l": "Trump reportedly called the transparency bill unconstitutional and said it \"would harm victims and innocent witnesses.\"",
+     "t": "2026-12-17T07:06:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss",
+     "h": "Trump vetoes Epstein files bill: What happens next?",
+     "l": "If Congress can overturn Trump's veto, the bill will become law without the president's signature.",
+     "t": "2026-12-17T09:22:55.000Z"
+    }
+   ],
+   "count": 6,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    },
+    {
+     "t": "Jeffrey Epstein",
+     "d": "American financier and child sex offender (1953–2019)",
+     "x": "Jeffrey Edward Epstein (January 20, 1953 – August 10, 2019) was an American financier and child sex offender. He began his career as a math and physics teacher at the Dalton School in New York City, before entering the banking and finance sector. Over several decades, Epstein made much of his fortune providing tax and estate services to billionaires, and cultivated an elite social circle of prominent individuals."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+   "sec": "world",
+   "score": 16.6,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria",
+     "h": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+     "l": "Israeli forces killed four UN peacekeepers from Nepal on Wednesday in what it called an accidental strike inside Syria, posing an early challenge for Prime Minister Gadi Eisenkot as he tries to rehabilitate his country's global standing.",
+     "t": "2026-12-17T10:52:52.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+     "h": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+     "l": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+     "t": "2026-12-17T04:43:02.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss",
+     "h": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
+     "l": "UNDOF has monitored a buffer zone in Syria since 1974, but Israeli troops now hold positions inside it.",
+     "t": "2026-12-17T10:07:29.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israeli-un-syria-peacekeepers-eisenkot/",
+     "h": "Israeli artillery fire hits UN facility in Syria, killing at least four peacekeepers",
+     "l": "Incident poses early test for Israel’s new prime minister, Gadi Eisenkot, who ordered an investigation into the circumstances",
+     "t": "2026-12-16T19:13:53.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+     "h": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+     "l": "Israel's military confirmed that an artillery shell hit a UN facility in southern Syria, expressing regret over the \"unintended hit\" that it says killed four people. Syria has called the strike a \"blatant attack.\"",
+     "t": "2026-12-16T16:30:00.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Syria",
+     "d": "Country in West Asia",
+     "x": "Syria, officially the Syrian Arab Republic, is a country in West Asia, located in the Eastern Mediterranean and the Levant. It borders the Mediterranean Sea to the west, Turkey to the north and northwest, Iraq to the east and southeast, Jordan to the south, and Israel and Lebanon to the southwest. Syria is a republic undergoing a political transition under a transitional government and comprises 14 governorates."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "sec": "tech",
+   "score": 12.6,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "h": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "l": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+     "t": "2026-12-16T17:49:10.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
+     "h": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "l": "Google also said schools would be allowed to use its search engine even if they ban AI - a major reversal from its announcement in November.",
+     "t": "2026-12-16T21:15:58.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "h": "Google scraps plan to force schools to allow AI summaries to use search",
+     "l": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC).",
+     "t": "2026-12-16T18:20:59.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
+     "h": "Google agrees to $1 billion children's privacy settlement over AI search",
+     "l": "Google agreed to pay $1 billion and allow schools to disable artificial intelligence features in its search engine to settle allegations of children's privacy violations, the US Federal Trade Commission said on Wednesday.",
+     "t": "2026-12-16T22:37:13.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s4",
+   "title": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261217-france-s-far-right-to-attend-auschwitz-survivor-tribute-despite-family-s-objection",
+     "h": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+     "l": "France's far-right National Rally party said Wednesday it would still take part in a national tribute to Holocaust survivor Ginette Kolinka, who died last week, despite opposition from her family and a call for \"decency\" from President…",
+     "t": "2026-12-17T10:55:41.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
+     "h": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
+     "l": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part.",
+     "t": "2026-12-16T14:21:56.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/france-le-pen-s-rn-rejects-calls-to-skip-holocaust-survivor-memorial/a-80241467?maca=en-rss-en-all-1573-rdf",
+     "h": "France: Le Pen's RN rejects calls to skip Holocaust survivor memorial",
+     "l": "The far-right National Rally party says members will attend a memorial for Holocaust survivor Ginette Kolinka despite requests to stay away, as Marine Le Pen struggles to distance the RN from its unsavory past.",
+     "t": "2026-12-16T17:39:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Auschwitz concentration camp",
+     "d": "Nazi concentration camp in Poland (1940–1945)",
+     "x": "Auschwitz (German: [ˈaʊ̯ʃvɪts]), also known as Oświęcim (Polish: [ɔˈɕfjɛɲ.t͡ɕim]), was a complex of over 40 concentration and extermination camps operated by Nazi Germany in occupied Poland (in a portion annexed into Germany in 1939) during World War II and the Holocaust."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "sec": "world",
+   "score": 10.9,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial",
+     "h": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+     "l": "Philippine senators, acting as impeachment judges, on Thursday found Vice President Sara Duterte guilty of amassing unexplained wealth in a verdict punishable by her expulsion from her post and permanent ban from public office.",
+     "t": "2026-12-17T10:22:33.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305?maca=en-rss-en-all-1573-rdf",
+     "h": "Philippine VP Sara Duterte impeached by Senate, ousted from office",
+     "l": "Vice President Sara Duterte faced impeachment over alleged accumulation of unexplained wealth. The move makes Duterte ineligible to be the next president of the Philippines.",
+     "t": "2026-12-17T09:14:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss",
+     "h": "Filipino senator casts decisive vote in Sara Duterte impeachment",
+     "l": "The conviction bars her from running for president in 2028, despite being seen as a frontrunner.",
+     "t": "2026-12-17T10:20:52.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Sara Duterte",
+     "d": "15th Vice President of the Philippines (2022–2026)",
+     "x": "Sara Zimmerman Duterte-Carpio (born May 31, 1978), commonly known as Inday Sara, is a Filipino lawyer and former politician who served as the 15th vice president of the Philippines from 2022 until her removal from office in 2026."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Howard Lutnick, Trump’s trade enforcer, faces U.S. Senate scrutiny over Nvidia",
+   "sec": "world",
+   "score": 10.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+     "h": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+     "l": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
+     "t": "2026-12-17T02:23:09.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-lutnicks-senate-hearing-should-shed-light-on-his-role-in-the-nvidia/",
+     "h": "Howard Lutnick, Trump’s trade enforcer, faces U.S. Senate scrutiny over Nvidia",
+     "l": "Commerce Secretary has insisted his department did not allow advanced chips to make their way to China",
+     "t": "2026-12-17T01:39:27.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/17/why-is-us-commerce-secretary-lutnick-testifying-on-ai-chip-exports?traffic_source=rss",
+     "h": "Why is US Commerce Secretary Lutnick testifying on AI chip exports?",
+     "l": "US lawmakers are scrutinising Lutnick's role in Nvidia chip export controls amid concerns over national security risks.",
+     "t": "2026-12-17T10:10:11.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Howard Lutnick",
+     "d": "American businessman and government official (born 1961)",
+     "x": "Howard William Lutnick (born July 14, 1961) is an American businessman and government official who has, since 2025, served as the 41st United States secretary of commerce.\nIn 1983, Lutnick was hired at Cantor Fitzgerald under the mentorship of the firm's founder, B. Gerald Cantor. In 1990, Lutnick became president and chief executive of Cantor Fitzgerald."
+    },
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+   "sec": "world",
+   "score": 10.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+     "h": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "l": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+     "t": "2026-12-17T06:22:05.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals",
+     "h": "EU, India sign 'mother of all trade deals'",
+     "l": "The EU and India have signed what they've dubbed the \"mother of all trade deals\". The pact has been two decades in the making, but took on new urgency as both sides try to reduce their dependence on the US and China.",
+     "t": "2026-12-16T21:56:57.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556?maca=en-rss-en-all-1573-rdf",
+     "h": "European Union and India sign 'landmark' trade deal",
+     "l": "The agreement signed between India and the EU will regulate free trade among approximately 2 billion people, accounting for about 25% of the global GDP.",
+     "t": "2026-12-16T16:12:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "California police recover US$200-million of stolen Nvidia chips after freeway chase",
+   "sec": "world",
+   "score": 10.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-stolen-nvidia-chips-california-chase/",
+     "h": "California police recover US$200-million of stolen Nvidia chips after freeway chase",
+     "l": "Investigators found two other vehicles suspected of following the stolen tractor-trailer that was stopped, authorities say",
+     "t": "2026-12-16T18:58:14.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/200-million-of-nvidia-chips-found-in-stolen-trucks-in-california/a-80246488?maca=en-rss-en-all-1573-rdf",
+     "h": "$200 million of Nvidia chips found in stolen trucks in California",
+     "l": "Two men have been arrested in connection with the haul uncovered near Los Angeles earlier in December. It's not the first time an Nvidia chip shipment has gone missing in California.",
+     "t": "2026-12-17T04:07:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/17/high-speed-chase-uncovers-200m-in-stolen-nvidia-chips?traffic_source=rss",
+     "h": "High-speed chase uncovers $200m in stolen Nvidia chips",
+     "l": "Police in California recovered more than $200m worth of Nvidia chips following a high-speed chase.",
+     "t": "2026-12-17T09:20:46.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
+   "sec": "world",
+   "score": 7.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+     "h": "US Supreme Court to review E Jean Carroll judgement against Trump",
+     "l": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
+     "t": "2026-12-16T21:50:42.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-supreme-court-to-hear-trump-appeal-in-e-jean-carroll-case/a-80245201?maca=en-rss-en-all-1573-rdf",
+     "h": "US Supreme Court to hear Trump appeal in E. Jean Carroll case",
+     "l": "The US president was ordered to pay $83 million in damages for defaming the writer by denying her claim that he had sexually assaulted her.",
+     "t": "2026-12-16T19:34:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-supreme-court-trump-bid-e-jean-carroll-defamation-case/",
+     "h": "U.S. Supreme Court to hear Trump’s bid to throw out E. Jean Carroll defamation verdict",
+     "l": "Trump has been battling Carroll ever since she published an excerpt from her memoir in 2019 in which she alleged that Trump had raped her around 1996",
+     "t": "2026-12-16T15:24:15.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "E. Jean Carroll",
+     "d": "American journalist (born 1943)",
+     "x": "Elizabeth Jean Carroll (born December 12, 1943) is an American journalist, author, and advice columnist. Her \"Ask E. Jean\" column appeared in Elle magazine from 1993 through 2019, becoming one of the longest-running advice columns in American publishing.\nIn her 2019 book, What Do We Need Men For?: A Modest Proposal, Carroll accused Donald Trump of sexually assaulting her in the mid-1990s."
+    },
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+   "sec": "world",
+   "score": 7.7,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners",
+     "h": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+     "l": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
+     "t": "2026-12-17T09:21:11.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/could-us-president-trump-push-for-military-intervention-in-cuba/a-80242821?maca=en-rss-en-all-1573-rdf",
+     "h": "Could US President Trump push for military intervention in Cuba?",
+     "l": "The US has allegedly put pressure on Cuban leaders to go into exile or face military action. Is the president hoping for a repeat of what happened in Venezuela?",
+     "t": "2026-12-16T17:22:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s11",
+   "title": "With time running out, UN Security Council fails to break deadlock over UN chief",
+   "sec": "world",
+   "score": 7.4,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief",
+     "h": "With time running out, UN Security Council fails to break deadlock over UN chief",
+     "l": "The UN Security Council failed on Wednesday to agree a candidate to lead the UN, with the result of an 11th informal poll showing no agreement between major powers just two weeks before Secretary-General Antonio Guterres steps down after a…",
+     "t": "2026-12-17T10:50:36.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-all-1573-rdf",
+     "h": "Security Council continues to be in deadlock over next UN chief",
+     "l": "The UN Security Council could not agree on a candidate to lead the United Nations for an 11th time. The clock is ticking for Council members to prevent a vacuum as Secretary-General Antonio Guterres leaves in two weeks.",
+     "t": "2026-12-17T03:41:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Porter Airlines pilots reach tentative agreement with company, averting possible strike",
+   "sec": "canada",
+   "score": 7,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12195956/porter-airlines-pilots-tentative-agreement-strike-averted/",
+     "h": "Porter Airlines pilots reach tentative agreement with company, averting possible strike",
+     "l": "The tentative deal comes after negotiations reached a conclusion Wednesday evening, following days of round-the-clock bargaining in downtown Toronto.",
+     "t": "2026-12-17T03:41:53.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-porter-pilots-reach-deal-with-airline-averting-strike/",
+     "h": "Porter pilots reach tentative deal with airline, averting strike",
+     "l": "Porter’s 920 pilots will vote on the tentative agreement – the first for Porter aviators – in the coming weeks, union says",
+     "t": "2026-12-17T03:06:07.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Porter Airlines",
+     "d": "Canadian airline headquartered in Toronto",
+     "x": "Porter Airlines (stylized in all lowercase as porter) is a Canadian airline headquartered at Billy Bishop Toronto City Airport ('Toronto–Billy Bishop') in Toronto, Ontario, Canada. It is the third largest airline in Canada behind Air Canada and WestJet."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "sec": "tech",
+   "score": 6.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+     "h": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+     "l": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
+     "t": "2026-12-17T01:19:32.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12195277/mark-carney-ai-regulations-anthropic-openai/",
+     "h": "AI regulations recently discussed with Anthropic and OpenAI, Carney says",
+     "l": "Carney says the discussions focused on how current AI models are able to improve their own capabilities 'at an exponential rate,' and contribute to more frequent cyber threats.",
+     "t": "2026-12-16T21:24:01.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "OpenAI",
+     "d": "American artificial intelligence company",
+     "x": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\nIts release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the…"
+    },
+    {
+     "t": "Anthropic",
+     "d": "American artificial intelligence company",
+     "x": "Anthropic, PBC is an American artificial intelligence (AI) public benefit corporation headquartered in San Francisco, California. Its flagship product is Claude, a series of proprietary large language models (LLMs). In January 2021, Anthropic was founded by former members of OpenAI over disagreements on AI safety, including siblings Daniela Amodei and Dario Amodei, who are president and CEO, respectively."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "How much cash should you keep on hand if AI shuts down your bank?",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12194926/canada-cyberattacks-cash-on-hand/",
+     "h": "How much cash should you keep on hand if AI shuts down your bank?",
+     "l": "Canadians are being told to have cash on hand in the event of digital disruptions, and experts say that should be enough to deal with daily expenses.",
+     "t": "2026-12-17T11:00:30.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "A company has been hacked and my data has been stolen - what should I do?",
+   "sec": "tech",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+     "h": "A company has been hacked and my data has been stolen - what should I do?",
+     "l": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+     "t": "2026-12-17T10:07:16.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "Alberta clinic that cares for high-risk pregnancies reduces patient levels amid sonographer shortage",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/alberta/article-alberta-clinic-that-cares-for-high-risk-pregnancies-reduces-patient/",
+     "h": "Alberta clinic that cares for high-risk pregnancies reduces patient levels amid sonographer shortage",
+     "l": "Hospitals in the province are competing for specialized staff with privately owned diagnostic imaging facilities",
+     "t": "2026-12-17T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "2026 will be UK's hottest year on record",
+   "sec": "science",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/ck3rg5rzn5qgo?at_medium=RSS&at_campaign=rss",
+     "h": "2026 will be UK's hottest year on record",
+     "l": "The Met Office have said we should expect hotter summers, more frequent heatwaves and more record-breaking temperatures in the coming years.",
+     "t": "2026-12-17T07:12:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Kelowna’s policing shake-up sparks concerns about crime-fighting gap",
+   "sec": "canada",
+   "score": 4.3,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12195651/kelownas-policing-shake-up-concerns-crime-fighting-gap/",
+     "h": "Kelowna’s policing shake-up sparks concerns about crime-fighting gap",
+     "l": "In Rutland, longtime resident Chris Bocskei, who also ran unsuccessfully for city council, says the leadership change has left residents wondering what comes next.",
+     "t": "2026-12-17T04:50:25.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Kelowna",
+     "d": "City in British Columbia, Canada",
+     "x": "Kelowna (  kə-LOH-nə) is a city on Okanagan Lake in the Okanagan Valley in the southern interior of British Columbia, Canada. It serves as the head office of the Regional District of Central Okanagan. The name Kelowna derives from the Okanagan word kiʔláwnaʔ, referring to a grizzly bear."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "sec": "tech",
+   "score": 4.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+     "h": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+     "l": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
+     "t": "2026-12-17T03:28:01.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "This compact 45W power bank with two built-in cables is down to $30",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+     "h": "This compact 45W power bank with two built-in cables is down to $30",
+     "l": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have.",
+     "t": "2026-12-16T20:30:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+   "sec": "tech",
+   "score": 3.7,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+     "h": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+     "l": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+     "t": "2026-12-16T19:46:55.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Ford government extends deadline for Niagara Falls casino bids – again",
+   "sec": "canada",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-niagara-falls-casino-bids-ford-government-extends-deadline/",
+     "h": "Ford government extends deadline for Niagara Falls casino bids – again",
+     "l": "Province pushed back date in hopes of attracting bids from U.S. casino operators, sources say",
+     "t": "2026-12-17T01:29:12.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Canadians should be ‘prudent and pragmatic’ in preparing for cyberattacks: Solomon",
+   "sec": "canada",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12195303/canadians-cyberattack-preparations/",
+     "h": "Canadians should be ‘prudent and pragmatic’ in preparing for cyberattacks: Solomon",
+     "l": "Prime Minister Mark Carney said the preparations Canadians must take in light of a major cyberattack are not that much different from natural disasters.",
+     "t": "2026-12-17T01:26:03.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+     "h": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+     "l": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities among ancient humans during a brutal ice age.",
+     "t": "2026-12-16T12:38:32.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "2026 expected to be UK's warmest year on record, Met Office says",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
+     "h": "2026 expected to be UK's warmest year on record, Met Office says",
+     "l": "This year is expected to beat the record average annual temperature for the second year in a row.",
+     "t": "2026-12-17T00:51:09.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+   "sec": "science",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215075924.htm",
+     "h": "Henry VIII’s trusted enforcer may have secretly saved a book he was meant to destroy",
+     "l": "Researchers have uncovered evidence that Sir John Gage, a powerful enforcer of Henry VIII’s religious reforms, secretly safeguarded a dangerous Catholic manuscript.",
+     "t": "2026-12-16T11:41:05.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+   "sec": "science",
+   "score": 2.7,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261214013834.htm",
+     "h": "Ancient Roman scrolls buried by Mount Vesuvius may finally reveal their secrets",
+     "l": "Ancient Roman scrolls buried nearly 2,000 years ago by the eruption of Mount Vesuvius may finally reveal their long-lost secrets thanks to a combination of X-ray technology, artificial intelligence, and a surprising ingredient in their…",
+     "t": "2026-12-16T12:15:43.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "Charting a comeback for one of Scotland's rarest birds",
+   "sec": "science",
+   "score": 2.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/c6205r54e8lqo?at_medium=RSS&at_campaign=rss",
+     "h": "Charting a comeback for one of Scotland's rarest birds",
+     "l": "Researchers are using statistical modelling to help understand the most effective conservation measures to protect the threatened capercaillie.",
+     "t": "2026-12-16T16:45:38.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2021",
+   "t": "a psychiatric clinic was deliberately set on fire in Osaka, Japan killing 26 people.",
+   "w": "2021 Osaka building fire"
+  },
+  {
+   "y": "2016",
+   "t": "The first victims of a mass methanol poisoning, which eventually killed more than 70 people in Irkutsk, Russia, began arriving at hospitals.",
+   "w": "2016 Irkutsk mass methanol poisoning"
+  },
+  {
+   "y": "2010",
+   "t": "Arab Spring: Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire in protest against police harassment, triggering the Tunisian revolution.",
+   "w": "Arab Spring"
+  },
+  {
+   "y": "1990",
+   "t": "American gay rights activist William E. Woods brought three same-sex couples to fill out marriage licenses in Honolulu.",
+   "w": "LGBTQ movements"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Video game addiction",
+   "wiki": "Video game addiction",
+   "oneline": "Video game addiction (VGA), also known as gaming disorder or internet gaming disorder, is generally defined as a behavioural addiction involving problematic, compulsive use of video games that results in significant impairment to an individual's ability to function in various life domains over a prolonged period of time.",
+   "desc": "Addiction to playing video games",
+   "p": [
+    "Video game addiction (VGA), also known as gaming disorder or internet gaming disorder, is generally defined as a behavioural addiction involving problematic, compulsive use of video games that results in significant impairment to an individual's ability to function in various life domains over a prolonged period of time. This and associated concepts have been the subject of considerable research, debate, and discussion among experts in several disciplines and has generated controversy within the medical, scientific, and gaming communities. Such disorders can be diagnosed when an individual engages in gaming activities at the cost of fulfilling daily responsibilities or pursuing other interests without regard for the negative consequences. As defined by the ICD-11, the main criterion for this disorder is a lack of self-control over gaming.",
+    "The World Health Organization (WHO) included gaming disorder in the 11th revision of its International Classification of Diseases (ICD). The American Psychiatric Association, while stating that there is insufficient evidence for the inclusion of internet gaming disorder as an officially recognized disorder in the fifth edition (DSM-5) of the Diagnostic and Statistical Manual of Mental Disorders published in 2013, considered it worthy of further study, thus including it in its chapter on Conditions for Further Study.",
+    "Controversy around the diagnosis includes whether the disorder is a…"
+   ],
+   "deck": "List of cognitive biases",
+   "n": 3,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Gauge block",
+   "wiki": "Gauge block",
+   "oneline": "Gauge blocks (also known as gage blocks, Johansson gauges, slip gauges, or Jo blocks) are a system for producing precision lengths.",
+   "desc": "System for producing precision lengths by stacking components",
+   "p": [
+    "Gauge blocks (also known as gage blocks, Johansson gauges, slip gauges, or Jo blocks) are a system for producing precision lengths. The individual gauge block is a metal or ceramic block that has been precision ground and lapped to a specific thickness.  Gauge blocks come in sets of blocks with a range of standard lengths.  In use, the blocks are stacked to make up a desired length (or height).",
+    "Gauge blocks were invented in 1896 by Swedish machinist Carl Edvard Johansson.  They are used as a reference for the calibration of measuring equipment used in machine shops, such as micrometers, sine bars, calipers, and dial indicators (when used in an inspection role).  Gauge blocks are the main means of length standardization used by industry.",
+    "An important feature of gauge blocks is that they can be joined together with very little dimensional uncertainty. The blocks are joined by a sliding process called wringing, which causes their ultra-flat surfaces to cling together.  A small number of gauge blocks can be used to create accurate lengths within a wide range. By using three blocks at a time taken from a set of 30 blocks, one may create any of the 1000 lengths from 3.000 to 3.999 mm in 0.001 mm steps (or .3000 to .3999 inches in 0.0001 inch steps)."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 3,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "The Holocaust",
+   "wiki": "The Holocaust",
+   "oneline": "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II.",
+   "desc": "Genocide of European Jews by Nazi Germany",
+   "p": [
+    "The Holocaust, known in Hebrew as the Shoah, was the genocide of European Jews during World War II. From 1941 to 1945, Nazi Germany and its collaborators systematically murdered around six million Jews across German-occupied Europe, approximately two-thirds of Europe's Jewish population. The murders were committed primarily through mass shootings across Eastern Europe and poison gas chambers in extermination camps, chiefly Auschwitz-Birkenau, Treblinka, Belzec, Sobibor, Chełmno and Majdanek death camps in occupied Poland. Concurrent Nazi persecutions killed millions of other non-Jewish civilians and prisoners of war (POWs); the term Holocaust is sometimes used to include the murder and persecution of non-Jewish groups, such as the Romani and Soviet POWs.",
+    "The Nazis developed their ideology based on racism and pursuit of \"living space\", and seized power in early 1933. Meant to force all German Jews to emigrate, regardless of means, the regime passed anti-Jewish laws, encouraged violence, and orchestrated a nationwide pogrom known as Kristallnacht in November 1938. After Germany's invasion of Poland in September 1939, occupation authorities began to establish ghettos to segregate Jews. Following the June 1941 invasion of the Soviet Union, 1.5 to 2 million Jews were murdered by German forces and local collaborators."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 151,
+   "of": 794,
+   "why": "Linked from Wikipedia's article on Auschwitz concentration camp, behind the story “France’s far-right to attend Auschwitz survivor tribute despite family’s objection”."
+  }
+ },
+ "words": [
+  {
+   "w": "accidental",
+   "pos": "adjective",
+   "ipa": "/ˌæk.sɪˈdɛn.tl̩/",
+   "origin": "French",
+   "sense": "Pertaining to accident and not essence; thus, inessential; incidental; secondary.",
+   "ety": "From Middle English accidental, from Anglo-Norman accidentel, Middle French accidentel, accidental, and their source, Late Latin accidēntālis; corresponding to accident + -al.",
+   "story": "Israeli strike kills 4 Nepalese peacekeepers at UN facility in Syria",
+   "etymon": "https://updownupdown.github.io/etymon/#word/accidental"
+  },
+  {
+   "w": "survivor",
+   "pos": "noun",
+   "ipa": "/sɚˈvaɪvɚ/",
+   "origin": "Latin",
+   "sense": "One who survives, especially one who survives a traumatic experience.",
+   "ety": "From survive + -or.",
+   "story": "France’s far-right to attend Auschwitz survivor tribute despite family’s objection",
+   "etymon": "https://updownupdown.github.io/etymon/#word/survivor"
+  },
+  {
+   "w": "impeachment",
+   "pos": "noun",
+   "ipa": "/ɪmˈpiːtʃ.mənt/",
+   "origin": "Latin",
+   "sense": "The act of calling into question or challenging the accuracy or propriety of something.",
+   "ety": "From Middle English empechement (“hindrance, impediment, obstacle, obstruction; legal accusation or charge; act of calling into question or discrediting; challenge to a claim or right”), and thence either: * from Middle English empechen, empeschen, empesche, enpechen, impechen (“to cause to get stuck; of a ship: to run aground; to block, obstruct; to hinder, impede; to prevent; to interfere with, harm; to criticize,…",
+   "story": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
+   "etymon": "https://updownupdown.github.io/etymon/#word/impeachment"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Syria",
+   "w": "Syria"
+  },
+  {
+   "t": "Sara Duterte",
+   "w": "Sara Duterte"
+  },
+  {
+   "t": "Howard Lutnick",
+   "w": "Howard Lutnick"
+  },
+  {
+   "t": "Nvidia",
+   "w": "Nvidia"
+  },
+  {
+   "t": "Porter Airlines",
+   "w": "Porter Airlines"
+  },
+  {
+   "t": "OpenAI",
+   "w": "OpenAI"
+  },
+  {
+   "t": "Anthropic",
+   "w": "Anthropic"
+  },
+  {
+   "t": "Kelowna",
+   "w": "Kelowna"
+  }
+ ]
+}
