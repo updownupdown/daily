@@ -1,0 +1,795 @@
+{
+ "v": 2,
+ "date": "2026-12-19",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+   "sec": "world",
+   "score": 13.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster",
+     "h": "US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster",
+     "l": "An American soldier who helped capture Venezuela’s ex-leader Nicolas Maduro and made online bets on his ouster, has been convicted of wire fraud.",
+     "t": "2026-12-19T09:56:18.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-soldier-convicted-of-wire-fraud-over-polymarket-bets-on-maduros/",
+     "h": "U.S. soldier convicted of wire fraud over Polymarket bets on Maduro’s ouster",
+     "l": "Gannon Van Dyke, who admitted to winning $400,000, acquitted of four other charges at his insider trading trial",
+     "t": "2026-12-19T01:14:50.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+     "h": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+     "l": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+     "t": "2026-12-19T00:12:39.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-soldier-convicted-of-fraud-for-polymarket-bets-on-maduro-s-capture/a-80265434?maca=en-rss-en-all-1573-rdf",
+     "h": "US soldier convicted of fraud for Polymarket bets on Maduro's capture",
+     "l": "A US soldier was accused of using his knowledge of plans to capture Venezuelan President Nicolas Maduro to make over $400,000 on Polymarket.",
+     "t": "2026-12-19T01:54:00.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Nicolás Maduro",
+     "d": "President of Venezuela from 2013 to 2026",
+     "x": "Nicolás Maduro Moros (born 23 November 1962) is a Venezuelan politician and former union leader who served as the 53rd president of Venezuela from 2013 until his capture by the United States in 2026 to face drug trafficking charges to which he pleaded not guilty."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "sec": "world",
+   "score": 13.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "h": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "l": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+     "t": "2026-12-18T23:54:54.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-luigi-mangione-sentencing-federal-charges-killing-unitedhealthcare-ceo/",
+     "h": "Luigi Mangione sentenced to more than 35 years in prison for killing of health care CEO",
+     "l": "The 28-year-old tells judge that he has no one to blame but himself in the shooting of Brian Thompson",
+     "t": "2026-12-18T11:46:22.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing",
+     "h": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
+     "l": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
+     "t": "2026-12-18T21:37:37.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-for-health-care-ceo-s-killing/a-80263160?maca=en-rss-en-all-1573-rdf",
+     "h": "Luigi Mangione sentenced to 35 years for health care CEO's killing",
+     "l": "Luigi Mangione had admitted to stalking and killing UnitedHealthcare executive Brian Thompson in 2024. The killing underscored widespread frustration with the US health care system.",
+     "t": "2026-12-18T21:30:00.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Luigi Mangione",
+     "d": "American killer (born 1998)",
+     "x": "Luigi Nicholas Mangione (  MAN-jee-OH-nee; born May 6, 1998) is an American man who shot and killed Brian Thompson, the CEO of UnitedHealthcare, in 2024.\nBorn and raised in the U.S. state of Maryland, Mangione attended the University of Pennsylvania and became a software engineer. Citing severe back pain and disillusionment with the U.S."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "US says thousands of Somali refugees could be deported",
+   "sec": "world",
+   "score": 10.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+     "h": "US says thousands of Somali refugees could be deported",
+     "l": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+     "t": "2026-12-19T07:27:23.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+     "h": "Trump administration moves to deport 4,400 Somali refugees",
+     "l": "The US is moving to deport Somalis who arrived as refugees but who have not yet acquired green cards. Critics say many Somalis have waited for months on green cards that federal authorities \"have refused to process.\"",
+     "t": "2026-12-19T07:00:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss",
+     "h": "Somali refugees in the US face deportation under new plans",
+     "l": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
+     "t": "2026-12-19T08:27:11.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s4",
+   "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+   "sec": "world",
+   "score": 9.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+     "h": "Ukraine strikes Russian bridge to Crimea, Russia says",
+     "l": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+     "t": "2026-12-19T05:13:33.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ukraine-strikes-kerch-bridge-crimea/",
+     "h": "Ukraine hits Russian bridge to Crimea again, a week before U.S.-negotiated holiday ceasefire",
+     "l": "Putin has responded to earlier strikes on the bridge with threats to hit back hard",
+     "t": "2026-12-18T12:36:45.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine",
+     "h": "Southeast Asians 'tricked' into fighting for Russia in Ukraine",
+     "l": "Hundreds of men from Southeast Asia are now serving in the Russian army, and families across the region are urging their governments to bring them home. Many say they were lured with false promises of safe jobs.",
+     "t": "2026-12-18T16:10:16.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Crimea",
+     "d": "Peninsula in Europe",
+     "x": "Crimea (  kry-MEE-ə) is a peninsula in Eastern Europe, on the northern coast of the Black Sea, almost entirely surrounded by the Black Sea and the smaller Sea of Azov. The Isthmus of Perekop connects the peninsula to Russian occupied Kherson Oblast in mainland Ukraine. To the east, the Crimean Bridge, constructed in 2018, spans the Strait of Kerch, linking the peninsula with Krasnodar Krai in Russia."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Powerful floods leave 11 dead and more missing in Ecuador",
+   "sec": "world",
+   "score": 7.7,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss",
+     "h": "Powerful floods leave 11 dead and more missing in Ecuador",
+     "l": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
+     "t": "2026-12-19T10:17:20.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+     "h": "Several dead and many missing after floods in Ecuador",
+     "l": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said.",
+     "t": "2026-12-19T05:58:46.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Ecuador",
+     "d": "Country in South America",
+     "x": "Ecuador, officially the Republic of Ecuador, is a country in northwestern South America, bordered by Colombia on the north, Peru on the east and south, and the Pacific Ocean on the west. It also includes the Galápagos Province which contains the Galápagos Islands in the Pacific, about 1,000 kilometers (540 nmi; 620 mi) west of the mainland. The country's capital is Quito, and the largest city is Guayaquil."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+   "sec": "world",
+   "score": 7.7,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+     "h": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+     "l": "While hosting South Korea's president, US President Donald Trump said he expected to meet with Kim Jong Un. He also threatened to withdraw US troops from South Korea unless the governments reach a deal over costs.",
+     "t": "2026-12-19T09:22:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+     "h": "Trump threatens to pull US troops from South Korea over trade deficit",
+     "l": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
+     "t": "2026-12-19T08:55:02.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Kim Jong Un",
+     "d": "Leader of North Korea since 2011",
+     "x": "Kim Jong Un (born 8 January c. 1982–1984) is a North Korean politician and dictator who has been serving as the supreme leader of North Korea since 2011, following the death of his father, Kim Jong Il. He is the third ruler from the Kim family to lead the country, which was founded by his grandfather Kim Il Sung."
+    },
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "'Yes, we Cannes': French right finds a new free market star",
+   "sec": "world",
+   "score": 7.3,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star",
+     "h": "'Yes, we Cannes': French right finds a new free market star",
+     "l": "French right-winger David Lisnard, who pushes for free markets and social conservatism, has caused a stir by surging into third place in the country's presidential election race.",
+     "t": "2026-12-19T09:43:36.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss",
+     "h": "Who is David Lisnard, the Cannes mayor shaking up French presidential race?",
+     "l": "His pledges to slash public spending and tighten immigration rules are drawing voters from France’s traditional right.",
+     "t": "2026-12-19T06:19:27.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Cannes",
+     "d": "City in Provence-Alpes-Côte d'Azur, France",
+     "x": "Cannes is a resort city located on the French Riviera. It is located in the Alpes-Maritimes department of Provence-Alpes-Côte d'Azur, and is the host city of the annual Cannes Film Festival, Midem, and Cannes Lions International Festival of Creativity. The city is known for its association with the rich and famous, its luxury hotels and restaurants, and for several conferences."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "U.S. House Democratic Leader Hakeem Jeffries unveils agenda for first 100 hours of new Congress",
+   "sec": "world",
+   "score": 6.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/business/article-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+     "h": "U.S. House Democratic Leader Hakeem Jeffries unveils agenda for first 100 hours of new Congress",
+     "l": "Challenge ahead for Democrats will be showing voters they are capable of delivering on affordability issues that fuelled the election",
+     "t": "2026-12-18T18:32:15.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss",
+     "h": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+     "l": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+     "t": "2026-12-19T07:49:57.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Hakeem Jeffries",
+     "d": "American politician (born 1970)",
+     "x": "Hakeem Sekou Jeffries (born August 4, 1970) is an American politician and attorney serving since 2013 as the U.S. representative for New York's 8th congressional district. A member of the Democratic Party, he has served as leader of the House Democratic Caucus and House minority leader since 2023.\nBorn in Brooklyn, Jeffries graduated from Binghamton University, Georgetown University, and New York University School…"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+   "sec": "world",
+   "score": 6.2,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+     "h": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+     "l": "Hundreds of mourners, including New York City Mayor Zohran Mamdani, attended the funeral of Chinese immigrant Jacky Liang, who died from injuries sustained during a brutal attack by teenagers on a subway platform.",
+     "t": "2026-12-19T03:22:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss",
+     "h": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+     "l": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+     "t": "2026-12-18T19:55:02.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s10",
+   "title": "Montreal-born screen star Geneviève Bujold dies at age 84",
+   "sec": "canada",
+   "score": 5.9,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12198629/genevieve-bujold-dead/",
+     "h": "Montreal-born screen star Geneviève Bujold dies at age 84",
+     "l": "Quebec screen star Geneviève Bujold, who earned accolades for her leading role in the 1969 historical drama \"Anne of the Thousand Days,\" has died.",
+     "t": "2026-12-18T18:58:29.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-genevieve-bujold-actress-anne-of-the-thousand-days-dies-at-84/",
+     "h": "Geneviève Bujold, Oscar-nominated star of Anne of the Thousand Days, dies at age 84",
+     "l": "Montreal-born actress’s career spanned more than 50 years, and included roles in Brian De Palma’s Obsession and David Cronenberg’s Dead Ringers",
+     "t": "2026-12-18T22:12:09.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Geneviève Bujold",
+     "d": "Canadian actress (1942–2026)",
+     "x": "Geneviève Bujold (French pronunciation: [ʒənvjɛv byʒo]; July 1, 1942 – December 18, 2026) was a Canadian actress. For her portrayal of Anne Boleyn in the period drama film Anne of the Thousand Days (1969), Bujold received a nomination for the Academy Award for Best Actress."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "British PM Burnham’s plan to scrap House of Lords prompts rare intervention by King",
+   "sec": "world",
+   "score": 5.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-uk-burnham-house-of-lords-senate-king-concerns/",
+     "h": "British PM Burnham’s plan to scrap House of Lords prompts rare intervention by King",
+     "l": "Prime Minister said he wanted to scrap the House of Lords, the unelected upper chamber which dates back to the Middle Ages, and replace it with elected Senate",
+     "t": "2026-12-18T12:04:02.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords",
+     "h": "Britain's prime minister proposes abolishing the unelected House of Lords",
+     "l": "Prime Minister Andy Burnham wants to replace the 700-year-old upper house of Parliament with an elected \"Senate of the Nations and Regions.\"",
+     "t": "2026-12-18T09:06:24.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Inside the rescue of a Nova Scotian sailor from the Atlantic",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-nova-scotia-sailor-rescue-new-york-air-national-guard/",
+     "h": "Inside the rescue of a Nova Scotian sailor from the Atlantic",
+     "l": "New York Air National Guard mobilized a plane, helicopter and 19 people to bring him to safety",
+     "t": "2026-12-19T11:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Atlantic Ocean",
+     "d": "Oceanic division",
+     "x": "The Atlantic Ocean is the second largest of the world's five oceans, with an area of about 85,133,000 square kilometers (32,870,000 sq mi). It covers approximately 17% of Earth's surface and about 24% of its water surface area. During the Age of Discovery, it was known for separating the New World of the Americas (North America and South America) from the Old World of Afro-Eurasia (Africa, Asia, and Europe)."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "As lithium-ion battery fires rise, this Toronto neighbourhood fears the worst is yet to come",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-lithium-ion-battery-fires-toronto-ebikes-electric-scooters-risk/",
+     "h": "As lithium-ion battery fires rise, this Toronto neighbourhood fears the worst is yet to come",
+     "l": "Electric scooters and e-bikes are an economic lifeline for many in St. James Town, but they pose a growing danger in densely populated areas",
+     "t": "2026-12-19T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s14",
+   "title": "Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
+   "sec": "canada",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-what-is-build-canada-homes-really-building/",
+     "h": "Can Build Canada Homes actually deliver 200,000 homes over the next decade?",
+     "l": "New techniques may help solve the housing crisis. But they will be nothing without more money, a sense of urgency and political courage",
+     "t": "2026-12-19T10:15:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Build Canada Homes",
+     "d": "Public agency in Canada",
+     "x": "Build Canada Homes (BCH; French: Maisons Canada; MC) is a special operating agency within Housing, Infrastructure and Communities Canada (HICC) created to build and finance affordable housing in Canada. It was launched on September 14, 2025."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "Kelowna RCMP leadership change raises questions about transparency",
+   "sec": "canada",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12199119/kelowna-rcmp-leadership-change-questions-transparency/",
+     "h": "Kelowna RCMP leadership change raises questions about transparency",
+     "l": "\"Having somebody removed for speaking out is a chilling effect that everyone should take note of,\" said Chris Voller, regional vice-president for the National Police Federation.",
+     "t": "2026-12-19T04:27:53.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Kelowna",
+     "d": "City in British Columbia, Canada",
+     "x": "Kelowna (  kə-LOH-nə) is a city on Okanagan Lake in the Okanagan Valley in the southern interior of British Columbia, Canada. It serves as the head office of the Regional District of Central Okanagan. The name Kelowna derives from the Okanagan word kiʔláwnaʔ, referring to a grizzly bear."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+   "sec": "science",
+   "score": 4.4,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261217005639.htm",
+     "h": "Honeybee semen contains a secret weapon against a deadly parasite",
+     "l": "Scientists have uncovered a surprising natural defense that could help protect honeybees from a deadly fungal parasite threatening colonies worldwide.",
+     "t": "2026-12-19T04:11:40.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "University of Toronto to pilot new medical curriculum on menopause care",
+   "sec": "canada",
+   "score": 4.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-university-of-toronto-pilot-new-medical-curriculum-on-menopause-care/",
+     "h": "University of Toronto to pilot new medical curriculum on menopause care",
+     "l": "Physician residents at U of T’s medical school will see their curriculum revamped to include mature women’s health beginning next year",
+     "t": "2026-12-19T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+   "sec": "tech",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+     "h": "Linux app support fixes one of the Googlebooks’ biggest problems",
+     "l": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers.",
+     "t": "2026-12-18T23:47:42.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s19",
+   "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+   "sec": "tech",
+   "score": 4,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+     "h": "Chemists turn carbon dioxide from the air into recyclable plastic",
+     "l": "During recycling, the carbon dioxide gets captured into a mineral.",
+     "t": "2026-12-18T23:23:02.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "How powerful forces near Japan helped rip Baja California away from Mexico",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261214215233.htm",
+     "h": "How powerful forces near Japan helped rip Baja California away from Mexico",
+     "l": "Powerful tectonic forces near Japan may have helped tear Baja California away from mainland Mexico nearly 12 million years ago.",
+     "t": "2026-12-19T02:35:19.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "The growing appeal of a handmade Christmas",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw0k6zjv51v8o?at_medium=RSS&at_campaign=rss",
+     "h": "The growing appeal of a handmade Christmas",
+     "l": "This Christmas, more people are finding value in crafting gifts and decorations from scratch.",
+     "t": "2026-12-19T07:15:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "ChatGPT’s Skydive voice control is now on Windows",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "h": "ChatGPT’s Skydive voice control is now on Windows",
+     "l": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today.",
+     "t": "2026-12-18T23:04:08.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
+     "h": "PBS station learned “important lessons” after losing access to 50TB of data",
+     "l": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+     "t": "2026-12-18T22:55:08.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "007 will return - James Bond game sequel revealed to be in the works",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
+     "h": "007 will return - James Bond game sequel revealed to be in the works",
+     "l": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
+     "t": "2026-12-18T18:08:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "h": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "l": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI.",
+     "t": "2026-12-18T22:37:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "At least 21 killed by mudslide in Peruvian Andes",
+   "sec": "science",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+     "h": "At least 21 killed by mudslide in Peruvian Andes",
+     "l": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+     "t": "2026-12-18T17:01:26.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+     "h": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+     "l": "Millennials flocked to the Mexican vacation spot during Covid, but locals say a downturn in visitors could help Tulum get back to its roots.",
+     "t": "2026-12-19T01:58:10.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+   "sec": "science",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+     "h": "One of earth’s toughest creatures could survive on Mars for over 1,000 years",
+     "l": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state.",
+     "t": "2026-12-18T12:40:54.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2016",
+   "t": "Andrei Karlov, Russia's ambassador to Turkey, was assassinated at an art gallery in Ankara.",
+   "w": "Andrei Karlov"
+  },
+  {
+   "y": "2013",
+   "t": "The European Space Agency's spacecraft Gaia was launched with the goal of constructing the largest and most precise star catalogue ever made.",
+   "w": "European Space Agency"
+  },
+  {
+   "y": "1997",
+   "t": "Titanic, the fourth-highest-grossing film of all time with a worldwide total of more than US$2.2 billion, was released in the United States.",
+   "w": "Titanic (1997 film)"
+  },
+  {
+   "y": "1997",
+   "t": "SilkAir Flight 185 crashed into the Musi River in Indonesia, killing 104 people.",
+   "w": "SilkAir Flight 185"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Pollyanna principle",
+   "wiki": "Pollyanna principle",
+   "oneline": "The Pollyanna principle (also called Pollyannaism or positivity bias) is the tendency for people to remember pleasant items more accurately than unpleasant ones.",
+   "desc": "Tendency to remember pleasant things better",
+   "p": [
+    "The Pollyanna principle (also called Pollyannaism or positivity bias) is the tendency for people to remember pleasant items more accurately than unpleasant ones. Research indicates that at the subconscious level, the mind tends to focus on the optimistic; while at the conscious level, it tends to focus on the negative. This subconscious bias is similar to the Barnum effect."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 5,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Synthetic genomics",
+   "wiki": "Synthetic genomics",
+   "oneline": "Synthetic genomics is a nascent field of synthetic biology that uses aspects of genetic modification on pre-existing life forms, or artificial gene synthesis to create new DNA or entire lifeforms.",
+   "desc": "Field of synthetic biology",
+   "p": [
+    "Synthetic genomics is a nascent field of synthetic biology that uses aspects of genetic modification on pre-existing life forms, or artificial gene synthesis to create new DNA or entire lifeforms."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 5,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Grief",
+   "wiki": "Grief",
+   "oneline": "Grief is the response to the loss of something deemed important, in particular the death of a person or animal to which a bond or affection was formed.",
+   "desc": "Response to loss in humans and other animals",
+   "p": [
+    "Grief is the response to the loss of something deemed important, in particular the death of a person or animal to which a bond or affection was formed. Although conventionally focused on the emotional response to loss, grief also has physical, cognitive, behavioral, social, cultural, spiritual, political and philosophical dimensions. While the terms are often used interchangeably, bereavement refers to the state of loss, while grief is the reaction to that loss.",
+    "The grief associated with death is familiar to most people, but individuals grieve in connection with a variety of losses throughout their lives, such as unemployment, ill health or the end of a relationship. Loss can be categorized as either physical or abstract; physical loss is related to something that the individual can touch or measure, such as losing a spouse through death, while other types of loss are more abstract, possibly relating to aspects of a person's social interactions.",
+    "Modern research has moved beyond rigid stage-based models, such as Kübler-Ross's five stages, toward more flexible frameworks. One influential approach is Simon Shimshon Rubin's Two-Track Model of Bereavement, which focuses on both day-to-day functioning and the evolving emotional relationship with the deceased."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 5,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "testimony",
+   "pos": "noun",
+   "ipa": "/ˈtɛstɪmoʊni/",
+   "origin": "Latin",
+   "sense": "Statements made by a witness in court.",
+   "ety": "PIE word *tréyes Inherited from Middle English testimonie, from Old French testimonie, from Latin testimōnium (“testimony”).",
+   "story": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "etymon": "https://updownupdown.github.io/etymon/#word/testimony"
+  },
+  {
+   "w": "persistent",
+   "pos": "adjective",
+   "ipa": "/pɚˈsɪstənt/",
+   "origin": "Latin",
+   "sense": "Obstinately refusing to give up or let go.",
+   "ety": "From Latin persistentem, present participle of persistō (“continue steadfastly”). By surface analysis, persist + -ent.",
+   "story": "US says thousands of Somali refugees could be deported",
+   "etymon": "https://updownupdown.github.io/etymon/#word/persistent"
+  },
+  {
+   "w": "conservatism",
+   "pos": "noun",
+   "ipa": "/kənˈsɝvətɪzəm/",
+   "origin": "Latin",
+   "sense": "A political philosophy that advocates traditional values.",
+   "ety": "Either irregularly from conservative + -ism or from conservate + -ism; ultimately from Latin cōnservāre (“to conserve; to keep, guard, observe”).",
+   "story": "'Yes, we Cannes': French right finds a new free market star",
+   "etymon": "https://updownupdown.github.io/etymon/#word/conservatism"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Luigi Mangione",
+   "w": "Luigi Mangione"
+  },
+  {
+   "t": "Crimea",
+   "w": "Crimea"
+  },
+  {
+   "t": "Ecuador",
+   "w": "Ecuador"
+  },
+  {
+   "t": "Kim Jong Un",
+   "w": "Kim Jong Un"
+  },
+  {
+   "t": "Cannes",
+   "w": "Cannes"
+  },
+  {
+   "t": "Hakeem Jeffries",
+   "w": "Hakeem Jeffries"
+  },
+  {
+   "t": "Geneviève Bujold",
+   "w": "Geneviève Bujold"
+  },
+  {
+   "t": "Build Canada Homes",
+   "w": "Build Canada Homes"
+  },
+  {
+   "t": "Kelowna",
+   "w": "Kelowna"
+  }
+ ]
+}
