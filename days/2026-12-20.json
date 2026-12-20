@@ -1,0 +1,807 @@
+{
+ "v": 2,
+ "date": "2026-12-20",
+ "refreshed": "Gathered at 6:03 AM from 9 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+   "sec": "world",
+   "score": 16.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+     "h": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+     "l": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+     "t": "2026-12-20T09:24:29.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "h": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "l": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up…",
+     "t": "2026-12-20T06:27:11.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-thousands-anti-government-protests-israel-largest-rally-since-prime/",
+     "h": "Thousands gather for anti-government protests in Israel in largest rally since Eisenkot took office",
+     "l": "Former prime minister Benjamin Netanyahu, who has encouraged the demonstrations, addressed the protest by livestream",
+     "t": "2026-12-19T21:51:35.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/israel-protests-turn-violent-as-netanyahu-seeks-eisenkot-ouster/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "h": "Israel protests turn violent as Netanyahu seeks Eisenkot ouster",
+     "l": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of Prime Minister Gadi Eisenkot.",
+     "t": "2026-12-20T03:30:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests",
+     "h": "Israel PM vows no 'surrender' after violent anti-government protests",
+     "l": "Israeli Prime Minister Gadi Eisenkot vowed on Sunday he would \"not surrender\" after protests against his government the night before descended into chaotic violence.",
+     "t": "2026-12-20T09:52:08.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Gadi Eisenkot",
+     "d": "Prime Minister of Israel since 2026",
+     "x": "Gad \"Gadi\" Eisenkot (Hebrew: גָּדִ אַיזֶנקוֹט, romanized: Gad Ayznkot, Moroccan Arabic: ݣاد أزنكوض, romanized: Gād ʾAznkūḍ; born 19 May 1960) is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Vance faces mixed reactions at Turning Point as he considers running for president",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-jd-vance-turning-point-conference-presidential-run/",
+     "h": "Vance faces mixed reactions at Turning Point as he considers running for president",
+     "l": "U.S. Vice-President seemingly previewing message he’d offer as candidate in burst of public appearances",
+     "t": "2026-12-19T14:30:49.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss",
+     "h": "JD Vance booed and heckled at conservative conference in Arizona",
+     "l": "US Vice President JD Vance was heckled at the conservative ‘AmericaFest’ conference in Arizona.",
+     "t": "2026-12-20T10:34:46.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss",
+     "h": "Vance calls out hecklers as he's booed at conservative conference",
+     "l": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+     "t": "2026-12-20T04:15:07.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Turning Point USA",
+     "d": "American conservative nonprofit organization",
+     "x": "Turning Point USA, Inc. (TPUSA) is an American nonprofit organization that advocates for conservative politics on high school, college, and university campuses. It was founded in 2012 by Charlie Kirk and Bill Montgomery."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+   "sec": "world",
+   "score": 10.4,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/australia-s-home-affairs-department-hit-in-latest-cyberattack/a-80267318?maca=en-rss-en-all-1573-rdf",
+     "h": "Australia's Home Affairs Department hit in latest cyberattack",
+     "l": "Australia's Home Affairs department has reported a \"cyber incident\" affecting \"non-core online services.\" The country has seen a recent wave of cyberattacks that have disrupted banking and breached confidential data.",
+     "t": "2026-12-20T07:13:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss",
+     "h": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+     "l": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+     "t": "2026-12-20T05:26:43.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss",
+     "h": "Cyberattack hits Australia’s Home Affairs Department",
+     "l": "Department says it is \"responding ​to a cyber incident affecting a limited number of non-core online services\".",
+     "t": "2026-12-20T09:04:55.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Department of Home Affairs (Australia)",
+     "d": "Australian Government interior ministry",
+     "x": "The Department of Home Affairs is a department of state of the Australian federal government responsible for national security, protective services, emergency management, border control, immigration, refugees, citizenship, transport security and multicultural affairs."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Bangladesh deploys thousands of security personnel after protest deaths",
+   "sec": "world",
+   "score": 10.4,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/bangladesh-deploys-thousands-of-security-personnel-after-protest-deaths",
+     "h": "Bangladesh deploys thousands of security personnel after protest deaths",
+     "l": "Bangladesh deployed thousands of security personnel Sunday after eight people were killed in clashes involving supporters of ousted prime minister Sheikh Hasina ahead of her possible return from exile.",
+     "t": "2026-12-20T10:28:20.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/bangladesh-6-killed-in-clashes-with-supporters-of-ousted-pm-hasina/a-80266899?maca=en-rss-en-all-1573-rdf",
+     "h": "Bangladesh: 6 killed in clashes with supporters of ousted PM Hasina",
+     "l": "The clashes between security forces and supporters of ousted Prime Minister Sheikh Hasina also injured more than 50 people, as protesters blocked highways, demanding her return from exile in India.",
+     "t": "2026-12-19T18:57:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-bangladesh-clashes-ousted-prime-minister-sheikh-hasina/",
+     "h": "Six killed in Bangladesh clashes over ousted leader’s possible return from exile",
+     "l": "More than 50 people were injured in violence between security forces and supporters of Sheikh Hasina",
+     "t": "2026-12-19T17:01:32.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Bangladesh",
+     "d": "Country in South Asia",
+     "x": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia. It is the eighth-most populous country in the world with a population of almost 180 million within an area of 148,461 square kilometres (57,321 sq mi), making it one of the most densely populated countries on Earth. Bangladesh shares land borders with India to the north, west, and east, and Myanmar to the southeast."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+   "sec": "world",
+   "score": 10.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-romania-russia-drone-attacks-ships-black-sea/",
+     "h": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+     "l": "A string of incidents off coasts of NATO members Romania, Bulgaria have left dozens dead or missing since October",
+     "t": "2026-12-19T15:56:58.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea",
+     "h": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+     "l": "Romanian President Nicusor Dan said Saturday that Russia was responsible for drone attacks on three commercial vessels in the Black Sea, as concerns grow that Moscow might seek escalation with Europe to undermine its support for Ukraine.",
+     "t": "2026-12-20T10:02:02.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/romania-says-russia-is-targeting-ships-in-black-sea-drone-attacks/a-80266664?maca=en-rss-en-all-1573-rdf",
+     "h": "Romania says Russia is targeting ships in Black Sea drone attacks",
+     "l": "Romania accuses Russia of targeting three merchant ships in Black Sea drone attacks, setting one vessel ablaze. An F-16 fighter jet also shot down a drone in Romanian airspace amid rising tensions.",
+     "t": "2026-12-19T16:48:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Black Sea",
+     "d": "Eurasian sea northeast of the Mediterranean",
+     "x": "The Black Sea is a marginal sea located between Europe and Asia, east of the Balkans, south of the East European Plain, west of the Caucasus, and north of Anatolia. It is bordered by Bulgaria, Georgia, Romania, Russia, Turkey, and Ukraine. The Black Sea is supplied by major rivers, principally the Danube, Dnieper and Dniester."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+   "sec": "world",
+   "score": 6.9,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/war-in-ukraine-russian-drones-have-turned-kramatorsk-into-a-kill-zone",
+     "h": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone",
+     "l": "Kramatorsk, in eastern Ukraine, is the latest city to be gradually swallowed by a widening kill zone spanning up to 30 kilometers (19 miles) on both sides where drones fire on anything that moves.",
+     "t": "2026-12-20T10:14:56.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/video-in-this-ukrainian-city-drones-fire-on-anything-that-moves/",
+     "h": "In this Ukrainian city, drones fire on anything that moves",
+     "l": "Kramatorsk in eastern Ukraine is increasingly exposed to Russian drone attacks, with only about 13,000 residents remaining in the city once home to 150,000 people.",
+     "t": "2026-12-19T13:51:57.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s7",
+   "title": "Serbia seeks international help for probe into deadly blasts at explosives factory",
+   "sec": "world",
+   "score": 6.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-serbia-explosives-factory-blast-investigation-international-help/",
+     "h": "Serbia seeks international help for probe into deadly blasts at explosives factory",
+     "l": "Officials have not ruled out sabotage in incident that killed 16 people, injured more than 1,700",
+     "t": "2026-12-19T19:01:22.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt",
+     "h": "US believes Russia was behind Serbia explosives factory blast (NYT)",
+     "l": "US intelligence believes Russia's military spy agency was responsible for a deadly blast at an explosives factory in Serbia, the New York Times reported on Saturday as Belgrade sought international help for an investigation.",
+     "t": "2026-12-20T10:10:31.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Serbia",
+     "d": "Country in Southeastern and Central Europe",
+     "x": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe. It is bordered by Hungary to the north, Romania to the northeast, Bulgaria to the southeast, North Macedonia to the south, Croatia to the northwest, Bosnia and Herzegovina to the west, Montenegro to the southwest, and it also claims a border with Albania through the disputed territory of Kosovo.\nSerbia has about…"
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Ottawa to cover care for civilian firefighters who responded to CFB Wainwright, Defence Minister says",
+   "sec": "canada",
+   "score": 6.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-civilian-firefighters-october-cfb-wainwright-fire-defence-minister/",
+     "h": "Ottawa to cover care for civilian firefighters who responded to CFB Wainwright, Defence Minister says",
+     "l": "Federal government will cover full costs of psychological assessment, counselling and therapy, and treatment for post-traumatic stress and other operational stress injuries",
+     "t": "2026-12-19T21:39:01.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12199637/cfb-wainwright-firefighters-trauma-care/",
+     "h": "Ottawa will now pay for CFB Wainwright firefighters’ trauma care: McGuinty",
+     "l": "In a statement posted to social media Saturday, Defence Minister David McGuinty said anyone who has already paid for their care will be reimbursed in full.",
+     "t": "2026-12-19T18:07:46.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "CFB Wainwright",
+     "d": "Military base in Denwood, Alberta, Canada",
+     "x": "3rd Canadian Division Support Base Detachment Wainwright, commonly referred to as Canadian Forces Base Wainwright or CFB Wainwright, is a Canadian Forces base in Denwood, Alberta, adjacent to the town of Wainwright."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+   "sec": "world",
+   "score": 6.1,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/melania-trump-accuses-lawmaker-of-lies-about-epstein-files/a-80267201?maca=en-rss-en-all-1573-rdf",
+     "h": "Melania Trump accuses lawmaker of 'lies' about Epstein files",
+     "l": "The US First Lady's rebuke comes days after Congress voted to override President Donald Trump's veto of legislation concerning the release of additional files related to the late sex offender Jeffrey Epstein.",
+     "t": "2026-12-20T00:26:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+     "h": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+     "l": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+     "t": "2026-12-19T20:38:17.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Melania Trump",
+     "d": "First Lady of the United States (2017–2021; since 2025)",
+     "x": "Melania Knauss Trump (born Melanija Knavs; April 26, 1970) is a Slovenian and American former model serving as the first lady of the United States since 2025, a role she previously held from 2017 to 2021 as the third wife of Donald Trump, the 45th and 47th president of the United States."
+    },
+    {
+     "t": "Jeffrey Epstein",
+     "d": "American financier and child sex offender (1953–2019)",
+     "x": "Jeffrey Edward Epstein (January 20, 1953 – August 10, 2019) was an American financier and child sex offender. He began his career as a math and physics teacher at the Dalton School in New York City, before entering the banking and finance sector. Over several decades, Epstein made much of his fortune providing tax and estate services to billionaires, and cultivated an elite social circle of prominent individuals."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Chile suspends Anglo American copper mine after pollution spill",
+   "sec": "world",
+   "score": 5.7,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/chile-suspends-anglo-american-copper-mine-after-pollution-spill/a-80267091?maca=en-rss-en-all-1573-rdf",
+     "h": "Chile suspends Anglo American copper mine after pollution spill",
+     "l": "Chile has suspended operations at Anglo American's Los Bronces copper mine for 10 days after pollution spills contaminated a river near Santiago, prompting regulatory charges and a criminal investigation.",
+     "t": "2026-12-19T21:30:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+     "h": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+     "l": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+     "t": "2026-12-19T19:07:20.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Anglo American plc",
+     "d": "British multinational mining company",
+     "x": "Anglo American plc is a British multinational mining company with headquarters in London, England. It is the world's largest producer of platinum, representing approximately 40 percent of global output, as well as being a major producer of diamonds, copper, nickel, iron ore, polyhalite and steelmaking coal. The company has operations in Africa, Asia, Australia, Europe, North America and South America."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Crowds in France defy protest restrictions as 70,000 police are deployed",
+   "sec": "world",
+   "score": 5.2,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-france-imposes-restrictions-police-more-protests/",
+     "h": "Crowds in France defy protest restrictions as 70,000 police are deployed",
+     "l": "370 people were arrested across the country as people rallied over cost of living and other concerns",
+     "t": "2026-12-19T13:15:22.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students",
+     "h": "🔴 Live: 73,000 people take to the streets across France amid high police presence",
+     "l": "",
+     "t": "2026-12-19T18:25:32.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+   "sec": "world",
+   "score": 5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/asia-pacific/20261220-more-than-120-migrants-from-myanmar-bangladesh-found-on-uninhabited-thai-island",
+     "h": "More than 120 migrants from Myanmar, Bangladesh found on uninhabited Thai island",
+     "l": "Thai police are investigating possible human trafficking after discovering 122 people from Bangladesh and Myanmar, among them members of the persecuted Rohingya minority, on an island near the tourist hotspot of Krabi.",
+     "t": "2026-12-20T11:00:27.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Myanmar",
+     "d": "Country in Southeast Asia",
+     "x": "Myanmar, officially the Republic of the Union of Myanmar and also referred to as Burma (the official English name until 1989), is a country in northwest Southeast Asia. It is the largest country by area in Mainland Southeast Asia and had a population of about 51 million at the time of 2024 census."
+    },
+    {
+     "t": "Bangladesh",
+     "d": "Country in South Asia",
+     "x": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia. It is the eighth-most populous country in the world with a population of almost 180 million within an area of 148,461 square kilometres (57,321 sq mi), making it one of the most densely populated countries on Earth. Bangladesh shares land borders with India to the north, west, and east, and Myanmar to the southeast."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "sec": "science",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+     "h": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+     "l": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+     "t": "2026-12-20T09:23:15.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s14",
+   "title": "I asked an AI bot to make my phone calls. Here's what happened",
+   "sec": "tech",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+     "h": "I asked an AI bot to make my phone calls. Here's what happened",
+     "l": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+     "t": "2026-12-20T00:40:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "Ancient woodland purchase expands nature reserve",
+   "sec": "science",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+     "h": "Ancient woodland purchase expands nature reserve",
+     "l": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+     "t": "2026-12-20T07:05:49.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "Eyedrops recalled for sterility concerns; Health Canada says serious infection ‘unlikely’",
+   "sec": "canada",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12199831/theratears-eyedrop-recall-infection-risk/",
+     "h": "Eyedrops recalled for sterility concerns; Health Canada says serious infection ‘unlikely’",
+     "l": "Advantage Solutions Inc. is recalling all lots of TheraTears Lubricant Eye Drops saying use could run the risk of infection.",
+     "t": "2026-12-19T23:43:46.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Health Canada",
+     "d": "Government department",
+     "x": "Health Canada (HC; French: Santé Canada, SC) is the department of the Government of Canada responsible for national health policy. The department itself is also responsible for numerous federal health-related agencies, including the Canadian Food Inspection Agency (CFIA) and the Public Health Agency of Canada (PHAC), among others."
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "sec": "tech",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+     "h": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+     "l": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+     "t": "2026-12-19T21:46:30.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
+   "sec": "canada",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12199082/foothills-multisport-fieldhouse-committee/",
+     "h": "McMahon Stadium replacement could follow Foothills Fieldhouse project: Committee",
+     "l": "A city committee said Friday shovels could go in the ground on Calgary's long-awaited Foothills Multisport Fieldhouse project sometime in 2028.",
+     "t": "2026-12-19T23:04:40.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "McMahon Stadium",
+     "d": "Football stadium in Calgary, Canada",
+     "x": "McMahon Stadium ( mək-MAN) is a Canadian football stadium in Calgary, Alberta, Canada. It is owned by the University of Calgary and operated by the McMahon Stadium Society.\nThe stadium is located between the downtown core and the University of Calgary, north of 16 Avenue NW between Crowchild Trail and University Drive."
+    },
+    {
+     "t": "Foothills Stadium",
+     "d": "Baseball stadium in Calgary, Alberta, Canada",
+     "x": "Foothills Stadium, formerly Burns Stadium, was a baseball stadium in Calgary, Alberta. It was primarily used for baseball, and was formerly home to the Calgary Cannons AAA baseball club until September 2002, when the team relocated to Albuquerque, New Mexico, USA.  It was later the home field of the Calgary Vipers baseball team of the North American League.  It originally opened in 1966."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+     "h": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+     "l": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case.",
+     "t": "2026-12-19T18:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Approximately 350K people impacted by cyberattack on Alberta government",
+   "sec": "canada",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12199783/alberta-government-cyberattack-impacts-350k/",
+     "h": "Approximately 350K people impacted by cyberattack on Alberta government",
+     "l": "Premier Danielle Smith told Global News Saturday that the testing system that was breached contained both real and fictitious information that the government is sorting through.",
+     "t": "2026-12-19T22:45:02.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Alberta data breach could affect 350,000 people, provincial government says",
+   "sec": "canada",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-alberta-data-breach-personal-info-people-affected/",
+     "h": "Alberta data breach could affect 350,000 people, provincial government says",
+     "l": "Cybersecurity attack exposed information including health cards and social insurance numbers",
+     "t": "2026-12-19T20:32:35.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "City of Calgary to demolish former Greyhound bus terminal in downtown west end",
+   "sec": "canada",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12198248/calgary-greyhound-bus-terminal-demolition/",
+     "h": "City of Calgary to demolish former Greyhound bus terminal in downtown west end",
+     "l": "The City of Calgary has owned the shuttered bus terminal since Greyhound ceased operations in 2018, but the site requires environmental testing to determine next steps.",
+     "t": "2026-12-19T22:36:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Discovering birdsong's secret language during my painful year",
+   "sec": "science",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss",
+     "h": "Discovering birdsong's secret language during my painful year",
+     "l": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+     "t": "2026-12-20T00:17:49.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "sec": "tech",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+     "h": "The Verge’s 2026 holiday gift guide for kids",
+     "l": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the…",
+     "t": "2026-12-19T15:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "The year AI got better, and the backlash got worse",
+   "sec": "tech",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "h": "The year AI got better, and the backlash got worse",
+     "l": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.",
+     "t": "2026-12-19T15:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Trump aims to cement lax methane rules for oil and gas",
+   "sec": "tech",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+     "h": "Trump aims to cement lax methane rules for oil and gas",
+     "l": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+     "t": "2026-12-19T12:15:32.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Wales' longest drought in 20 years comes to an end",
+   "sec": "science",
+   "score": 2.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+     "h": "Wales' longest drought in 20 years comes to an end",
+     "l": "Parts of the country were under drought status for a total of 148 days.",
+     "t": "2026-12-19T19:17:14.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2007",
+   "t": "Pablo Picasso's Portrait of Suzanne Bloch was stolen from the São Paulo Museum of Art before being recovered about three weeks later.",
+   "w": "Pablo Picasso"
+  },
+  {
+   "y": "2004",
+   "t": "£26.5 million in cash was stolen from the headquarters of Northern Bank in Belfast, Northern Ireland, in one of the largest bank robberies in British history.",
+   "w": "Northern Bank robbery"
+  },
+  {
+   "y": "1999",
+   "t": "Portugal transferred the sovereignty over Macau, which it had administered since the mid–16th century, to China.",
+   "w": "Handover of Macau"
+  },
+  {
+   "y": "1995",
+   "t": "American Airlines Flight 965 crashed into a mountain in Buga, Colombia, killing 159 of the 163 people on board.",
+   "w": "American Airlines Flight 965"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Emotion",
+   "wiki": "Emotion",
+   "oneline": "Emotions are physical and mental states brought on by neurophysiological and neuropsychological changes, variously associated with subjective experiences such as thoughts, feelings, behavioral responses, and a degree of pleasure or displeasure.",
+   "desc": "Conscious subjective experience",
+   "p": [
+    "Emotions are physical and mental states brought on by neurophysiological and neuropsychological changes, variously associated with subjective experiences such as thoughts, feelings, behavioral responses, and a degree of pleasure or displeasure. There is no scientific consensus on a definition. Emotions are often intertwined with mood, temperament, personality, disposition, or creativity.",
+    "Studies show that emotional experiences can improve or influence creative thinking; both positive and negative emotions can support creativity under certain conditions. Research suggests that some people are more likely to engage in creative thinking or activities when they experience positive emotions and higher levels of well-being. Kaile Smith, Alan Pickering, and Joydeep Bhattacharya found that more creative adults showed higher levels of creativity during periods of positive emotion and increased well-being. According to research a positive relationship between creativity and subjective well-being suggests that emotional functioning and creativity may influence one another. Cher-Yi Tan and colleagues found that creativity was positively associated with subjective well-being among university students and working adults. These finding suggest that emotion is an important factor in understanding how creativity develops and how it is expressed.",
+    "Research on emotion has increased over the past two decades, with many fields…"
+   ],
+   "deck": "List of cognitive biases",
+   "n": 6,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Matrix (mathematics)",
+   "wiki": "Matrix (mathematics)",
+   "oneline": "In mathematics, a matrix (pl.: matrices) is a rectangular array of numbers or other mathematical objects with elements or entries arranged in rows and columns, usually satisfying certain properties of addition and multiplication.",
+   "desc": "Array of numbers",
+   "p": [
+    "In mathematics, a matrix (pl.: matrices) is a rectangular array of numbers or other mathematical objects with elements or entries arranged in rows and columns, usually satisfying certain properties of addition and multiplication.",
+    "For example,",
+    "[19−13205−6]",
+    "denotes a matrix with two rows and three columns. This is often referred to as a \"two-by-three matrix\", a \"2 × 3 matrix\", or a \"matrix of dimension 2 × 3\".",
+    "In linear algebra, matrices are used as linear maps. In geometry, matrices are used for geometric transformations (for example rotations) and coordinate changes. In numerical analysis, many computational problems are solved by reducing them to a matrix computation, and this often involves computing with matrices of huge dimensions. Matrices are used in most areas of mathematics and scientific fields, either directly, or through their use in geometry and numerical analysis.",
+    "Square matrices, matrices with the same number of rows and columns, play a major role in matrix theory. The determinant of a square matrix is a number associated with the matrix, which is fundamental for the study of a square matrix. For example, a square matrix is invertible if and only if it has a nonzero determinant. Also, the eigenvalues of a square matrix are the roots of its characteristic polynomial, det⁡(λI−A).",
+    "Matrix theory is the branch of mathematics that focuses on the study of matrices."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 6,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Syllogism",
+   "wiki": "Syllogism",
+   "oneline": "A syllogism (Ancient Greek: συλλογισμός, syllogismos, 'conclusion, inference') is a kind of logical argument that applies deductive reasoning to arrive at a conclusion based on two propositions that are asserted or assumed to be true.",
+   "desc": "Type of logical argument that applies deductive reasoning",
+   "p": [
+    "A syllogism (Ancient Greek: συλλογισμός, syllogismos, 'conclusion, inference') is a kind of logical argument that applies deductive reasoning to arrive at a conclusion based on two propositions that are asserted or assumed to be true.",
+    "In its earliest form (defined by Aristotle in his 350 BC book Prior Analytics), a deductive syllogism arises when two true premises (propositions or statements) validly imply a conclusion, or the main point that the argument aims to get across. For example, knowing that all men are mortal (major premise), and that Socrates is a man (minor premise), we may validly conclude that Socrates is mortal. Syllogistic arguments are usually represented in a three-line form:",
+    "In antiquity, two rival syllogistic theories existed: Aristotelian syllogism and Stoic syllogism. From the Middle Ages onwards, categorical syllogism and syllogism were usually used interchangeably. This article is concerned only with this historical use. The syllogism was at the core of historical deductive reasoning, whereby facts are determined by combining existing statements, in contrast to inductive reasoning, in which facts are predicted by repeated observations. Within some academic contexts, syllogism has been superseded by first-order predicate logic following the work of Gottlob Frege, in particular his Begriffsschrift (Concept Script; 1879)."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 6,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "seemingly",
+   "pos": "adverb",
+   "ipa": "/ˈsimɪŋli/",
+   "origin": "Germanic",
+   "sense": "As it appears; apparently.",
+   "ety": "From Middle English semyngly, equivalent to seeming + -ly.",
+   "story": "Vance faces mixed reactions at Turning Point as he considers running for president",
+   "etymon": "https://updownupdown.github.io/etymon/#word/seemingly"
+  },
+  {
+   "w": "exile",
+   "pos": "noun",
+   "ipa": "/ˈɛɡˌzaɪl/",
+   "origin": "Latin",
+   "sense": "The state of being banished from one's home or country.",
+   "ety": "From Middle English exil, borrowed from Old French essil, exil, from Latin exsilium, exilium (“state of exile”), derived from exsul, exul (“exiled person”).",
+   "story": "Bangladesh deploys thousands of security personnel after protest deaths",
+   "etymon": "https://updownupdown.github.io/etymon/#word/exile"
+  },
+  {
+   "w": "undermine",
+   "pos": "verb",
+   "ipa": "/ˌʌn.dɚˈmaɪn/",
+   "origin": "Germanic",
+   "sense": "To dig underneath (something), to make a passage for destructive or military purposes; to sap.",
+   "ety": "From under- + mine.",
+   "story": "Romanian President blames Russia for drone attacks against 3 ships in Black Sea",
+   "etymon": "https://updownupdown.github.io/etymon/#word/undermine"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Bangladesh",
+   "w": "Bangladesh"
+  },
+  {
+   "t": "Black Sea",
+   "w": "Black Sea"
+  },
+  {
+   "t": "Serbia",
+   "w": "Serbia"
+  },
+  {
+   "t": "CFB Wainwright",
+   "w": "CFB Wainwright"
+  },
+  {
+   "t": "Melania Trump",
+   "w": "Melania Trump"
+  },
+  {
+   "t": "Myanmar",
+   "w": "Myanmar"
+  },
+  {
+   "t": "Health Canada",
+   "w": "Health Canada"
+  },
+  {
+   "t": "McMahon Stadium",
+   "w": "McMahon Stadium"
+  }
+ ]
+}
