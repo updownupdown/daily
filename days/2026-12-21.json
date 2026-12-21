@@ -1,0 +1,778 @@
+{
+ "v": 2,
+ "date": "2026-12-21",
+ "refreshed": "Gathered at 6:03 AM from 9 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Hezbollah supporters stream into Beirut for anti-government protest",
+   "sec": "world",
+   "score": 15.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest",
+     "h": "Hezbollah supporters stream into Beirut for anti-government protest",
+     "l": "Thousands of supporters of the Lebanese militant group Hezbollah on Sunday held their largest anti-government demonstrations in weeks in Beirut as a power struggle between the two sides intensifies.",
+     "t": "2026-12-20T13:41:34.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-hezbollah-stages-largest-protest-yet-in-beirut-against-efforts-to/",
+     "h": "One killed in Beirut after Hezbollah stages protest against efforts to disarm group",
+     "l": "Iran-backed group is pressuring Lebanese authorities to reverse restrictions on its military activities",
+     "t": "2026-12-20T13:03:10.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+     "h": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+     "l": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+     "t": "2026-12-21T03:20:39.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+     "h": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+     "l": "The Iran-backed group is resisting government moves to disarm it. One person was reportedly killed and several were injured after gunfire at the end of the rally.",
+     "t": "2026-12-20T15:40:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed",
+     "h": "Shots fired at Hezbollah supporters in Beirut, at least 1 killed",
+     "l": "Shots fired at Hezbollah supporters returning from a mass protest against Lebanon's authorities in Beirut killed at least one person on Sunday.",
+     "t": "2026-12-20T15:37:00.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    },
+    {
+     "t": "Beirut",
+     "d": "Capital and largest city of Lebanon",
+     "x": "Beirut (  bay-ROOT; Arabic: بيروت, romanised: ) is the capital and largest city of Lebanon. As of 2025, Greater Beirut has a population of 2.4 million, just under half of Lebanon's population, which makes it the twelfth-largest city in the Levant region and the sixteenth-largest in the Arab world. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Thai authorities rescue 240 people, probe suspected trafficking network",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/21/thai-authorities-rescue-240-people-from-suspected-trafficking-network?traffic_source=rss",
+     "h": "Thai authorities rescue 240 people, probe suspected trafficking network",
+     "l": "Police find migrants, including Bangladeshis and members of Rohingya community, held in detention camps on Thai islands.",
+     "t": "2026-12-21T10:35:35.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/over-120-migrants-found-on-thai-island-in-human-trafficking-probe/a-80269129?maca=en-rss-en-all-1573-rdf",
+     "h": "Over 120 migrants found on Thai island in human trafficking probe",
+     "l": "Groups of migrants from Bangladesh and Myanmar were found on islands in southern Thailand. The police had earlier discovered a suspected makeshift detention camp after two men escaped from it.",
+     "t": "2026-12-21T09:00:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck9qqgn3gy10o?at_medium=RSS&at_campaign=rss",
+     "h": "Thai police launch trafficking probe as 240 foreigners found on islands",
+     "l": "The foreigners paid smugglers to go to Malaysia but were taken to a Thai camp instead, police say.",
+     "t": "2026-12-21T04:56:57.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s3",
+   "title": "Four Seasons singer Frankie Valli dies aged 92",
+   "sec": "world",
+   "score": 10.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss",
+     "h": "Four Seasons singer Frankie Valli dies aged 92",
+     "l": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
+     "t": "2026-12-21T05:35:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/lead-singer-frankie-valli-of-the-four-seasons-passes-away-aged-92",
+     "h": "Lead singer Frankie Valli of The Four Seasons passes away aged 92",
+     "l": "He was the voice behind hits such as Oh, What a Night, Can’t Take My Eyes Off You and Grease. Now, Frankie Valli, lead singer of The Four Seasons, has died at the age of 92.",
+     "t": "2026-12-21T09:25:24.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92/a-80268729?maca=en-rss-en-all-1573-rdf",
+     "h": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
+     "l": "Frankie Valli was the lead vocalist for the Four Seasons, one of the most popular pop bands of the 1960s and '70s in the United States.",
+     "t": "2026-12-21T06:02:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Frankie Valli",
+     "d": "American singer (1934–2026)",
+     "x": "Francesco Stephen Castelluccio (May 3, 1934 – December 20, 2026), better known by his stage name Frankie Valli, was an American singer and occasional actor, who was the lead vocalist of the Four Seasons as well as a successful solo artist."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "sec": "world",
+   "score": 10.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+     "h": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+     "l": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+     "t": "2026-12-21T09:41:29.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-says-fresh-strikes-on-crimean-bridge-have-fully-cut-transport/a-80268329?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
+     "l": "Ukraine says its latest attacks have fully cut transport links between Russia and Russian-occupied Crimea.",
+     "t": "2026-12-20T19:04:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ukrainian-russia-war-crimean-bridge/",
+     "h": "Ukrainian strikes halt transport across Crimean Bridge, Kyiv says",
+     "l": "Ukraine has repeatedly targeted the bridge as part of its campaign to strangle Russian logistics",
+     "t": "2026-12-20T14:55:27.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Crimean Bridge",
+     "d": "Bridge across the Kerch Strait",
+     "x": "The Crimean Bridge, also called Kerch Strait Bridge or Kerch Bridge, is a double road and rail bridge spanning the Kerch Strait between the Taman Peninsula of Krasnodar Krai in Russia and the Kerch Peninsula of Crimea. It consists of a four-lane road bridge, whose main span was destroyed in 2026 by a Ukrainian attack, and a double-track railway bridge."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "sec": "world",
+   "score": 8.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "h": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "l": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up…",
+     "t": "2026-12-20T06:27:11.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israeli-eisenkot-netanyahu-protest/",
+     "h": "Israeli PM Eisenkot condemns violent anti-government protest",
+     "l": "More than five dozen police and protesters injured during mass demonstration by Netanyahu supporters",
+     "t": "2026-12-20T14:50:56.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+     "h": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+     "l": "Thousands of supporters of former Prime Minister Benjamin Netanyahu took to the streets of Tel Aviv, demanding the removal of current PM Gadi Eisenkot. The new PM says he \"will not surrender\" to violence.",
+     "t": "2026-12-20T15:15:00.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s6",
+   "title": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+   "sec": "world",
+   "score": 7.9,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast",
+     "h": "Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast",
+     "l": "Four senior officials, including former army chief General Jean Kahwaji, were arrested on Monday by Lebanese authorities over the deadly 2020 Beirut port explosion.",
+     "t": "2026-12-21T09:50:55.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss",
+     "h": "Probe into Beirut blast arrests former military officials",
+     "l": "Judge leading highly-sensitive probe into 2020 port explosion orders four former senior military officials be detained.",
+     "t": "2026-12-21T08:28:59.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Beirut",
+     "d": "Capital and largest city of Lebanon",
+     "x": "Beirut (  bay-ROOT; Arabic: بيروت, romanised: ) is the capital and largest city of Lebanon. As of 2025, Greater Beirut has a population of 2.4 million, just under half of Lebanon's population, which makes it the twelfth-largest city in the Levant region and the sixteenth-largest in the Arab world. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+   "sec": "world",
+   "score": 6.9,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/21/iranian-expert-killed-in-a-targeted-assassination-what-do-we-know?traffic_source=rss",
+     "h": "Iranian ‘expert’ killed in a ‘targeted assassination’: What do we know?",
+     "l": "Iranian media have called it an assassination but authorities have yet to confirm the identity of the victims.",
+     "t": "2026-12-21T09:47:43.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-two-killed-in-vehicle-explosion-near-tehran-iranian-media-report/",
+     "h": "Two killed in vehicle explosion near Tehran, Iranian media report",
+     "l": "Authorities have ordered an investigation as a semi-official news agency describes the deaths as an assassination, without official confirmation",
+     "t": "2026-12-20T13:17:08.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s8",
+   "title": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
+   "sec": "world",
+   "score": 6.7,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2026/12/21/real-madrid-down-deportivo-3-0-as-mbappe-scores-twice-atletico-win?traffic_source=rss",
+     "h": "Real Madrid down Deportivo 3-0 as Mbappe scores twice, Atletico win",
+     "l": "Jose Mourinho's second-placed side moved to 43 points after overcoming a defiant Deportivo, who sit 13th on 19.",
+     "t": "2026-12-21T09:35:31.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/sport/20261221-mbapp%C3%A9-celebrates-birthday-with-2-goals-for-real-madrid-as-united-loses-again",
+     "h": "Mbappé celebrates birthday with 2 goals for Real Madrid as United loses again",
+     "l": "Football star Kylian Mbappé celebrated his 28th birthday with two goals for Real Madrid, who won 3-0 to remain eight points behind La Liga leader Barcelona on Sunday.",
+     "t": "2026-12-21T07:56:14.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Real Madrid CF",
+     "d": "Association football club in Spain",
+     "x": "Real Madrid Club de Fútbol (Spanish: [reˈal maˈðɾið ˈkluβ ðe ˈfuðβol] ; lit. 'Royal Madrid Football Club') is a Spanish professional association football club based in Madrid. The club competes in La Liga, the top tier of Spanish football.\nFounded in 1902 as Madrid Football Club, the club has traditionally worn a white home kit."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "U.S. Senate confirms more than 100 Trump nominees ahead of Democratic takeover",
+   "sec": "world",
+   "score": 6.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-senate-confirms-more-than-100-trump-nominees-ahead-of-democratic/",
+     "h": "U.S. Senate confirms more than 100 Trump nominees ahead of Democratic takeover",
+     "l": "Appointments include about two dozen ambassadors, five U.S. attorneys and several senior agency officials",
+     "t": "2026-12-20T13:53:26.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats",
+     "h": "US Senate confirms more than 100 Trump nominees before GOP loses majority",
+     "l": "The US Senate on Sunday confirmed more than 100 of President Donald Trump’s executive branch nominees, as Republicans rush to fill posts before losing control of the chamber to Democrats in January of next year.",
+     "t": "2026-12-20T14:28:03.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
+   "sec": "canada",
+   "score": 5.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12200381/missing-air-ambulance-ontario-electrical-issue-tsb/",
+     "h": "Missing Ontario air ambulance reported electrical problem before disappearance: TSB",
+     "l": "The TSB says air traffic controllers lost communication with the flight 30 seconds later as the aircraft disappeared in international waters, south of Nantucket, Massachusetts.",
+     "t": "2026-12-20T18:18:12.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/toronto/article-missing-ontario-air-ambulance-tsb/",
+     "h": "Air ambulance suffered electrical problem before disappearance, TSB says",
+     "l": "Plane owned by Ontario company was carrying six people, including four Canadians, when it went missing while flying from Bermuda to Boston in October",
+     "t": "2026-12-20T16:56:35.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s11",
+   "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+   "sec": "world",
+   "score": 5.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+     "h": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+     "l": "Ecuador’s death toll from severe flooding linked to the El Niño weather pattern has risen to 19, with rescuers continuing to search for a missing person after torrential rains devastated a coastal town for the second time in two weeks.",
+     "t": "2026-12-21T03:25:56.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss",
+     "h": "Death toll rises to 19 in Ecuador floods linked to El Nino",
+     "l": "Torrential rains in San Vicente leave one person missing and homes buried under mud, rocks and debris.",
+     "t": "2026-12-21T05:20:53.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Tired of changing clocks? 3 in 5 Canadians agree in Ipsos poll",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12198285/daylight-saving-time-changes-ipsos-poll/",
+     "h": "Tired of changing clocks? 3 in 5 Canadians agree in Ipsos poll",
+     "l": "In a new Ipsos poll exclusive to Global News that was released Monday, 59 per cent of Canadians said Canada should eliminate seasonal clock changes altogether.",
+     "t": "2026-12-21T11:00:23.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Ipsos",
+     "d": "French market research company",
+     "x": "Ipsos Group S.A. (French: [ipsos]; acronym of Institut Public de Sondage d'Opinion Secteur and inspired from the Latin expression, ipso facto) is a multinational market research and consulting firm, headquartered in Paris, France."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "sec": "tech",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "h": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "l": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+     "t": "2026-12-21T10:22:56.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "OpenAI",
+     "d": "American artificial intelligence company",
+     "x": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\nIts release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the…"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "Ontario says an unreleased report that found growing levels of problem gambling is flawed",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-ontario-unreleased-report-growing-levels-of-program-gambling-flawed/",
+     "h": "Ontario says an unreleased report that found growing levels of problem gambling is flawed",
+     "l": "A draft copy of the final report, obtained by The Globe, shows different methodological approaches finding contradictory results",
+     "t": "2026-12-21T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "Search for Ashlee Shingoose’s remains at Winnipeg landfill could end by January, says Wab Kinew",
+   "sec": "canada",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-search-for-ashlee-shingooses-remains-winnipeg-landfill-could-end/",
+     "h": "Search for Ashlee Shingoose’s remains at Winnipeg landfill could end by January, says Wab Kinew",
+     "l": "Woman from St. Theresa Point First Nation is the only victim of Winnipeg serial killer whose body has yet to be recovered",
+     "t": "2026-12-21T10:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Wab Kinew",
+     "d": "Premier of Manitoba since 2023",
+     "x": "Wabanakwut \"Wab\" Kinew (born December 31, 1981) is a Canadian politician who has served as the 25th premier of Manitoba since 2023 and the leader of the Manitoba New Democratic Party (NDP) since 2017. Kinew represents Fort Rouge in the Legislative Assembly of Manitoba and was the leader of the Opposition from 2017 until his party's victory in the 2023 provincial election.\nBefore entering politics, Kinew was an…"
+    },
+    {
+     "t": "Winnipeg",
+     "d": "Capital city of Manitoba, Canada",
+     "x": "Winnipeg ( ) is the capital and largest city of the Canadian province of Manitoba. It is centred on the confluence of the Red and Assiniboine rivers. As of 2021, Winnipeg had a city population of 749,607 and a metropolitan population of 834,678, making it Canada's sixth-largest city and eighth-largest metropolitan area."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "Sunrise vigil remembers trees felled by developers",
+   "sec": "science",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmx28822q3zpo?at_medium=RSS&at_campaign=rss",
+     "h": "Sunrise vigil remembers trees felled by developers",
+     "l": "A protest has taken place after trees and hedgerows were cut down to make room for a cycle path.",
+     "t": "2026-12-21T10:10:25.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Sunrise",
+     "d": "Time of day when the sun appears above the horizon",
+     "x": "Sunrise (or sunup) is the moment when the upper rim of the Sun appears on the horizon in the morning, at the start of the Sun path. The term can also refer to the entire process of the solar disk crossing the horizon."
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "How a young immigrant and a homeless panhandler formed an unlikely friendship",
+   "sec": "canada",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-lightweight-boxing-champion-michel-lalonde-young-immigrant/",
+     "h": "How a young immigrant and a homeless panhandler formed an unlikely friendship",
+     "l": "Aqib Rashid was amazed to learn Michel Lalonde was a boxing champion before things took a turn",
+     "t": "2026-12-21T10:07:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "sec": "tech",
+   "score": 4.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+     "h": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+     "l": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had…",
+     "t": "2026-12-21T02:03:04.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "OpenAI",
+     "d": "American artificial intelligence company",
+     "x": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\nIts release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the…"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Beavers return to Castle Howard estate",
+   "sec": "science",
+   "score": 4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6ly7yg24ddwo?at_medium=RSS&at_campaign=rss",
+     "h": "Beavers return to Castle Howard estate",
+     "l": "The mother and three kits have been transported from Scotland.",
+     "t": "2026-12-21T06:20:50.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Canada’s TSB says software flaw shut down both engines on Airbus A220",
+   "sec": "canada",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12200449/airbus-a220-tsb-investigation-software-flaw/",
+     "h": "Canada’s TSB says software flaw shut down both engines on Airbus A220",
+     "l": "The July 2021 flight landed safely in Copenhagen but a report found a software error led to both engines automatically being shut down when it landed.",
+     "t": "2026-12-20T22:36:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "The Verge’s 2026 holiday gift guide",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+     "h": "The Verge’s 2026 holiday gift guide",
+     "l": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though.",
+     "t": "2026-12-20T18:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "sec": "tech",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+     "h": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+     "l": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+     "t": "2026-12-20T12:05:36.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+   "sec": "tech",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+     "h": "Sonos’ original Ace headphones are a great buy at $120 off",
+     "l": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming.",
+     "t": "2026-12-20T14:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "The US is supercharging car dependency",
+   "sec": "tech",
+   "score": 2.6,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+     "h": "The US is supercharging car dependency",
+     "l": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET.",
+     "t": "2026-12-20T13:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+   "sec": "science",
+   "score": 2.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq7022xwgy63o?at_medium=RSS&at_campaign=rss",
+     "h": "Rare and deadly 'butcher bird' causes a stir on nature reserve",
+     "l": "The great grey shrike - not for impaling its prey to eat it later - was spotted in the Tarras Valley.",
+     "t": "2026-12-20T09:23:15.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Ancient woodland purchase expands nature reserve",
+   "sec": "science",
+   "score": 1.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckvg22q6wl24o?at_medium=RSS&at_campaign=rss",
+     "h": "Ancient woodland purchase expands nature reserve",
+     "l": "Kent Wildlife Trust says the move is about \"giving nature more space to recover and thrive\".",
+     "t": "2026-12-20T07:05:49.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2018",
+   "t": "Operatives of the British Special Boat Service boarded the container ship Grande Tema in the Thames Estuary to detain four stowaways who had threatened the crew.",
+   "w": "Special Boat Service"
+  },
+  {
+   "y": "2012",
+   "t": "Countries that were part of the Maya civilization celebrated the end-date of a 5,126-year-long cycle in the Mesoamerican Long Count calendar.",
+   "w": "Maya civilization"
+  },
+  {
+   "y": "1995",
+   "t": "In accordance with the Oslo II Accord, Israeli troops withdrew from Bethlehem in preparation for the transfer of control to the Palestinian National Authority.",
+   "w": "Oslo II Accord"
+  },
+  {
+   "y": "1994",
+   "t": "Mexico's Popocatépetl volcano, dormant for 47 years, began erupting, and is now one of the nation's most active volcanoes.",
+   "w": "Popocatépetl"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Testing effect",
+   "wiki": "Testing effect",
+   "oneline": "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving information from memory.",
+   "desc": "Memory effect in educational psychology",
+   "p": [
+    "The testing effect (also known as retrieval practice, active recall, practice testing, or test-enhanced learning) suggests long-term memory is increased when part of the learning period is devoted to retrieving information from memory. It is different from the more general practice effect, defined in the APA Dictionary of Psychology as \"any change or improvement that results from practice or repetition of task items or activities.\"",
+    "Cognitive psychologists are working with educators to look at how to take advantage of tests—not as an assessment tool, but as a teaching tool since testing prior knowledge is more beneficial for learning when compared to only reading or passively studying material (even more so when the test is more challenging for memory)."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 7,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Chronology protection conjecture",
+   "wiki": "Chronology protection conjecture",
+   "oneline": "The chronology protection conjecture is a hypothesis first proposed by Stephen Hawking that laws of physics beyond those of standard general relativity prevent time travel⁠‍— even when the latter theory states that it should be possible (such as in scenarios where faster than light travel is allowed).",
+   "desc": "Conjecture that the laws of physics prevent closed timelike curves",
+   "p": [
+    "The chronology protection conjecture is a hypothesis first proposed by Stephen Hawking that laws of physics beyond those of standard general relativity prevent time travel⁠‍— even when the latter theory states that it should be possible (such as in scenarios where faster than light travel is allowed).  The permissibility of time travel is represented mathematically by the existence of closed timelike curves in some solutions to the field equations of general relativity. The chronology protection conjecture should be distinguished from chronological censorship under which every closed timelike curve passes through an event horizon, which might prevent an observer from detecting the causal violation (also known as chronology violation)."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 7,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Model selection",
+   "wiki": "Model selection",
+   "oneline": "Model selection is the task of selecting a model from among various candidates on the basis of performance criterion to choose the best one.",
+   "desc": "Task of selecting a statistical model from a set of candidate models",
+   "p": [
+    "Model selection is the task of selecting a model from among various candidates on the basis of performance criterion to choose the best one.",
+    "In the context of machine learning and more generally statistical analysis, this may be the selection of a statistical model from a set of candidate models, given data. In the simplest cases, a pre-existing set of data is considered. However, the task can also involve the design of experiments such that the data collected is well-suited to the problem of model selection. Given candidate models of similar predictive or explanatory power, the simplest model is most likely to be the best choice (Occam's razor).",
+    "Konishi & Kitagawa (2008, p. 75) state, \"The majority of the problems in statistical inference can be considered to be problems related to statistical modeling\".  Relatedly, Cox (2006, p. 197) has said, \"How [the] translation from subject-matter problem to statistical model is done is often the most critical part of an analysis\".",
+    "Model selection may also refer to the problem of selecting a few representative models from a large set of computational models for the purpose of decision making or optimization under uncertainty.",
+    "In machine learning, algorithmic approaches to model selection include feature selection, hyperparameter optimization, and statistical learning theory."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 7,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "detention",
+   "pos": "noun",
+   "ipa": "/dɪˈtɛnʃn̩/",
+   "origin": "Latin",
+   "sense": "The act of detaining or the state of being detained; hindrance.",
+   "ety": "Borrowed from Middle French détention, from Latin detentio, detentionem. Equivalent to detain + -tion.",
+   "story": "Thai authorities rescue 240 people, probe suspected trafficking network",
+   "etymon": "https://updownupdown.github.io/etymon/#word/detention"
+  },
+  {
+   "w": "inspect",
+   "pos": "verb",
+   "ipa": "/ɪnˈspɛkt/",
+   "origin": "Latin",
+   "sense": "To examine critically or carefully; especially, to search out problems or determine condition; to scrutinize.",
+   "ety": "From Latin inspectum, past participle of inspicere (“to look into”), from in (“in”) + specere (“to look at”), equivalent to in- + -spect.",
+   "story": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
+   "etymon": "https://updownupdown.github.io/etymon/#word/inspect"
+  },
+  {
+   "w": "demonstration",
+   "pos": "noun",
+   "ipa": "/dɛmənˈstɹeɪʃən/",
+   "origin": "Latin",
+   "sense": "The act of demonstrating; showing or explaining something.",
+   "ety": "From Middle English demonstracioun, from Old French demonstration, from Latin dēmōnstrātiōnem, from dēmōnstrāre (“show or explain”), from dē- (“of or concerning”) + mōnstrāre (“show”). Morphologically demonstrate + -ion.",
+   "story": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+   "etymon": "https://updownupdown.github.io/etymon/#word/demonstration"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Hezbollah",
+   "w": "Hezbollah"
+  },
+  {
+   "t": "Beirut",
+   "w": "Beirut"
+  },
+  {
+   "t": "Frankie Valli",
+   "w": "Frankie Valli"
+  },
+  {
+   "t": "Crimean Bridge",
+   "w": "Crimean Bridge"
+  },
+  {
+   "t": "Ipsos",
+   "w": "Ipsos"
+  },
+  {
+   "t": "OpenAI",
+   "w": "OpenAI"
+  },
+  {
+   "t": "Wab Kinew",
+   "w": "Wab Kinew"
+  },
+  {
+   "t": "Winnipeg",
+   "w": "Winnipeg"
+  },
+  {
+   "t": "Sunrise",
+   "w": "Sunrise"
+  }
+ ]
+}
