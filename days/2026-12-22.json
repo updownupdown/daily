@@ -1,0 +1,824 @@
+{
+ "v": 2,
+ "date": "2026-12-22",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "sec": "world",
+   "score": 13.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+     "h": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+     "l": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
+     "t": "2026-12-22T06:54:51.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+     "h": "Nvidia scandal propels Congress to crack down on chip exports",
+     "l": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year.",
+     "t": "2026-12-21T23:05:26.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-us-house-passes-bill-for-stricter-ai-export-controls-nvidia-hearings/",
+     "h": "U.S. House passes stricter AI chip export controls in wake of Nvidia hearings",
+     "l": "The legislation is designed to maintain U.S. lead in the AI race, but could also raise risk of retaliatory action by China",
+     "t": "2026-12-21T22:36:33.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-congress-approves-restrictions-on-ai-chip-exports/a-80273290?maca=en-rss-en-all-1573-rdf",
+     "h": "US Congress approves restrictions on AI chip exports",
+     "l": "The measures aim to keep China from acquiring chips vital to the artificial intelligence industry. Beijing called the US measures \"egregious,\" and leaders in the EU and the Netherlands were also critical of the decision.",
+     "t": "2026-12-22T06:45:00.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+     "h": "Hundreds of thousands lose power in US as winter storm threatens Christmas travel",
+     "l": "Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.",
+     "t": "2026-12-22T10:46:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss",
+     "h": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+     "l": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+     "t": "2026-12-22T09:26:52.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-snow-storm-travel-pacific-northwest/",
+     "h": "Heavy rain and snow in U.S. Pacific Northwest disrupts Christmas travel, knocks out power",
+     "l": "More severe weather is forecast for the Midwest and the East during the busy Christmas travel week",
+     "t": "2026-12-21T14:04:13.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s3",
+   "title": "Famine projected in three regions of South Sudan as El Nino deepens drought",
+   "sec": "world",
+   "score": 10.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-famine-projected-south-sudan-el-nino-drought/",
+     "h": "Famine projected in three regions of South Sudan as El Nino deepens drought",
+     "l": "Rainfall in eastern and southeastern parts of South Sudan has been significantly below average, causing crop losses and killing livestock",
+     "t": "2026-12-21T23:33:02.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/22/famine-to-hit-several-areas-of-south-sudan-imminently-experts-warn?traffic_source=rss",
+     "h": "Famine to hit several areas of South Sudan imminently, experts warn",
+     "l": "Famine Review Committee expects it to occur in three largely opposition-held counties of Jonglei State.",
+     "t": "2026-12-22T07:43:20.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf",
+     "h": "UN food agency scales up efforts to prevent famine in South Sudan",
+     "l": "UN-backed food security experts have warned that famine could strike parts of South Sudan by the end of March. Renewed fighting, access to aid restrictions and funding cuts have deepened the country’s hunger crisis.",
+     "t": "2026-12-21T20:46:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "South Sudan",
+     "d": "Country in East Africa",
+     "x": "South Sudan (), officially the Republic of South Sudan (RoSS), is a landlocked country in East Africa. It is bordered by Sudan to the north, Ethiopia to the east, Kenya to the southeast, Uganda to the south, the Democratic Republic of the Congo to the southwest, and the Central African Republic to the west."
+    },
+    {
+     "t": "Famine",
+     "d": "Widespread scarcity of food",
+     "x": "A famine is a widespread scarcity of food caused by several possible factors, including, but not limited to: war, natural disasters, crop failure, widespread poverty, an economic catastrophe or government policies. This phenomenon is usually accompanied or followed by regional malnutrition, starvation, epidemic, and increased mortality."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "UN Security Council recommends senior official Catherine Pollard as caretaker secretary-general",
+   "sec": "world",
+   "score": 10.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-un-security-council-recommends-catherine-pollard-caretaker-secretary/",
+     "h": "UN Security Council recommends senior official Catherine Pollard as caretaker secretary-general",
+     "l": "Pollard, who would be the first woman to lead the UN, would serve a two-month term from Jan. 1 to Feb. 28",
+     "t": "2026-12-21T21:36:24.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss",
+     "h": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+     "l": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+     "t": "2026-12-22T09:25:20.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief",
+     "h": "Security Council picks top official Pollard as interim UN chief",
+     "l": "The United Nations Security Council voted Monday to name Catherine Pollard, a top UN official, as the world body's interim leader after the Council was unable to select a new permanent chief.",
+     "t": "2026-12-21T22:46:40.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Catherine Pollard",
+     "d": "Guyanese diplomat (born 1960)",
+     "x": "Catherine Pollard (born 1960) is a Guyanese diplomat and United Nations official who has served as Under-Secretary-General for Management Strategy, Policy and Compliance since 2019. From 2015 to 2019 she was the Under-Secretary-General for General Assembly and Conference Management, in which role she also served as Coordinator for Multilingualism."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Gadi Eisenkot to meet with Trump in Florida",
+   "sec": "world",
+   "score": 9.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida",
+     "h": "Gadi Eisenkot to meet with Trump in Florida",
+     "l": "Gadi Eisenkot is heading to Florida for his first overseas visit as Israel's new prime minister, where he is due to meet US President Donald Trump on Tuesday in a bid to strengthen ties with Israel's closest ally.",
+     "t": "2026-12-22T09:27:48.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israel-eisenkot-us-meeting-trump/",
+     "h": "Israel’s new leader heads to U.S. to rebuild ties at high-stakes meeting with Trump",
+     "l": "Eisenkot says Iran would be the main topic and stresses that Israel will do everything in its power to prevent Iran from obtaining a nuclear weapon",
+     "t": "2026-12-21T17:46:58.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss",
+     "h": "Trump to meet Israel’s Eisenkot in Florida: What to expect",
+     "l": "Israel's new prime minister faces the challenge of repairing a relationship strained by US political divisions.",
+     "t": "2026-12-22T05:00:41.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Gadi Eisenkot",
+     "d": "Prime Minister of Israel since 2026",
+     "x": "Gad \"Gadi\" Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks."
+    },
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "SpaceX successfully catches booster after Starship rocket launch",
+   "sec": "science",
+   "score": 8.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cq988y3x8d04o?at_medium=RSS&at_campaign=rss",
+     "h": "SpaceX successfully catches booster after Starship rocket launch",
+     "l": "SpaceX has successfully launched a Starship rocket and caught the Super Heavy booster on its return to Earth.",
+     "t": "2026-12-22T08:53:39.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261222-spacex-launches-starship-rocket-attempts-first-double-catch-of-booster-and-spacecraft",
+     "h": "SpaceX launches world's largest rocket, successfully catches booster",
+     "l": "SpaceX launched its giant Starship rocket from Texas on Monday, successfully catching its Super Heavy booster at the launch pad as it attempts to recover both stages of the vehicle for the first time.",
+     "t": "2026-12-22T02:16:08.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss",
+     "h": "SpaceX catches Starship booster, part one of double catch",
+     "l": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+     "t": "2026-12-22T02:33:04.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "SpaceX",
+     "d": "American aerospace and AI conglomerate",
+     "x": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is an aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas."
+    },
+    {
+     "t": "SpaceX Starship",
+     "d": "Reusable superheavy-lift general-purpose launch vehicle under development",
+     "x": "Starship is a two-stage, fully reusable, super heavy-lift launch vehicle being developed and operated by American aerospace company SpaceX. Built and launched from Starbase in Texas, it is intended as the successor to the company's Falcon 9 and Falcon Heavy rockets, and is part of SpaceX's broader reusable launch system development program."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "UN Security Council backs interim secretary-general",
+   "sec": "world",
+   "score": 7.9,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/21/nx-s1-6085739/un-security-council-backs-interim-secretary-general",
+     "h": "UN Security Council backs interim secretary-general",
+     "l": "The Security Council has failed to agree on who should replace Secretary General Antonio Guterres, so now it is suggesting a caretaker will oversee the world body starting Jan. 1.",
+     "t": "2026-12-22T04:12:42.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/un-security-council-picks-interim-chief",
+     "h": "UN Security Council picks interim chief",
+     "l": "Catherine Pollard is being described as a safe pair of hands, capable of keeping a close eye on spending. The senior UN official has been named interim leader of the UN Security Council, pending formal approval by the full General…",
+     "t": "2026-12-22T09:29:05.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s8",
+   "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+   "sec": "world",
+   "score": 7.5,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss",
+     "h": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+     "l": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+     "t": "2026-12-22T09:56:59.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+     "h": "Argentine court to rule if Maradona killed by negligent doctors",
+     "l": "The high-intensity six-month trial of Diego Maradona's medical team will come to a climax in Buenos Aires Tuesday as judges rule whether the three doctors, two nurses, and a psychologist caring for the football legend after a minor brain…",
+     "t": "2026-12-22T06:40:02.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Diego Maradona",
+     "d": "Argentine football player and manager (1960–2020)",
+     "x": "Diego Armando Maradona (30 October 1960 – 25 November 2020) was an Argentine professional football player and manager. Widely regarded as one of the greatest players of all time, he was an attacking midfielder renowned for his exceptional creativity, vision, passing, ball control, dribbling, and free-kick taking. A predominantly left-footed playmaker, he could also operate as a second striker."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+   "sec": "world",
+   "score": 7.3,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss",
+     "h": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+     "l": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+     "t": "2026-12-22T09:51:07.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-pakistan-investigation-links-barrick-mining-camp-attack-to-india/",
+     "h": "Investigation links deadly Barrick mining camp attack to India, Pakistan says",
+     "l": "Officials say the attack was orchestrated from Afghanistan as India’s Foreign Ministry dismissed the allegations as baseless",
+     "t": "2026-12-21T20:11:39.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s10",
+   "title": "Rare, massive mosaic unearthed at Alexander the Great's school",
+   "sec": "world",
+   "score": 7.3,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/rare-massive-mosaic-unearthed-at-alexander-the-great-s-school/a-80273925?maca=en-rss-en-all-1573-rdf",
+     "h": "Rare, massive mosaic unearthed at Alexander the Great's school",
+     "l": "Archaeologists working at the Royal Gymnasium site in Mieza, Greece, have uncovered what they think is one of the best examples of mosaic art from the Classical period.",
+     "t": "2026-12-22T09:21:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+     "h": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+     "l": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
+     "t": "2026-12-21T17:59:27.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s11",
+   "title": "India bans foreigners from joining anti-government protests",
+   "sec": "world",
+   "score": 7.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+     "h": "India bans foreigners from joining anti-government protests",
+     "l": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+     "t": "2026-12-22T07:46:08.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525?maca=en-rss-en-all-1573-rdf",
+     "h": "India news: New orders bar foreigners from joining protests",
+     "l": "New immigration rules prohibit foreigners and OCI cardholders from participating in anti-government protests, strikes and demonstrations. DW has more.",
+     "t": "2026-12-22T07:08:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Elon Musk, SpaceX begin distributing shares to millions of U.S. children’s investment accounts",
+   "sec": "science",
+   "score": 6.6,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-elon-musk-spacex-shares-to-us-childrens-investment-accounts/",
+     "h": "Elon Musk, SpaceX begin distributing shares to millions of U.S. children’s investment accounts",
+     "l": "The tax-advantaged accounts are designed to help American children under 18 build wealth through stock market investments",
+     "t": "2026-12-21T22:53:07.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+     "h": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+     "l": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+     "t": "2026-12-22T03:30:59.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Elon Musk",
+     "d": "Industrialist (born 1971)",
+     "x": "Elon Reeve Musk (  EE-lon; born June 28, 1971) is an  industrialist.  He is the chief executive officer (CEO) and largest shareholder of Tesla and SpaceX and has been the wealthiest person in the world since 2025, briefly becoming the only trillionaire (in terms of US dollars) in June 2026; as of December 2026, Forbes estimates his net worth to be $919 billion."
+    },
+    {
+     "t": "SpaceX",
+     "d": "American aerospace and AI conglomerate",
+     "x": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is an aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
+   "sec": "canada",
+   "score": 6.3,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12201616/2026-manitoba-recap-wab-kinew/",
+     "h": "Manitoba Premier Kinew reflects on health care, upcoming projects as 2026 wraps",
+     "l": "Global News sat down with Manitoba Premier Wab Kinew and reviewed this past year in the province, discussing the state of health care, upcoming projects and the 2027 election.",
+     "t": "2026-12-21T21:36:49.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-manitoba-chiefs-wab-kinew-ashlee-shingoose-landfill-search/",
+     "h": "Manitoba Chiefs ask Wab Kinew to explore all options before ending landfill search",
+     "l": "Search for Ashlee Shingoose’s remains likely to end in January, Manitoba Premier has said",
+     "t": "2026-12-21T22:07:15.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s14",
+   "title": "U.S. approves sale of Black Hawk helicopters to Canada as part of $1.8-billion equipment package",
+   "sec": "canada",
+   "score": 6.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-us-canada-black-hawk-helicopters-sale/",
+     "h": "U.S. approves sale of Black Hawk helicopters to Canada as part of $1.8-billion equipment package",
+     "l": "CBC News had reported that the planned acquisition of the choppers had been stalled for months by the ongoing trade war",
+     "t": "2026-12-22T00:02:39.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12201753/us-black-hawk-helicopter-sale-canada-approval/",
+     "h": "U.S. approves Black Hawk helicopter sale to Canada in $1.8B package",
+     "l": "While the U.S. has cleared the sale of the UH–60M Black Hawks, built by the Lockheed Martin division Sikorsky, the approval to proceed doesn't amount to a final contract.",
+     "t": "2026-12-21T20:52:14.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s15",
+   "title": "Emergency refills, prescriptions on paper still possible in AI cyberattack",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12201656/pharmacy-prescription-cyberattack-precautions/",
+     "h": "Emergency refills, prescriptions on paper still possible in AI cyberattack",
+     "l": "The reassurance from pharmacists come as governments and agencies are advising Canadians to stock up on things like cash should a disruption occur.",
+     "t": "2026-12-22T11:00:06.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "Darlington nuclear reactor taken offline for maintenance",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/business/article-darlington-nuclear-reactor-taken-offline-for-maintenance/",
+     "h": "Darlington nuclear reactor taken offline for maintenance",
+     "l": "Ontario’s nuclear stations are generating less power amid large-scale refurbishments and increased outage days",
+     "t": "2026-12-22T11:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Darlington",
+     "d": "Town in County Durham, England",
+     "x": "Darlington is a market town in the Borough of Darlington, County Durham, England. It lies on the River Skerne, 13 miles (21 km) west of Middlesbrough and 17 miles (27 km) south of Durham. Darlington had a population of 107,800 in the 2021 Census, making it a \"large town\" and one of the largest settlements in North East England."
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "title": "Meta Muses can now talk to each other",
+   "sec": "tech",
+   "score": 5,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+     "h": "Meta Muses can now talk to each other",
+     "l": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the…",
+     "t": "2026-12-22T10:41:22.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "White Christmas or not? How El Nino is acting like the ‘Grinch’",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12201408/white-christmas-weather-forecast-2026/",
+     "h": "White Christmas or not? How El Nino is acting like the ‘Grinch’",
+     "l": "The vast majority of Canadians will not be seeing a white Christmas this year thanks to El Niño, according to a climatologist with Environment and Climate Change Canada.",
+     "t": "2026-12-22T11:00:03.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Grinch",
+     "d": "Fictional character created by Dr. Seuss",
+     "x": "The Grinch is a character created by children's author and cartoonist Dr. Seuss. He is best known as the titular main protagonist of the 1957 children's book How the Grinch Stole Christmas!"
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "In Nova Scotia, pickled herring has been a Christmas staple for decades",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-lunenburg-nova-scotia-solomon-gundy-pickled-herring/",
+     "h": "In Nova Scotia, pickled herring has been a Christmas staple for decades",
+     "l": "Solomon Gundy was brought to Lunenburg by German settlers in the mid-18th century and remains a holiday classic",
+     "t": "2026-12-22T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "sec": "tech",
+   "score": 4.4,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+     "h": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+     "l": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+     "t": "2026-12-22T03:49:39.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "sec": "tech",
+   "score": 4.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+     "h": "US passes bill to ban prediction market bets on death and war",
+     "l": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+     "t": "2026-12-22T02:55:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "How to spot the peak of the Ursid meteor shower this week",
+   "sec": "science",
+   "score": 4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+     "h": "How to spot the peak of the Ursid meteor shower this week",
+     "l": "The peak of the last meteor shower of the year is set to light up the night sky this week.",
+     "t": "2026-12-21T15:00:51.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+     "h": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+     "l": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+     "t": "2026-12-21T22:46:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "sec": "tech",
+   "score": 3.7,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+     "h": "EFF's new browser extension strips Google and Bing down to Just the Links",
+     "l": "A clever workaround strips AI summaries while preserving useful search tools.",
+     "t": "2026-12-21T22:11:56.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+     "h": "Congress approves warrantless surveillance — but swears change is coming",
+     "l": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept…",
+     "t": "2026-12-21T22:37:01.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw4ggx83v9l2o?at_medium=RSS&at_campaign=rss",
+     "h": "Plans to expand Atlantic rainforest on remote Highland peninsula",
+     "l": "The community-owned Knoydart Estate hopes to expand areas of its native woodland.",
+     "t": "2026-12-22T06:04:16.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+     "h": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+     "l": "Researchers discovered that supplying missing pollen nutrients enabled honeybee colonies to raise up to 15 times as many developing young to the pupal stage.",
+     "t": "2026-12-21T08:45:11.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "Winter storm threatens holiday travel in US",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/ck244pj0lv3eo?at_medium=RSS&at_campaign=rss",
+     "h": "Winter storm threatens holiday travel in US",
+     "l": "After Washington state was hit by a snowstorm over the weekend, the winter weather is expected to move eastward hitting parts of the Midwest and East Coast of the United States.",
+     "t": "2026-12-21T18:03:26.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2018",
+   "t": "A tsunami, triggered by the partial collapse of Anak Krakatoa, killed 426 people and injured over 14,000 in coastal areas of Indonesia.",
+   "w": "2018 Sunda Strait tsunami"
+  },
+  {
+   "y": "2014",
+   "t": "The United States Copyright Office stated that works lacking human authorship, such as a photograph taken by a monkey, could not be registered for copyright in the United States.",
+   "w": "United States Copyright Office"
+  },
+  {
+   "y": "2010",
+   "t": "The United States repealed its \"don't ask, don't tell\" policy on gay, lesbian and bisexual people in the military (signing pictured).",
+   "w": "Don't Ask, Don't Tell Repeal Act of 2010"
+  },
+  {
+   "y": "2008",
+   "t": "A dike ruptured at a waste containment area for a coal-fired power plant in Kingston, Tennessee, releasing 1.1 billion gallons (4.2 million m3) of coal fly ash slurry in the largest industrial spill in US history.",
+   "w": "Kingston Fossil Plant coal fly ash slurry spill"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Self-fulfilling prophecy",
+   "wiki": "Self-fulfilling prophecy",
+   "oneline": "A self-fulfilling prophecy is a prediction that comes true at least in part as a result of a person's belief or expectation that the prediction would come true.",
+   "desc": "Prediction that causes itself to become true",
+   "p": [
+    "A self-fulfilling prophecy is a prediction that comes true at least in part as a result of a person's belief or expectation that the prediction would come true. In the phenomena, people tend to act the way they have been expected to in order to make the expectations come true. Self-fulfilling prophecies are an example of the more general phenomenon of positive feedback loops. A self-fulfilling prophecy can have either negative or positive outcomes. Merely applying a label to someone or something can affect the perception of the person/thing and create a self-fulfilling prophecy. Interpersonal communication plays a significant role in establishing these phenomena as well as impacting the labeling process.",
+    "American sociologists W. I. Thomas and Dorothy Swaine Thomas were the first Western scholars to investigate this phenomenon. In 1928, they developed the Thomas theorem (also known as the Thomas dictum): \"If men define situations as real, they are real in their consequences.\" Another American sociologist, Robert K. Merton, continued the research, and is credited with coining the term \"self-fulfilling prophecy\" and popularizing the idea that \"a belief or expectation, correct or incorrect, could bring about a desired or expected outcome.\" The works of philosophers Karl Popper and Alan Gewirth also contributed to the idea."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 8,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Technocapitalism",
+   "wiki": "Technocapitalism",
+   "oneline": "Technocapitalism refers to a contemporary economic and social system characterized by the dominance of technology-driven capital, where technological innovation becomes a central component of economic growth and wealth accumulation.",
+   "desc": "Changes in capitalism associated with the emergence of new technology sectors",
+   "p": [
+    "Technocapitalism refers to a contemporary economic and social system characterized by the dominance of technology-driven capital, where technological innovation becomes a central component of economic growth and wealth accumulation. This term encapsulates the interplay between technology and capitalism, highlighting how advancements in technology influence economic structures, labor markets, and social relations. A significant aspect of technocapitalism is the rise of the intangible economy, which is marked by the increasing importance of non-physical assets such as intellectual property, brand value, and digital services. This shift has led to new forms of economic centralization, where a few tech giants dominate markets due to their ability to scale rapidly and leverage synergies across different sectors."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 8,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Feynman sprinkler",
+   "wiki": "Feynman sprinkler",
+   "oneline": "A Feynman sprinkler, also referred to as a Feynman inverse sprinkler or reverse sprinkler, is a sprinkler-like device which is submerged in a tank and made to suck the surrounding fluid in.",
+   "desc": "Physics problem popularized by Richard Feynman",
+   "p": [
+    "A Feynman sprinkler, also referred to as a Feynman inverse sprinkler or reverse sprinkler, is a sprinkler-like device which is submerged in a tank and made to suck the surrounding fluid in. The question of how such a device would turn was the subject of an intense and remarkably long-lived debate. The device generally remains steady with no rotation, though with sufficiently low friction and high rate of inflow, it has been seen to turn weakly in the opposite direction of a conventional sprinkler.",
+    "A regular sprinkler has nozzles arranged at angles on a freely rotating wheel such that when water is pumped out of them, the resulting jets cause the wheel to rotate; a Catherine wheel and the aeolipile (\"Hero's engine\") work on the same principle. A \"reverse\" or \"inverse\" sprinkler would operate by aspirating the surrounding fluid instead. The problem is commonly associated with theoretical physicist Richard Feynman, who mentions it in his bestselling memoirs Surely You're Joking, Mr. Feynman!.  The problem did not originate with Feynman, nor did he publish a solution to it."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 8,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "famine",
+   "pos": "noun",
+   "ipa": "/ˈfæm.ən/",
+   "origin": "Latin",
+   "sense": "Extreme shortage of food in a region.",
+   "ety": "Borrowed from Middle French famine, itself from the root of Latin fames.",
+   "story": "Famine projected in three regions of South Sudan as El Nino deepens drought",
+   "etymon": "https://updownupdown.github.io/etymon/#word/famine"
+  },
+  {
+   "w": "caretaker",
+   "pos": "noun",
+   "ipa": "/ˈkɛɹˌteɪ.kɚ/",
+   "origin": "Other",
+   "sense": "Someone who takes care of a place or thing; someone looking after a place, or responsible for keeping it in good repair.",
+   "ety": "From care + taker.",
+   "story": "UN Security Council recommends senior official Catherine Pollard as caretaker secretary-general",
+   "etymon": "https://updownupdown.github.io/etymon/#word/caretaker"
+  },
+  {
+   "w": "interim",
+   "pos": "adjective",
+   "ipa": "/ˈɪntəɹɪm/",
+   "origin": "Latin",
+   "sense": "transitional",
+   "ety": "Borrowed from Latin interim (“meanwhile”).",
+   "story": "UN Security Council backs interim secretary-general",
+   "etymon": "https://updownupdown.github.io/etymon/#word/interim"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Nvidia",
+   "w": "Nvidia"
+  },
+  {
+   "t": "South Sudan",
+   "w": "South Sudan"
+  },
+  {
+   "t": "Famine",
+   "w": "Famine"
+  },
+  {
+   "t": "Catherine Pollard",
+   "w": "Catherine Pollard"
+  },
+  {
+   "t": "Gadi Eisenkot",
+   "w": "Gadi Eisenkot"
+  },
+  {
+   "t": "SpaceX",
+   "w": "SpaceX"
+  },
+  {
+   "t": "Elon Musk",
+   "w": "Elon Musk"
+  },
+  {
+   "t": "Darlington",
+   "w": "Darlington"
+  },
+  {
+   "t": "Grinch",
+   "w": "Grinch"
+  }
+ ]
+}
