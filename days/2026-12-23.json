@@ -1,0 +1,858 @@
+{
+ "v": 2,
+ "date": "2026-12-23",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "sec": "world",
+   "score": 20,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago",
+     "h": "Trump and Eisenkot meet at Mar-a-Lago",
+     "l": "New Israeli Prime Minister Gadi Eisenkot travelled to Florida on Tuesday for his first bilateral summit with US President Donald Trump.",
+     "t": "2026-12-23T09:42:02.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "h": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "l": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+     "t": "2026-12-23T06:11:14.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "h": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "l": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+     "t": "2026-12-23T10:59:03.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-trump-israel-eisenkot-meeting-discuss-iran-gaza/",
+     "h": "No immediate plan for military action against Iran, Trump says after meeting with Eisenkot",
+     "l": "President hosted the new Israeli Prime Minister at Mar-a-Lago for their first face-to-face meeting",
+     "t": "2026-12-22T14:26:34.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+     "h": "Did Trump and Eisenkot strike a chord on Iran war in first meeting?",
+     "l": "Israel’s PM Gadi Eisenkot had his first meeting with US President Donald Trump. Al Jazeera’s Alan Fisher reports.",
+     "t": "2026-12-23T07:55:25.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/no-immediate-plan-for-iran-strikes-trump-says-after-eisenkot-talks/a-80282555?maca=en-rss-en-all-1573-rdf",
+     "h": "'No immediate plan' for Iran strikes, Trump says after Eisenkot talks",
+     "l": "US President Donald Trump played down the likelihood of fresh attacks against Iran after holding his first meeting with new Israeli Prime Minister Gadi Eisenkot. The two also discussed Gaza and Syria.",
+     "t": "2026-12-22T22:22:00.000Z"
+    }
+   ],
+   "count": 6,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+   "sec": "world",
+   "score": 13.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
+     "h": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+     "l": "Eastwood’s death was announced by a family spokesperson on Tuesday evening",
+     "t": "2026-12-23T02:08:33.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/clint-eastwood-from-hollywood-to-politics",
+     "h": "Clint Eastwood: From Hollywood to politics",
+     "l": "Clint Eastwood briefly ventured into politics, serving as mayor of the Californian town of Carmel for two years in the 1980s.",
+     "t": "2026-12-23T09:36:50.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/hollywood-monument-clint-eastwood-has-died/a-80283173?maca=en-rss-en-all-1573-rdf",
+     "h": "Hollywood monument Clint Eastwood has died",
+     "l": "A spaghetti western star whose \"Dirty Harry\" films made him an anti-hero of the political right, the Oscar-winning actor and filmmaker kept directing until 2024. He has died at the age of 96.",
+     "t": "2026-12-23T07:57:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/23/clint-eastwood-oscar-winning-hollywood-director-dies-aged-96?traffic_source=rss",
+     "h": "Clint Eastwood, Oscar-winning Hollywood director, dies aged 96",
+     "l": "The legendary actor, known for Dirty Harry and Unforgiven, died of natural causes on his ranch in California.",
+     "t": "2026-12-23T05:32:08.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Clint Eastwood",
+     "d": "American actor and filmmaker (1930–2026)",
+     "x": "Clinton Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor, filmmaker, and musician. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s and as antihero cop Harry Callahan in the five Dirty Harry films throughout the…"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+   "sec": "world",
+   "score": 13.7,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire",
+     "h": "Ukraine: Waves of Russian missiles launches hours before holiday ceasefire",
+     "l": "Tensions are mounting in Ukraine ahead of the first of three negotiated Christmas truces, due to take effect on Wednesday evening.",
+     "t": "2026-12-23T09:39:50.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+     "h": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+     "l": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+     "t": "2026-12-23T10:15:38.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss",
+     "h": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+     "l": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+     "t": "2026-12-23T09:22:23.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-russia-strikes-kyiv-ahead-of-christmas-ceasefire/a-80282545?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine: Russia strikes Kyiv ahead of Christmas ceasefire",
+     "l": "At least two people were killed in Kyiv, and Russian attacks on the southern Ukrainian city of Zaporizhzhia killed seven people and wounded nine others. Russia confirmed it carried out a \"massive strike.\"",
+     "t": "2026-12-23T06:21:00.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s4",
+   "title": "Lebanon: Hezbollah supporters block roads, light fires",
+   "sec": "world",
+   "score": 10.9,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+     "h": "Lebanon: Hezbollah supporters block roads, light fires",
+     "l": "Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during protests against a clampdown on the militia.",
+     "t": "2026-12-23T10:02:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut",
+     "h": "Hezbollah supporters block roads in escalated anti-government protests in Beirut",
+     "l": "Hezbollah supporters on Wednesday blocked roads across Beirut and ramped up protests against the Lebanese government, which is seeking to disarm the Iran-backed militant movement.",
+     "t": "2026-12-23T08:10:13.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss",
+     "h": "Hezbollah supporters step up protests, block many roads in Lebanon’s Beirut",
+     "l": "Coordinated roadblocks lead to near-total paralysis of traffic in the capital, shutting bridges and highways.",
+     "t": "2026-12-23T06:07:12.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Six members of Diego Maradona’s medical team convicted in soccer legend’s homicide trial",
+   "sec": "world",
+   "score": 9.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-diego-maradona-homicide-trial/",
+     "h": "Six members of Diego Maradona’s medical team convicted in soccer legend’s homicide trial",
+     "l": "Maradona died of heart failure in 2020 at age 60 while recovering from brain surgery",
+     "t": "2026-12-22T16:45:52.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/tv-shows/sports/20261223-argentina-heavy-sentences-handed-down-in-diego-maradona-death-trial",
+     "h": "Argentina: Heavy sentences handed down in Diego Maradona death trial",
+     "l": "Six healthcare professionals were sentenced to prison for their role in Diego Maradona's death. His family members had reported inadequate medical equipment and poor hygiene conditions.",
+     "t": "2026-12-23T06:18:28.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/maradona-s-personal-doctor-sentenced-to-10-years-in-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+     "h": "Maradona's personal doctor sentenced to 10 years in prison",
+     "l": "Six members of Maradona's medical team were convicted over the star's death. The Argentinian football legend died of cardiac arrest at his home near Buenos Aires in November 2020.",
+     "t": "2026-12-22T16:46:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Diego Maradona",
+     "d": "Argentine football player and manager (1960–2020)",
+     "x": "Diego Armando Maradona (30 October 1960 – 25 November 2020) was an Argentine professional football player and manager. Widely regarded as one of the greatest players of all time, he was an attacking midfielder renowned for his exceptional creativity, vision, passing, ball control, dribbling, and free-kick taking. A predominantly left-footed playmaker, he could also operate as a second striker."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+   "sec": "science",
+   "score": 8.2,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/spacex-achieves-historic-milestone-in-bid-for-fully-reusable-rockets/a-80282430?maca=en-rss-en-all-1573-rdf",
+     "h": "SpaceX achieves historic milestone in bid for fully reusable rockets",
+     "l": "SpaceX has successfully recovered both stages of its Starship rocket from a single mission for the first time, marking a major step toward reducing spaceflight costs.",
+     "t": "2026-12-22T21:25:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cqe88v2gn5nmo?at_medium=RSS&at_campaign=rss",
+     "h": "SpaceX completes first full recovery of Starship rocket",
+     "l": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+     "t": "2026-12-23T01:19:18.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch",
+     "h": "SpaceX completes historic Starship double-catch in major breakthrough",
+     "l": "SpaceX safely landed the upper stage of its massive Starship rocket back at its launchpad on Tuesday, completing a historic double \"catch\" after the first-stage booster had already successfully touched down.",
+     "t": "2026-12-22T17:51:34.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "SpaceX",
+     "d": "American aerospace and AI conglomerate",
+     "x": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is an aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+     "h": "Trump confirms deal to sell historic property near White House to his library foundation",
+     "l": "Critics say the $25m price tag is a fraction of the site's value, but the Trump administration says it followed the law.",
+     "t": "2026-12-23T10:54:54.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-red-cross-headquarters-sale-trump-library-foundation/",
+     "h": "Trump announces sale of Red Cross headquarters to his library foundation for White House expansion project",
+     "l": "Democratic leaders in Congress vowed to stop the deal, calling it an abuse of power",
+     "t": "2026-12-22T14:36:38.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "White House",
+     "d": "Residence and workplace of the US president",
+     "x": "The White House is the official residence and workplace of the president of the United States. Located at 1600 Pennsylvania Avenue NW in Washington, D.C., it has served as the residence of every U.S. president since John Adams in 1800 when the national capital was moved from Philadelphia. The White House is also a metonym for the Executive Office of the President."
+    },
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Ukraine scores first successful strike on Russian target using homemade ballistic missile, Zelensky says",
+   "sec": "world",
+   "score": 7.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-zelensky-first-successful-strike-russia-using-ukrainian-made-ballistic/",
+     "h": "Ukraine scores first successful strike on Russian target using homemade ballistic missile, Zelensky says",
+     "l": "Fire Point, one of Ukraine’s key missile and drone makers, produces the FP-7 missile",
+     "t": "2026-12-22T12:14:11.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+     "h": "What we know about Ukraine's new ballistic missile",
+     "l": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+     "t": "2026-12-22T20:04:03.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-claims-first-successful-use-of-its-own-ballistic-missile/a-80280489?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine claims first successful use of its own ballistic missile",
+     "l": "Ukraine says it has successfully struck a Russian military target with its own ballistic missile FP-7. Meanwhile, Kyiv and Washington are discussing upcoming holiday ceasefires and air defense supplies.",
+     "t": "2026-12-22T19:58:00.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s9",
+   "title": "Spain's El Gordo lottery awards €2.9 billion",
+   "sec": "world",
+   "score": 7.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261223-spain-s-el-gordo-lottery-awards-%E2%82%AC2-9-billion",
+     "h": "Spain's El Gordo lottery awards €2.9 billion",
+     "l": "Spain’s highly anticipated El Gordo Christmas lottery took place on Tuesday, with the state-run lottery offering a record €2.9 billion in prize money.",
+     "t": "2026-12-23T09:38:20.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/christmas-comes-early-for-spain-s-el-gordo-lottery-winners/a-80281974?maca=en-rss-en-all-1573-rdf",
+     "h": "Christmas comes early for Spain's El Gordo lottery winners",
+     "l": "Spain's centuries old Christmas lottery has handed out nearly €2.9 billion in prizes, with extravagant celebrations marking one of the country’s most cherished festive traditions.",
+     "t": "2026-12-22T20:34:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s10",
+   "title": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
+   "sec": "world",
+   "score": 7.2,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-​sheikh-hasina-plans-return/live-80283622?maca=en-rss-en-all-1573-rdf",
+     "h": "India-Bangladesh ties turn icy as ​Sheikh Hasina plans return",
+     "l": "Sheikh Hasina says she will return to Bangladesh between December 25 and 27. Meanwhile, rescue operations continue in the aftermath of the coal mine blast in West Bengal. Follow DW for the latest.",
+     "t": "2026-12-23T08:25:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
+     "h": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+     "l": "The ex-prime minister, who went into exile after a brutal crackdown on anti-government protests, has promised to return in days.",
+     "t": "2026-12-23T01:18:57.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Sheikh Hasina",
+     "d": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
+     "x": "Sheikh Hasina Wazed (born 28 September 1947) is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024. She is Bangladesh's longest-serving prime minister and the longest-serving female head of government in history."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Severe weather threatens busy US holiday travel",
+   "sec": "science",
+   "score": 6.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "h": "Severe weather threatens busy US holiday travel",
+     "l": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+     "t": "2026-12-23T03:45:09.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-weather-winter-storms-holiday-travel/",
+     "h": "Severe weather across Eastern U.S. threatens to snarl holiday travel",
+     "l": "Seattle endures extended power outages that could make for a dark, cold Christmas",
+     "t": "2026-12-22T17:32:48.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Doctor at centre of licensing controversy denies allegations at Nova Scotia sex-assault trial",
+   "sec": "canada",
+   "score": 6.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-sanjeev-sirpal-denies-allegations-sex-assault-trial/",
+     "h": "Doctor at centre of licensing controversy denies allegations at Nova Scotia sex-assault trial",
+     "l": "Sanjeev Sirpal is accused of performing a vaginal exam on a patient to check for Lyme disease",
+     "t": "2026-12-23T02:27:02.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12203213/everwind-ai-data-centre-backup-power-plan/",
+     "h": "Nova Scotia approves EverWind’s backup power plan at its $10-billion AI data centre",
+     "l": "EverWind has plans to build wind farms to power the 95-megawatt data centre, but they won’t be ready when the site begins operations next year.",
+     "t": "2026-12-22T19:40:03.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Nova Scotia",
+     "d": "Province of Canada",
+     "x": "Nova Scotia is a province in The Maritimes region of Canada, located on the nation's east coast. With an estimated population of over 1 million as of 2026, Nova Scotia is the most populous province in Atlantic Canada. Nova Scotia is also the second-most densely populated province in Canada, and the second-smallest province by area."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
+   "sec": "tech",
+   "score": 6.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
+     "h": "Major Xbox outage resolved after gamers were unable to log in and play games",
+     "l": "Xbox said it was investigating and \"working to get things back to normal as soon as possible\".",
+     "t": "2026-12-22T17:21:29.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/games/1060896/xbox-live-down-outage-sign-in-issues",
+     "h": "Xbox service is ‘back to normal’ after this morning’s outage",
+     "l": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the…",
+     "t": "2026-12-22T19:33:44.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s14",
+   "title": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+   "sec": "tech",
+   "score": 6.1,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls",
+     "h": "China warns of countermeasures if U.S. enacts Congress' AI export controls",
+     "l": "Analysts say Chinese AI developers could face delays in new AI model rollouts due to tougher U.S. export controls.",
+     "t": "2026-12-22T13:19:50.000Z"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+     "h": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+     "l": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+     "t": "2026-12-22T17:20:26.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s15",
+   "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+   "sec": "tech",
+   "score": 5.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+     "h": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+     "l": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
+     "t": "2026-12-22T11:56:42.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+     "h": "FTC sues Roblox for allegedly misleading parents about child safety",
+     "l": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and…",
+     "t": "2026-12-22T15:19:40.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Roblox",
+     "d": "Multiplayer game creation platform",
+     "x": "Roblox ( , ROH-bloks) is an online game platform and game creation system developed by Roblox Corporation that allows users to program and play games created by themselves or other users. It was developed by David Baszucki and Erik Cassel in 2004, and released to the public in 2006. As of February 2025, the platform has reported an average of 85.3 million daily active users."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "Live-action Legend of Zelda gets first trailer",
+   "sec": "tech",
+   "score": 5.7,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
+     "h": "Live-action Legend of Zelda gets first trailer",
+     "l": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
+     "t": "2026-12-22T19:30:18.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+     "h": "Hyrule comes to life in the first Legend of Zelda movie trailer",
+     "l": "Nintendo is capping off The Legend of Zelda's 40th anniversary in a big way: Today, the company released the very first trailer for the upcoming live-action film.",
+     "t": "2026-12-22T14:09:36.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s17",
+   "title": "Canadian Blood Services hit by cybersecurity breach",
+   "sec": "canada",
+   "score": 5.1,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12203172/canadian-blood-services-cybersecurity-breach/",
+     "h": "Canadian Blood Services hit by cybersecurity breach",
+     "l": "Canadian Blood Services says it is continuing to investigate the breach and has \"no evidence that any information has been misused.\"",
+     "t": "2026-12-22T19:28:20.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-canadian-blood-services-cybersecurity-breach/",
+     "h": "Canadian Blood Services cybersecurity breach forces shutdown of online system",
+     "l": "Organization is urging donors to keep their appointments as clinics remain open",
+     "t": "2026-12-22T19:46:29.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Canadian Blood Services",
+     "d": "Canadian health non-profit",
+     "x": "Canadian Blood Services (French: Société canadienne du sang) is a non-profit charitable organization that is independent from the Canadian government. The Canadian Blood Services was established as Canada's blood authority in all provinces and territories except for Quebec in 1998. The federal, provincial and territorial governments created the Canadian Blood Services through a memorandum of understanding."
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "title": "Canadians are struggling to keep their pets amid cost of living pressures",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12202968/pets-surrendered-animal-shelters/",
+     "h": "Canadians are struggling to keep their pets amid cost of living pressures",
+     "l": "Multiple animal shelters and Society for the Prevention of Cruelty to Animals (SPCA) locations across Canada are reporting a rise in pets being surrendered in recent months.",
+     "t": "2026-12-23T11:00:53.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s19",
+   "title": "Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-ontario-education-minister-calandra-private-schools-foreign-ownership/",
+     "h": "Ontario Education Minister vows to hold private schools accountable after foreign-ownership revelations",
+     "l": "Calandra under fire after Globe investigation finds schools are being sold to buyers in China and India",
+     "t": "2026-12-23T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "This $99 phone has a vibe-codable OS",
+   "sec": "tech",
+   "score": 5,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+     "h": "This $99 phone has a vibe-codable OS",
+     "l": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software.",
+     "t": "2026-12-23T10:39:56.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Why new US chip controls will be all but impossible to enforce",
+   "sec": "tech",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
+     "h": "Why new US chip controls will be all but impossible to enforce",
+     "l": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+     "t": "2026-12-23T09:57:01.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Jeffrey Rath says U.S. lenders suing him for $112 million actually owe him money",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12203323/jeff-rath-says-u-s-litigation-lenders-suing-him-for-112-million-owe-him-money/",
+     "h": "Jeffrey Rath says U.S. lenders suing him for $112 million actually owe him money",
+     "l": "Rath has built a successful law practice, suing Ottawa on behalf of First Nations, securing treaty and claims settlements worth tens of millions of dollars",
+     "t": "2026-12-23T11:00:48.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Food banks, once meant as a stopgap measure, have become an institution in Canada",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-food-banks-have-become-an-institution-in-canada/",
+     "h": "Food banks, once meant as a stopgap measure, have become an institution in Canada",
+     "l": "Canada has more than 5,500 food banks, with millions visiting every year",
+     "t": "2026-12-23T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Final supermoon of 2026 to brighten UK skies tonight",
+   "sec": "science",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+     "h": "Final supermoon of 2026 to brighten UK skies tonight",
+     "l": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+     "t": "2026-12-23T09:18:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+     "h": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+     "l": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth. It could reveal evidence of the Moon’s ancient atmosphere or preserve chemical traces of the planetary collision that created…",
+     "t": "2026-12-22T13:59:40.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261221061308.htm",
+     "h": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+     "l": "Naturally occurring compounds found in sea squirts improved memory, reduced brain inflammation, and stimulated youthful hair growth in aged mice.",
+     "t": "2026-12-22T15:37:12.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/c5x2wvmn2jzeo?at_medium=RSS&at_campaign=rss",
+     "h": "Meteor showers and a double rainbow - your most stunning weather photos of 2026",
+     "l": "Look back at some of the most striking photographs sent in by BBC Weather Watchers.",
+     "t": "2026-12-23T00:10:34.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2008",
+   "t": "The Guinean military engineered a coup d'état, announcing that it planned to rule the country for two years prior to a new presidential election.",
+   "w": "Republic of Guinea Armed Forces"
+  },
+  {
+   "y": "1997",
+   "t": "The Pioneer Helmet, one of only six Anglo-Saxon helmets to be discovered, was first placed on public display.",
+   "w": "Pioneer Helmet"
+  },
+  {
+   "y": "1990",
+   "t": "About 88 percent of eligible voters in Slovenia voted to secede from the Socialist Federal Republic of Yugoslavia.",
+   "w": "1990 Slovenian independence referendum"
+  },
+  {
+   "y": "1984",
+   "t": "An engine fire caused Aeroflot Flight 3519 to crash shortly after takeoff from Krasnoyarsk, USSR, killing all but one of the 111 people on board.",
+   "w": "Aeroflot Flight 3519"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Conservation psychology",
+   "wiki": "Conservation psychology",
+   "oneline": "Conservation psychology is the scientific study of the reciprocal relationships between humans and the rest of nature, with a particular focus on how to encourage conservation of the natural world.",
+   "desc": "",
+   "p": [
+    "Conservation psychology is the scientific study of the reciprocal relationships between humans and the rest of nature, with a particular focus on how to encourage conservation of the natural world. Rather than a specialty area within psychology itself, it is a growing field for scientists, researchers, and practitioners of all disciplines to come together and better understand the Earth and what can be done to preserve it. This network seeks to understand why humans hurt or help the environment and what can be done to change such behavior. The term \"conservation psychology\" refers to any fields of psychology that have understandable knowledge about the environment and the effects humans have on the natural world. Conservation psychologists use their abilities in \"greening\" psychology and make society ecologically sustainable. The science of conservation psychology is oriented toward environmental sustainability, which includes concerns like the conservation of resources, conservation of ecosystems, and quality of life issues for humans and other species.",
+    "One common issue is a lack of understanding of the distinction between conservation psychology and the more-established field of environmental psychology, which is the study of transactions between individuals and all their physical settings, including how people change both the built and the natural environments and how those environments change them."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 9,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Shanghai maglev train",
+   "wiki": "Shanghai maglev train",
+   "oneline": "The Shanghai maglev train (SMT) or Shanghai Transrapid (Chinese: 上海磁浮示范运营线; pinyin: Shànghǎi Cífú Shìfàn Yùnyíng Xiàn; lit.",
+   "desc": "Railway line in Shanghai using magnetic levitation train",
+   "p": [
+    "The Shanghai maglev train (SMT) or Shanghai Transrapid (Chinese: 上海磁浮示范运营线; pinyin: Shànghǎi Cífú Shìfàn Yùnyíng Xiàn; lit. 'Shanghai Maglev Demonstration Operation Line') is a magnetic levitation train (maglev) line that operates in Shanghai, China. The line uses technology developed by Transrapid, a ThyssenKrupp and Siemens joint venture. The Shanghai maglev is the world's first commercial high-speed maglev and has a maximum cruising speed of 300 km/h (186 mph). Prior to May 2021, the cruising speed was 431 km/h (268 mph), making the train service the fastest in commercial operation at the time.",
+    "The train line connects Shanghai Pudong International Airport (also on Shanghai Metro's Line 2) and Longyang Road station (in the outskirts of central Pudong district of the city, with transfers to lines 2, 7, 16, and 18), where passengers can interchange to the Shanghai Metro to continue their trip to the city center. The line is not part of the Shanghai Metro network, which operates on its own right-of-way to Pudong Airport.",
+    "The journey takes 8 minutes and 10 seconds to complete the distance of 30 km (18.6 mi). A train can reach 300 km/h (186 mph) in 2 minutes and 15 seconds, while the historical maximum operational speed of 431 km/h (268 mph) could be reached after 4 minutes."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 9,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Theistic evolution",
+   "wiki": "Theistic evolution",
+   "oneline": "Theistic evolution (also known as theistic evolutionism or God-guided evolution, or alternatively called evolutionary creationism) is a view that God acts and creates through laws of nature.",
+   "desc": "View that combines evolutionary science with theism",
+   "p": [
+    "Theistic evolution (also known as theistic evolutionism or God-guided evolution, or alternatively called evolutionary creationism) is a view that God acts and creates through laws of nature. Here, God is taken as the primary cause while natural causes are secondary, positing that the concept of God and religious beliefs are compatible with the findings of modern science, including evolution. Theistic evolution is not in itself a scientific theory, but includes a range of views about how science relates to religious beliefs and the extent to which God intervenes. It rejects the strict creationist doctrines of special creation but can include beliefs such as creation of the human soul. Modern theistic evolution accepts the general scientific consensus on the age of the Earth, the age of the universe, the Big Bang, the origin of the Solar System, the origin of life, and evolution.",
+    "Supporters of theistic evolution generally attempt to harmonize evolutionary thought with belief in God and reject the conflict between religion and science; they hold that religious beliefs and scientific theories do not need to contradict each other. Diversity exists regarding how the two concepts of faith and science fit together."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 9,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "economically",
+   "pos": "adverb",
+   "ipa": "/ˌɛk.əˈnɑ.mɪ.kli/",
+   "origin": "Latin",
+   "sense": "In an economical manner; not wastefully; not extravagantly.",
+   "ety": "From economical + -ly.",
+   "story": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+   "etymon": "https://updownupdown.github.io/etymon/#word/economically"
+  },
+  {
+   "w": "iconic",
+   "pos": "adjective",
+   "ipa": "/aɪˈkɑnɪk/",
+   "origin": "Greek",
+   "sense": "Relating to, or having the characteristics of, an icon.",
+   "ety": "From Late Latin īconicus, from Ancient Greek εἰκονικός (eikonikós). By surface analysis, icon + -ic.",
+   "story": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+   "etymon": "https://updownupdown.github.io/etymon/#word/iconic"
+  },
+  {
+   "w": "militia",
+   "pos": "noun",
+   "ipa": "/məˈlɪʃə/",
+   "origin": "Latin",
+   "sense": "An army of trained civilians, which may be an official reserve army, called upon in time of need, the entire able-bodied population of a state which may also be called upon, or a private force not under government control.",
+   "ety": "From Latin mīlitia (“army, military force/service”), from mīles (“soldier”). Doublet of militsia. The use of \"militia\" rather than \"police\" to refer to the police force (of Belarus and some other countries) originated in the USSR.",
+   "story": "Lebanon: Hezbollah supporters block roads, light fires",
+   "etymon": "https://updownupdown.github.io/etymon/#word/militia"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Clint Eastwood",
+   "w": "Clint Eastwood"
+  },
+  {
+   "t": "Hezbollah",
+   "w": "Hezbollah"
+  },
+  {
+   "t": "Diego Maradona",
+   "w": "Diego Maradona"
+  },
+  {
+   "t": "SpaceX",
+   "w": "SpaceX"
+  },
+  {
+   "t": "White House",
+   "w": "White House"
+  },
+  {
+   "t": "Sheikh Hasina",
+   "w": "Sheikh Hasina"
+  },
+  {
+   "t": "Nova Scotia",
+   "w": "Nova Scotia"
+  },
+  {
+   "t": "Roblox",
+   "w": "Roblox"
+  },
+  {
+   "t": "Canadian Blood Services",
+   "w": "Canadian Blood Services"
+  }
+ ]
+}
