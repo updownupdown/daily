@@ -1,0 +1,898 @@
+{
+ "v": 2,
+ "date": "2026-12-24",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "US and China agree to extend trade truce by six months",
+   "sec": "world",
+   "score": 13.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+     "h": "US and China agree to extend trade truce by six months",
+     "l": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+     "t": "2026-12-24T04:50:47.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
+     "h": "U.S. and China agree to extend their trade truce for 6 months",
+     "l": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and…",
+     "t": "2026-12-24T06:33:05.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-china-extend-trade-truce-by-six-months-amid-ai-chip-tensions/a-80290366?maca=en-rss-en-all-1573-rdf",
+     "h": "US, China extend trade truce by six months amid AI chip tensions",
+     "l": "Trump has welcomed the extension of a fragile US-China trade truce. But with Washington seeking to restrict Beijing's access to advanced AI chips, the reprieve hangs by a thin thread.",
+     "t": "2026-12-24T03:37:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+     "h": "US and China extend trade truce by six months, freezing tariffs until July",
+     "l": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs at current levels until July 10 and averting a fresh escalation between the world's two largest economies, US President Donald Trump said…",
+     "t": "2026-12-24T00:54:09.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s2",
+   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "sec": "world",
+   "score": 13.1,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+     "h": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+     "l": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the…",
+     "t": "2026-12-23T21:40:44.000Z"
+    },
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+     "h": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+     "l": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
+     "t": "2026-12-23T21:00:50.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+     "h": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "l": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "t": "2026-12-23T23:54:02.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+     "h": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’",
+     "l": "Elon Musk's company says Ukraine violated contractual terms, but Kyiv says it was never told it misused the service.",
+     "t": "2026-12-24T02:10:17.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "SpaceX",
+     "d": "American aerospace and AI conglomerate",
+     "x": "Space Exploration Technologies Corp., doing business as SpaceX, is an American conglomerate which is an aerospace manufacturer and provider of space transportation, telecommunications, infrastructure, and artificial intelligence (AI) services, headquartered at the Starbase development site in Starbase, Texas."
+    },
+    {
+     "t": "Starlink",
+     "d": "SpaceX satellite Internet constellation",
+     "x": "Starlink Services, LLC is a telecommunications subsidiary of the American spaceflight company SpaceX, providing broadband Internet service in approximately 160 countries and territories. It also aims to provide global mobile broadband. SpaceX began launching Starlink satellites in 2019."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form government",
+   "sec": "world",
+   "score": 11.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-serbia-students-pick-pm-dejan-soskic/",
+     "h": "Serbia’s ex-central bank chief Dejan Soskic asked to form government",
+     "l": "Candidates backed by the country’s student movement secured landslide victory in October election",
+     "t": "2026-12-23T14:18:50.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+     "h": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+     "l": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+     "t": "2026-12-23T08:03:46.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/serbia-s-student-list-nominates-economics-professor-as-prime-minister/a-80286458?maca=en-rss-en-all-1573-rdf",
+     "h": "Serbia's Student List nominates economics professor as prime minister",
+     "l": "Dejan Soskic is an economics professor at the University of Belgrade. He served as head of Serbia's central bank from 2010 until 2012 and later became a frequent critic of former Serbian leader Aleksandar Vucic.",
+     "t": "2026-12-23T11:56:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
+     "h": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+     "l": "Student movement that won October's election names Soskic its prime minister designate.",
+     "t": "2026-12-24T05:21:14.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Serbia",
+     "d": "Country in Southeastern and Central Europe",
+     "x": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe. It is bordered by Hungary to the north, Romania to the northeast, Bulgaria to the southeast, North Macedonia to the south, Croatia to the northwest, Bosnia and Herzegovina to the west, Montenegro to the southwest, and it also claims a border with Albania through the disputed territory of Kosovo.\nSerbia has about…"
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Ukraine and European allies call for 48-hour truce to be extended",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+     "h": "Ukraine and European allies call for 48-hour truce to be extended",
+     "l": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+     "t": "2026-12-24T10:53:36.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-war-kyiv-europe-call-on-russia-to-extend-ceasefire/live-80289926?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine war: Kyiv, Europe call on Russia to extend ceasefire",
+     "l": "Ukraine and several European countries want the ceasefire to be extended for two weeks, until after Orthodox Christmas. DW has more.",
+     "t": "2026-12-24T09:50:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
+     "h": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "l": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
+     "t": "2026-12-24T05:45:04.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s5",
+   "title": "Christmas truce takes effect in war-weary Ukraine",
+   "sec": "world",
+   "score": 10.3,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261224-christmas-truce-takes-effect-in-war-weary-ukraine",
+     "h": "Christmas truce takes effect in war-weary Ukraine",
+     "l": "The first of ​three US-brokered holiday ceasefires in Ukraine's war with Russia appeared to be holding on Thursday, ​a day after Russian air strikes killed at least 20 people. Our correspondent Emmanuelle Chaze tells us more.",
+     "t": "2026-12-24T09:53:20.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-missile-attack-ukraine-holiday-ceasefire/",
+     "h": "Russian missile barrage kills 17 in Ukraine, hours before Christmas ceasefire",
+     "l": "Police say attack on Kyiv damaged high-rise residential buildings, private homes, a school, a preschool, stores, a car repair shop and other buildings",
+     "t": "2026-12-23T12:08:57.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/opinions/2026/12/24/why-i-find-little-comfort-in-the-christmas-truce-in-ukraine?traffic_source=rss",
+     "h": "Why I find little comfort in the Christmas truce in Ukraine",
+     "l": "Even on days when the fighting stops, we cannot escape the memories of war or the fear of what comes next.",
+     "t": "2026-12-24T06:46:27.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s6",
+   "title": "In Memoriam: Clint Eastwood",
+   "sec": "world",
+   "score": 10,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+     "h": "In Memoriam: Clint Eastwood",
+     "l": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+     "t": "2026-12-23T23:10:59.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
+     "h": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+     "l": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
+     "t": "2026-12-23T16:02:19.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/culture/film-and-tv/video-clint-eastwood-iconic-movie-star-and-oscar-winning-director-dies-at-96/",
+     "h": "Clint Eastwood, iconic movie star and Oscar-winning director, dies at 96",
+     "l": "Clint Eastwood has died at age 96. The lean, laconic Hollywood giant evolved from playing such legendary outsiders as the rule-breaking lawman 'Dirty' Harry Callahan to an Oscar-winning run as the director of 'Unforgiven,' 'Million Dollar…",
+     "t": "2026-12-23T11:47:28.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Clint Eastwood",
+     "d": "American actor and filmmaker (1930–2026)",
+     "x": "Clinton  Eastwood Jr. (May 31, 1930 – December 22, 2026) was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the…"
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Catherine Pollard sworn in as UN's first female interim leader",
+   "sec": "world",
+   "score": 9.1,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf",
+     "h": "Catherine Pollard sworn in as UN's first female interim leader",
+     "l": "The temporary appointment came after the world's most powerful nations failed to agree on a UN chief ⁠despite months ⁠of diplomatic negotiations.",
+     "t": "2026-12-24T00:11:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-un-approves-catherine-pollard-as-caretaker-secretary-general/",
+     "h": "UN approves Catherine Pollard as caretaker secretary-general",
+     "l": "After Security Council failed to agree on next chief for first time since 1961, she will lead the organization for a two-month term",
+     "t": "2026-12-23T21:59:37.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
+     "h": "Guyana's Catherine Pollard sworn in as caretaker UN secretary-general",
+     "l": "Guyanese diplomat Catherine Pollard was sworn in as the United Nations' interim leader Wednesday after the world body's General Assembly ratified her to fill in as secretary-general from January 1 to February 28.",
+     "t": "2026-12-23T21:05:23.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s8",
+   "title": "El Nino fueled mudslides kill dozens in Peru",
+   "sec": "world",
+   "score": 9,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf",
+     "h": "El Nino fueled mudslides kill dozens in Peru",
+     "l": "Authorities in Peru say at least 54 people have been killed in mudslides that began Monday. The weather forecast offers little hope of relief as El Niño patterns turbocharge rains in the area.",
+     "t": "2026-12-23T20:33:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+     "h": "Dozens killed by El Niño-fueled heavy rain in Peru",
+     "l": "At least 54 people were killed and 60 remain missing after a mud-and-rock avalanche swept across a highway in southeastern Peru, burying vehicles and destroying homes amid heavy rains linked to the El Niño weather phenomenon.",
+     "t": "2026-12-24T03:31:05.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss",
+     "h": "Dozens killed in second deadly mudslide in Peru in a week",
+     "l": "The mudslides come during increased rain and flooding linked to this year's strongest-ever El Niño phenomenon.",
+     "t": "2026-12-23T10:18:51.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s9",
+   "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+   "sec": "world",
+   "score": 8.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+     "h": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
+     "l": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
+     "t": "2026-12-23T12:14:37.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
+     "h": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+     "l": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+     "t": "2026-12-23T15:26:37.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/video-trump-says-he-and-israels-eisenkot-have-no-immediate-plan-for-new/",
+     "h": "Trump says he and Israel's Eisenkot have ‘no immediate plan’ for new military action against Iran",
+     "l": "U.S. President Donald Trump said Tuesday that he and Israel’s new Prime Minister Gadi Eisenkot have 'no immediate plan' to take further military action against Iran.",
+     "t": "2026-12-23T11:50:13.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    },
+    {
+     "t": "Gadi Eisenkot",
+     "d": "Prime Minister of Israel since 2026",
+     "x": "Gad \"Gadi\" Eisenkot (born 19 May 1960) is an Israeli politician and former military officer who has served as the prime minister of Israel since 10 December 2026. He was the 21st chief of staff of the Israel Defense Forces (IDF) from 2015 to 2019, before entering politics. In 2023, he was appointed a minister without portfolio in the war cabinet formed after the October 7 attacks."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+   "sec": "world",
+   "score": 8.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+     "h": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+     "l": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
+     "t": "2026-12-23T16:56:28.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-lebanon-hezbollah-anti-government-protests/",
+     "h": "Hezbollah supporters step up anti-government protests in Lebanon, block roads and torch Christmas tree",
+     "l": "Burning of the tree in Beirut just ahead of the Christmas holiday spurred outrage in the country, where Christians make up around a third of the population",
+     "t": "2026-12-23T14:01:07.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/lebanon-hezbollah-supporters-block-roads-light-fires/a-80283740?maca=en-rss-en-all-1573-rdf",
+     "h": "Lebanon: Hezbollah supporters block roads, light fires",
+     "l": "Anti-government protests continued in Beirut as Hezbollah loyalists blocked roads and burned tires. A Hezbollah supporter was killed on Sunday during protests against a clampdown on the militia.",
+     "t": "2026-12-23T10:02:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    },
+    {
+     "t": "Beirut",
+     "d": "Capital and largest city of Lebanon",
+     "x": "Beirut (  bay-ROOT; Arabic: بيروت, romanised: ) is the capital and largest city of Lebanon. As of 2025, Greater Beirut has a population of 2.4 million, just under half of Lebanon's population, which makes it the twelfth-largest city in the Levant region and the sixteenth-largest in the Arab world. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "Afghanistan claims retaliatory strikes on Pakistan",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/afghanistan-claims-retaliatory-strikes-on-pakistan/a-80290910?maca=en-rss-en-all-1573-rdf",
+     "h": "Afghanistan claims retaliatory strikes on Pakistan",
+     "l": "Kabul said it carried out overnight strikes on Pakistani intelligence site following deadly Pakistani airstrikes, renewing tensions between the neighbors.",
+     "t": "2026-12-24T10:38:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+     "h": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
+     "l": "Pakistani air strikes killed at least eight civilians in eastern Afghanistan on Wednesday, according to the United Nations, prompting Afghan forces to claim retaliatory strikes against a Pakistani intelligence facility.",
+     "t": "2026-12-24T04:19:44.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Ottawa calls for release of jailed Hong Kong media mogul Jimmy Lai amid concerns over his health",
+   "sec": "world",
+   "score": 5.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/politics/article-canada-urges-jimmy-lai-jail-release-hong-kong/",
+     "h": "Ottawa calls for release of jailed Hong Kong media mogul Jimmy Lai amid concerns over his health",
+     "l": "Global Affairs Canada says it is aware of reports that the publisher, who suffers from diabetes, has been hospitalized in Hong Kong",
+     "t": "2026-12-23T18:09:28.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+     "h": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
+     "l": "Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.",
+     "t": "2026-12-23T08:04:26.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Hong Kong",
+     "d": "Special administrative region of China",
+     "x": "Hong Kong is a special administrative region of China. Situated on China's southern coast just south of Shenzhen, it consists of Hong Kong Island, Kowloon, and the New Territories. With 7.5 million residents in a 1,114-square-kilometre (430 sq mi) territory, Hong Kong is the fourth-most densely populated region in the world."
+    },
+    {
+     "t": "Jimmy Lai",
+     "d": "Hong Kong businessman and activist (born 1947)",
+     "x": "Lai Chee-ying (Chinese: 黎智英; born 8 December 1947), also known as Jimmy Lai, is a Hong Kong businessman, politician, and political prisoner. He founded the clothing retailer Giordano, the media company Next Digital (formerly Next Media), and the newspaper Apple Daily. He is one of the main contributors to Hong Kong's pro-democracy camp, especially to the Democratic Party."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Can a credit freeze protect you if AI hackers steal your personal data?",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12204390/credit-freeze-lock-cybersecurity-protection/",
+     "h": "Can a credit freeze protect you if AI hackers steal your personal data?",
+     "l": "Credit freezes and credit alerts can help protect Canadians, but experts urge people to still check credit reports and be careful when clicking on links from trusted institutions.",
+     "t": "2026-12-24T11:00:11.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s14",
+   "title": "Love among coral reefs",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-love-among-coral-reefs/",
+     "h": "Love among coral reefs",
+     "l": "It seems like we have come a long way from coral reefs to humans, from touch to love. To paraphrase John Donne, no living organism is an island, entire of itself.",
+     "t": "2026-12-24T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+   "sec": "tech",
+   "score": 5,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+     "h": "OpenAI resumes testing model that wrote poetry and held a wedding",
+     "l": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun…",
+     "t": "2026-12-24T10:50:37.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "OpenAI",
+     "d": "American artificial intelligence company",
+     "x": "OpenAI Group PBC is an American artificial intelligence (AI) public benefit corporation (PBC) headquartered in San Francisco, California. It develops generative AI models, particularly its generative pre-trained transformer (GPT) series of large language models.\nIts release of ChatGPT in November 2022 accelerated an AI boom, leading to widespread use of generative AI; as of September 2026, ChatGPT is the…"
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "Emergency Management Minister urges the public to prepare for disruptions",
+   "sec": "canada",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-emergency-management-minister-urges-public-prepare-disruptions/",
+     "h": "Emergency Management Minister urges the public to prepare for disruptions",
+     "l": "Canadians need to be ready for natural disasters and cyberattacks, Eleanor Olszewski says",
+     "t": "2026-12-24T10:03:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "How a prestigious Ontario university treats repeated high school courses, online credits",
+   "sec": "canada",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-university-of-waterloo-repeated-courses-online-credits-high-school/",
+     "h": "How a prestigious Ontario university treats repeated high school courses, online credits",
+     "l": "The University of Waterloo changed its practices last summer, but redacted the reasons in access documents",
+     "t": "2026-12-24T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Salvation Army in Central Okanagan faces significant fundraising shortfall",
+   "sec": "canada",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12205017/salvation-army-central-okanagan-faces-significant-fundraising-shortfall/",
+     "h": "Salvation Army in Central Okanagan faces significant fundraising shortfall",
+     "l": "The 25 per cent increase from last year prompted the Salvation Army to close registration last Friday, nearly a week before Christmas--something it's never done before.",
+     "t": "2026-12-24T02:56:36.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Salvation Army",
+     "d": "Christian denomination and charity",
+     "x": "The Salvation Army is a Methodist Christian church and an international charitable organisation aligned with the Wesleyan-Holiness movement. It was founded and headquartered in London, England. The organisation reports a worldwide membership of over 1.7 million Salvationists, consisting of \"soldiers\", officers, and adherents who are collectively known as salvationists."
+    },
+    {
+     "t": "Okanagan",
+     "d": "Region of British Columbia, Canada",
+     "x": "The Okanagan ( OH-kə-NAH-gən), also called the Okanagan Valley and sometimes the Okanagan Country, is a region in the Canadian province of British Columbia defined by the basin of Okanagan Lake and the Canadian portion of the Okanagan River. It is part of the Okanagan Country, extending into the United States as Okanogan County in north-central Washington."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Final supermoon of 2026 to brighten UK skies tonight",
+   "sec": "science",
+   "score": 4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/crly5zexykv0o?at_medium=RSS&at_campaign=rss",
+     "h": "Final supermoon of 2026 to brighten UK skies tonight",
+     "l": "December's Cold Moon will be the closest full Moon to Earth in 2026, appearing larger and brighter than usual as it reaches peak fullness.",
+     "t": "2026-12-23T09:18:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Kelowna’s Metro Hub prepares Christmas gift bags for unhoused people",
+   "sec": "canada",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12205140/kelowna-metro-hub-prepares-christmas-gift-bags-unhoused-people/",
+     "h": "Kelowna’s Metro Hub prepares Christmas gift bags for unhoused people",
+     "l": "McLean says the hub regularly sees people suffering from frostbite, particularly when wet clothing makes it difficult to warm up.",
+     "t": "2026-12-24T02:47:18.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+   "sec": "science",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261219011211.htm",
+     "h": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+     "l": "Swedish scientists have transformed lightweight wood into a remarkably strong, transparent, and flexible material with a strength-to-weight ratio comparable to aluminum.",
+     "t": "2026-12-23T17:27:40.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+     "h": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+     "l": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer.",
+     "t": "2026-12-23T21:09:22.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity",
+   "sec": "tech",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+     "h": "One of the most intricate planetary missions ever stung by its own complexity",
+     "l": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
+     "t": "2026-12-23T19:00:10.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Beavers return to valley after 500-year absence",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr1553welkl7o?at_medium=RSS&at_campaign=rss",
+     "h": "Beavers return to valley after 500-year absence",
+     "l": "The family of beavers is making their home on a 2,500-acre estate in West Yorkshire",
+     "t": "2026-12-24T06:17:34.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+   "sec": "tech",
+   "score": 3,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
+     "h": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+     "l": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy.",
+     "t": "2026-12-23T18:47:35.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "sec": "tech",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+     "h": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+     "l": "Without good prompts, AI writes too many words too quickly.",
+     "t": "2026-12-23T18:30:32.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+   "sec": "science",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261214013820.htm",
+     "h": "James Webb spots a tiny red dot that could solve a giant black hole mystery",
+     "l": "The James Webb Space Telescope has uncovered the most distant Little Red Dot ever discovered, dating back to just 400 to 500 million years after the Big Bang.",
+     "t": "2026-12-23T12:41:56.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "Hundreds of papers include randomly generated data",
+   "sec": "tech",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+     "h": "Hundreds of papers include randomly generated data",
+     "l": "Only a subset of cases present the random data as genuine, though.",
+     "t": "2026-12-23T17:50:51.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s29",
+   "title": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+   "sec": "science",
+   "score": 2.7,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261212075410.htm",
+     "h": "Scientists returned an orphaned baby elephant to her family. What happened next was extraordinary",
+     "l": "The dramatic rescue and reunion of an orphaned elephant calf reveals the remarkable intelligence, communication skills, and lifelong family bonds of African elephants.",
+     "t": "2026-12-23T12:20:43.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s30",
+   "title": "Severe weather threatens busy US holiday travel",
+   "sec": "science",
+   "score": 2.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss",
+     "h": "Severe weather threatens busy US holiday travel",
+     "l": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+     "t": "2026-12-23T12:54:11.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2021",
+   "t": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
+   "w": "Tatmadaw"
+  },
+  {
+   "y": "2008",
+   "t": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
+   "w": "Lord's Resistance Army"
+  },
+  {
+   "y": "1999",
+   "t": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
+   "w": "Jihadism"
+  },
+  {
+   "y": "1979",
+   "t": "The Soviet government deployed troops in Afghanistan, starting the Soviet–Afghan War.",
+   "w": "Soviet–Afghan War"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Levels of processing model",
+   "wiki": "Levels of processing model",
+   "oneline": "The levels of processing model, created by Fergus I.",
+   "desc": "Psychological model of memory",
+   "p": [
+    "The levels of processing model, created by Fergus I. M. Craik and Robert S. Lockhart in 1972, describes memory recall of stimuli as a function of the depth of mental processing, where deeper levels of processing produce more elaborate and stronger memory than more shallow levels of processing. Shallow processing (e.g., processing based on phonemic and orthographic components) leads to a fragile memory trace that is susceptible to rapid decay. Conversely, deep processing (e.g., semantic processing) results in a more durable memory trace. There are three levels of processing in this model. Structural or visual processing involves remembering only the physical quality of the word (e.g. how the word is spelled and how letters look). Phonemic processing includes remembering the word by the way it sounds (e.g. the word tall rhymes with fall). Lastly, in semantic processing, individuals encode the meaning of the word with another word that is similar or has similar meaning. Once the word is perceived, the brain allows for a deeper processing.",
+    "This theory contradicts the multi-store Atkinson-Shiffrin memory model which represents memory strength as being continuously variable, the assumption being that rehearsal always improves long-term memory. They argued that rehearsal that consists simply of repeating previous analyses (maintenance rehearsal) does not enhance long-term memory.",
+    "In a study from 1975 (Craik and Tulving)…"
+   ],
+   "deck": "List of cognitive biases",
+   "n": 10,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Associative array",
+   "wiki": "Associative array",
+   "oneline": "In computer science, an associative array, key-value store, map, symbol table, or dictionary is an abstract data type that stores a collection of key/value pairs, such that each possible key appears at most once in the collection.",
+   "desc": "Data structure holding key/value pairs",
+   "p": [
+    "In computer science, an associative array, key-value store, map, symbol table, or dictionary is an abstract data type that stores a collection of key/value pairs, such that each possible key appears at most once in the collection. In mathematical terms, an associative array is a function with finite domain.",
+    "It supports 'lookup', 'remove', and 'insert' operations.",
+    "The dictionary problem is the classic problem of designing efficient data structures that implement associative arrays.",
+    "The two major solutions to the dictionary problem are hash tables and search trees.",
+    "It is sometimes also possible to solve the problem using directly addressed arrays, binary search trees, or other more specialized structures.",
+    "Many programming languages include associative arrays as primitive data types, while many other languages provide software libraries that support associative arrays. Content-addressable memory is a form of direct hardware-level support for associative arrays.",
+    "Associative arrays have many applications including such fundamental programming patterns as memoization and the decorator pattern.",
+    "The name does not come from the associative property known in mathematics. Rather, it arises from the association of values with keys. It should not be confused with associative processors."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 10,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Association fallacy",
+   "wiki": "Association fallacy",
+   "oneline": "The association fallacy is a formal fallacy in which it is assumed that, if a concept, whether physical or abstract, has certain properties, any other concept belonging to the same group as the first must also share these properties.",
+   "desc": "Formal fallacy",
+   "p": [
+    "The association fallacy is a formal fallacy in which it is assumed that, if a concept, whether physical or abstract, has certain properties, any other concept belonging to the same group as the first must also share these properties.",
+    "When it is an attempt to win favor by exploiting the audience's preexisting spite or disdain for something else, it is called guilt by association or an appeal to spite (Latin: argumentum ad odium). Guilt by association can be a component of ad hominem arguments which attack the speaker rather than addressing the claims, but they are a distinct class of fallacious argument, and both are able to exist independently of the other."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 10,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "tariff",
+   "pos": "noun",
+   "ipa": "/ˈtæɹəf/",
+   "origin": "Arabic",
+   "sense": "A system of government-imposed duties levied on imported or exported goods; a list of such duties, or the duties themselves.",
+   "ety": "From Italian tariffa (“arithmetical table; list of customs duties”), from Arabic تَعْرِيف (taʕrīf, “notification, explanation”). Equivalent to Portuguese and Spanish tarifa and the French tarif and first attested in 1592.",
+   "story": "US and China agree to extend trade truce by six months",
+   "etymon": "https://updownupdown.github.io/etymon/#word/tariff"
+  },
+  {
+   "w": "congressional",
+   "pos": "adjective",
+   "ipa": "/kəŋˈɡɹɛ.ʃə.nəl/",
+   "origin": "Other",
+   "sense": "Of or relating to a congress.",
+   "ety": "From congression + -al.",
+   "story": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+   "etymon": "https://updownupdown.github.io/etymon/#word/congressional"
+  },
+  {
+   "w": "landslide",
+   "pos": "noun",
+   "ipa": "/ˈlæn(d).slaɪd/",
+   "origin": "Germanic",
+   "sense": "A natural disaster that involves the breakup and downhill flow of rock, mud, water and anything caught in the path.",
+   "ety": "From land + slide.",
+   "story": "Serbia’s ex-central bank chief Dejan Soskic asked to form government",
+   "etymon": "https://updownupdown.github.io/etymon/#word/landslide"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "SpaceX",
+   "w": "SpaceX"
+  },
+  {
+   "t": "Starlink",
+   "w": "Starlink"
+  },
+  {
+   "t": "Serbia",
+   "w": "Serbia"
+  },
+  {
+   "t": "Clint Eastwood",
+   "w": "Clint Eastwood"
+  },
+  {
+   "t": "Hezbollah",
+   "w": "Hezbollah"
+  },
+  {
+   "t": "Beirut",
+   "w": "Beirut"
+  },
+  {
+   "t": "Hong Kong",
+   "w": "Hong Kong"
+  },
+  {
+   "t": "Jimmy Lai",
+   "w": "Jimmy Lai"
+  },
+  {
+   "t": "OpenAI",
+   "w": "OpenAI"
+  },
+  {
+   "t": "Salvation Army",
+   "w": "Salvation Army"
+  },
+  {
+   "t": "Okanagan",
+   "w": "Okanagan"
+  }
+ ]
+}
