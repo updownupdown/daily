@@ -1,0 +1,875 @@
+{
+ "v": 2,
+ "date": "2026-12-26",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "sec": "world",
+   "score": 15.2,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message",
+     "h": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+     "l": "Pope Leo XIV called for an awakening of the world's conscience in his traditional Christmas Day message, lamenting \"the darkness and cold\" suffered by children in Ukraine, Gaza and Sudan.",
+     "t": "2026-12-25T12:21:37.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-pope-leo-xiv-laments-plight-of-children-in-ukraine-gaza-and-sudan-in/",
+     "h": "Pope Leo XIV laments plight of children in Ukraine, Gaza and Sudan in Christmas address",
+     "l": "Leo addressed some 25,000 people in his message that also highlighted the challenges posed by artificial intelligence",
+     "t": "2026-12-25T12:54:01.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+     "h": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+     "l": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+     "t": "2026-12-25T16:09:00.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/pope-leo-xiv-marks-christmas-with-ai-warning-hope-for-peace/a-80295623?maca=en-rss-en-all-1573-rdf",
+     "h": "Pope Leo XIV marks Christmas with AI warning, hope for peace",
+     "l": "The pope said he hoped the \"peace of Christmas\" would spread around the world and warned of the dangers of artificial intelligence.",
+     "t": "2026-12-25T12:30:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness",
+     "h": "Pope seeks end to humanity's darkness",
+     "l": "Pope Leo XIV prayed for an end to the \"darkness of humanity\" fuelling the conflicts in Gaza, Sudan and Ukraine in his traditional \"Urbi et Orbi\" blessing on Friday as much of the world celebrated Christmas.",
+     "t": "2026-12-25T12:18:27.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Pope Leo XIV",
+     "d": "Head of the Catholic Church since 2025",
+     "x": "Pope Leo XIV (born Robert Francis Prevost, pronounced  PREE-vohst; September 14, 1955) is the head of the Catholic Church and sovereign of Vatican City.\nBorn in Chicago, United States, Prevost became a friar of the Order of Saint Augustine in 1977 and was ordained as a priest in 1982. He earned a Doctor of Canon Law degree in 1987 from the Pontifical University of St."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "sec": "world",
+   "score": 13.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "h": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "l": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+     "t": "2026-12-26T09:09:57.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ukraine-russia-war-accusations-of-breaking-christmas-ceasefire/",
+     "h": "Kyiv attacked by missiles after Christmas ceasefire between Russia and Ukraine ends",
+     "l": "First of three holiday truces ended at midnight, after both sides accused the other of violations",
+     "t": "2026-12-25T13:14:22.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+     "l": "Russia has launched renewed missile attacks on Kyiv after ignoring calls to extend a truce beyond Christmas. Two more ceasefires are planned in the next weeks. DW has more.",
+     "t": "2026-12-26T07:40:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends",
+     "h": "Ukraine war live: At least one killed in Russian missiles strikes on Kyiv as Christmas truce ends",
+     "l": "Russian ballistic missiles struck Kyiv about an hour after the 48-hour Christmas ceasefire expired, killing at least one and wounding 13 people.",
+     "t": "2026-12-26T06:05:34.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Kyiv",
+     "d": "Capital and largest city of Ukraine",
+     "x": "Kyiv, also spelled Kiev, is the capital and most populous city of Ukraine. Located in the north-central part of the country, it straddles both banks of the Dnieper River. As of January 2022, the population of Kyiv was 2,952,301, making it the seventh-most populous city in Europe."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "sec": "world",
+   "score": 13.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "l": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+     "t": "2026-12-26T08:34:20.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/boko-haram-attack-kills-56-chadian-soldiers-army-says/a-80297108?maca=en-rss-en-all-1573-rdf",
+     "h": "Boko Haram attack kills 56 Chadian soldiers, army says",
+     "l": "Boko Haram insurgents attacked a Chadian military patrol near Lake Chad on Friday, killing 56 soldiers.",
+     "t": "2026-12-26T09:45:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+     "h": "Chad says 56 soldiers killed in Boko Haram attack",
+     "l": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
+     "t": "2026-12-26T09:08:28.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers",
+     "h": "Boko Haram attack kills more than 50 Chadian soldiers",
+     "l": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army said on Friday.",
+     "t": "2026-12-26T07:15:13.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Boko Haram",
+     "d": "African jihadist organisation",
+     "x": "Boko Haram, officially known as Jama'at Ahl al-Sunna li al-Da'wa wa al-Jihad (JAS) and sometimes referred to as it Daular Musulunci, is a jihadist militant organisation based in northeastern Nigeria and also active in Chad, Niger, northern Cameroon, and Mali.\nFounded by Mohammed Yusuf in 2002, the group was led by Yusuf until his death in 2009."
+    },
+    {
+     "t": "Chad",
+     "d": "Country in Central Africa",
+     "x": "Chad, officially the Republic of Chad, is a landlocked country in Central Africa. It is bordered by Libya to the north, Sudan to the east, the Central African Republic to the south, Cameroon to the southwest, Nigeria to the southwest (at Lake Chad), and Niger to the west. Chad has a population of 20 million, of which 1.6 million live in the capital and largest city of N'Djamena."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "sec": "world",
+   "score": 12.8,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador",
+     "h": "El Nino-linked landslides kill at least 17 in Ecuador",
+     "l": "Floods and landslides have killed at least 17 people in Ecuador’s northwestern Esmeraldas region after torrential rains linked to the El Nino weather phenomenon, government officials said on Friday.",
+     "t": "2026-12-26T08:25:23.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ecuador-floods-and-landslides-kill-at-least-17/a-80296630?maca=en-rss-en-all-1573-rdf",
+     "h": "Ecuador floods and landslides kill at least 17",
+     "l": "Torrential rains have triggered floods and landslides in the Latin American country, destroying homes, blocking roads and burying people.",
+     "t": "2026-12-26T03:09:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss",
+     "h": "Rescuers search for survivors after deadly Ecuador landslides",
+     "l": "At least 17 people have been killed in Esmeraldas province following landslides caused by torrential rain, the country's government says.",
+     "t": "2026-12-26T03:50:18.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss",
+     "h": "17 people killed in landslides and floods in Ecuador",
+     "l": "At least 17 people have been killed in northern Ecuador amid a national emergency over El Nino.",
+     "t": "2026-12-26T06:13:54.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Ecuador",
+     "d": "Country in South America",
+     "x": "Ecuador, officially the Republic of Ecuador, is a country in northwestern South America, bordered by Colombia on the north, Peru on the east and south, and the Pacific Ocean on the west. It also includes the Galápagos Province which contains the Galápagos Islands in the Pacific, about 1,000 kilometers (540 nmi; 620 mi) west of the mainland. The country's capital is Quito, and the largest city is Guayaquil."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+   "sec": "world",
+   "score": 10.7,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+     "h": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+     "l": "Police say 15,000 of Hasina's supporters have rallied, with some blocking highways and throwing Molotov cocktails.",
+     "t": "2026-12-26T10:25:09.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+     "h": "Ex PM Hasina to return to Bangladesh on Monday",
+     "l": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails.",
+     "t": "2026-12-26T09:36:30.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+     "h": "Sheikh Hasina plans to return to Bangladesh on December 28",
+     "l": "Sheikh Hasina's Awami League party said she plans to return home to Bangladesh on Monday. Hasina's homecoming date has repeatedly shifted.",
+     "t": "2026-12-26T07:09:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Bangladesh",
+     "d": "Country in South Asia",
+     "x": "Bangladesh, officially the People's Republic of Bangladesh, is a country in South Asia. It is the eighth-most populous country in the world with a population of almost 180 million within an area of 148,461 square kilometres (57,321 sq mi), making it one of the most densely populated countries on Earth. Bangladesh shares land borders with India to the north, west, and east, and Myanmar to the southeast."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Fire at retirement home in Brazil leaves several dead",
+   "sec": "world",
+   "score": 9.9,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+     "h": "Fire at retirement home in Brazil leaves several dead",
+     "l": "At least 13 people were killed and others injured in a fire at a retirement home in southern Brazil on Christmas night. Authorities are investigating the cause of the blaze.",
+     "t": "2026-12-26T08:00:00.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "h": "At least 14 elderly killed in retirement home fire in southern Brazil",
+     "l": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "t": "2026-12-26T05:23:39.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+     "h": "At least 14 people killed in retirement home fire in southern Brazil",
+     "l": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
+     "t": "2026-12-26T07:30:35.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s7",
+   "title": "King’s Christmas message focuses on shared humanity amid scientific change",
+   "sec": "world",
+   "score": 9.1,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12204644/kings-christmas-message-focuses-on-shared-humanity-amid-scientific-change/",
+     "h": "King’s Christmas message focuses on shared humanity amid scientific change",
+     "l": "Revolutionary technologies and the pace of change can cause us to 'lose sight of that which unites us,' the King says in his Christmas message.",
+     "t": "2026-12-25T15:00:39.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/video-king-charles-members-of-royal-family-attend-christmas-service/",
+     "h": "King Charles, members of royal family attend Christmas service",
+     "l": "King Charles leads members of the royal family to Christmas service without queen who is absent with flu.",
+     "t": "2026-12-25T14:20:16.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261225-king-charles-iii-technology-must-not-eclipse-humanity-annual-christmas-message",
+     "h": "King Charles III says technology must not 'eclipse' humanity in annual Christmas message",
+     "l": "Britain's King Charles III warned that new technologies must not be allowed to \"eclipse\" the \"light of humanity\" and described the desire to help those in need as \"the very essence ...",
+     "t": "2026-12-25T17:18:34.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s8",
+   "title": "Finland says ‘highly likely’ downed object was a Russian cruise missile",
+   "sec": "world",
+   "score": 8.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-finland-says-highly-likely-downed-object-was-a-russian-cruise-missile/",
+     "h": "Finland says ‘highly likely’ downed object was a Russian cruise missile",
+     "l": "President says there’s no reason to believe the incident was a deliberate act directed against the country",
+     "t": "2026-12-25T15:33:49.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+     "h": "Finland downed suspected Russian cruise missile, Stubb says",
+     "l": "Finland summoned Russia’s ambassador after shooting down what President Stubb said was likely an explosive-carrying Russian Kh-101 cruise missile in a \"serious and exceptional\" breach of airspace.",
+     "t": "2026-12-25T13:45:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace",
+     "h": "Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace",
+     "l": "Finland's foreign ministry on Friday summoned Russia's ambassador over the \"serious and exceptional\" violation of the country's airspace earlier this week in which a Finnish fighter jet shot down an object believed to be a Russian cruise…",
+     "t": "2026-12-25T14:42:36.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s9",
+   "title": "Congo: Ebola outbreak death toll tops 7,000",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf",
+     "h": "Congo: Ebola outbreak death toll tops 7,000",
+     "l": "Medical experts are concerned about a lack of surveillance and access to care in North Kivu province.",
+     "t": "2026-12-26T10:48:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows",
+     "h": "Ebola death toll tops 7,000 in record outbreak, government data shows",
+     "l": "Ebola has killed more than 7,000 people in DR Congo according to government data released on Saturday, despite containment efforts.",
+     "t": "2026-12-26T10:12:49.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Ebola",
+     "d": "Hemorrhagic fever caused by ebolaviruses",
+     "x": "Ebola, also known as Ebola virus disease (EVD) and Ebola hemorrhagic fever (EHF), is a zoonotic viral hemorrhagic fever in humans and other primates, caused by four of the six known ebolaviruses. Symptoms typically start anywhere between two days and three weeks after infection. The first symptoms are usually fever, sore throat, muscle pain, and headaches."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "U.S. warship spotted off Cuba amid fears of military strike",
+   "sec": "world",
+   "score": 7.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-warship-spotted-off-cuba-amid-fears-of-military-strike/",
+     "h": "U.S. warship spotted off Cuba amid fears of military strike",
+     "l": "Warship with helicopters spotted on Christmas Eve from cruise ship",
+     "t": "2026-12-26T01:25:40.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+     "h": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+     "l": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
+     "t": "2026-12-26T09:35:41.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s11",
+   "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+   "sec": "world",
+   "score": 7.5,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf",
+     "h": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
+     "l": "Sudan's army accused the Rapid Support Forces (RSF) paramilitaries of attacking from Ethiopian territory. Artillery fire also hit Ethiopian towns, injuring dozens of civilians.",
+     "t": "2026-12-26T10:10:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
+     "h": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
+     "l": "Addis Ababa says it rejects attempts to attribute the RSF's recent attacks in Sudan to the Ethiopian state.",
+     "t": "2026-12-26T07:55:15.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Sudan",
+     "d": "Country in Northeast Africa",
+     "x": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south."
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "title": "Al Jazeera network banned from operating in Pakistan",
+   "sec": "world",
+   "score": 6.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+     "h": "Al Jazeera network banned from operating in Pakistan",
+     "l": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+     "t": "2026-12-26T07:05:51.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban",
+     "h": "Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban",
+     "l": "Qatari broadcaster Al Jazeera on Friday condemned Pakistan’s decision to halt its operations in the country, saying the move undermined “the independence of journalism”.",
+     "t": "2026-12-25T22:07:57.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s13",
+   "title": "Thousands without power across Maritimes as Christmas morning sees storms for parts of Canada",
+   "sec": "canada",
+   "score": 6,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-parts-of-canada-face-stormy-christmas-morning/",
+     "h": "Thousands without power across Maritimes as Christmas morning sees storms for parts of Canada",
+     "l": "More than 70,000 customers are affected by outages across Nova Scotia, New Brunswick and PEI according to provincial utilities",
+     "t": "2026-12-25T13:23:42.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12206782/christmas-day-weather-2026/",
+     "h": "Christmas morning sees storms for parts of Canada",
+     "l": "For some Canadians, it is shaping up to be a stormy Christmas Morning with Environment Canada issuing high wind and rainfall warnings with some snow.",
+     "t": "2026-12-25T13:18:56.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "The Maritimes",
+     "d": "Region of Eastern Canada",
+     "x": "The Maritimes, also called the Maritime provinces, is a region of Eastern Canada consisting of three provinces: New Brunswick, Nova Scotia, and Prince Edward Island. The Maritimes had a population of 1,899,324 in 2021, which makes up 5.1% of Canada's population. Together with Canada's easternmost province, Newfoundland and Labrador, the Maritime provinces make up the region of Atlantic Canada."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12198550/canada-us-trade-deal-ipsos-poll/",
+     "h": "55% Canadians want delay in U.S. trade deal until Trump’s gone: poll",
+     "l": "As Canada braces for more U.S. tariffs in the new year, Canadians are not feeling very optimistic about a trade deal with the Trump administration, polling suggests.",
+     "t": "2026-12-26T11:00:05.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "In memoriam: Notable people we lost in 2026",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-notable-deaths-in-2026/",
+     "h": "In memoriam: Notable people we lost in 2026",
+     "l": "Selfless visionaries, generational actors, and impactful politicians among those who died this year",
+     "t": "2026-12-26T10:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "USS Notable",
+     "d": "List of ships with the same or similar names",
+     "x": "USS Notable is a name used more than once by the U.S. Navy:\n\nUSS Notable (AM-267) was laid down 17 September 1943 by the Gulf Shipbuilding Corp., Chickasaw, Alabama.\nUSS Notable (MSO-460) was laid down 8 June 1953 by Higgins Inc., New Orleans, Louisiana."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "German voice actors who fear being dubbed out of existence by AI",
+   "sec": "tech",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+     "h": "German voice actors who fear being dubbed out of existence by AI",
+     "l": "Hundreds of dubbing actors have for months objected to a contract that they fear could eventually see them replaced by AI.",
+     "t": "2026-12-26T00:15:05.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+     "h": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "l": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+     "t": "2026-12-25T21:15:05.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "HelloFresh says hackers used AI to access customer data",
+   "sec": "canada",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-hellofresh-says-hackers-used-ai-to-access-customer-data/",
+     "h": "HelloFresh says hackers used AI to access customer data",
+     "l": "Info compromised may include names, addresses and phone number, meal-kit company says",
+     "t": "2026-12-25T22:22:27.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "HelloFresh",
+     "d": "German meal kit provider",
+     "x": "HelloFresh SE is a German multinational meal-kit company based in Berlin. Founded in 2011, it is one of the largest meal-kit providers in the world, operating in Australia, Canada, New Zealand, the United States, and Western Europe (Austria, Belgium, Denmark, France, Germany, Ireland, Luxembourg, Netherlands, Norway, Sweden, Switzerland, and the United Kingdom)."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+   "sec": "science",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+     "h": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+     "l": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales.",
+     "t": "2026-12-25T15:33:18.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Ford’s comments about shooting home invaders sparked conversation, Peel police deputy chief says",
+   "sec": "canada",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-doug-ford-home-invasion-comments-conversation-peel-deputy-police-chief/",
+     "h": "Ford’s comments about shooting home invaders sparked conversation, Peel police deputy chief says",
+     "l": "Premier said he would use his own gun to defend his family after man killed in latest Toronto home invasion",
+     "t": "2026-12-25T22:15:53.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Crisis advocate urges Canada to test German disaster-volunteer plan",
+   "sec": "canada",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12206839/canada-crisis-response-volunteer/",
+     "h": "Crisis advocate urges Canada to test German disaster-volunteer plan",
+     "l": "Eva Cohen is at the forefront of efforts to change how Canadians respond to a world where Ottawa says climate change and geopolitical instability present growing risks to safety.",
+     "t": "2026-12-25T16:20:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+   "sec": "tech",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+     "h": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+     "l": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post.",
+     "t": "2026-12-25T13:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "China warns of global economic chaos over US chip law",
+   "sec": "tech",
+   "score": 3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "h": "China warns of global economic chaos over US chip law",
+     "l": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "t": "2026-12-25T14:01:20.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261213035439.htm",
+     "h": "NASA’s Hubble spots a bizarre galaxy whose center spins sideways",
+     "l": "A seemingly ordinary spiral galaxy photographed by Hubble hides a remarkable secret: its inner stars and gas rotate perpendicular to the rest of the galaxy.",
+     "t": "2026-12-25T13:46:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+   "sec": "tech",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+     "h": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+     "l": "This holiday season, give the gift of repairability.",
+     "t": "2026-12-25T11:00:28.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "sec": "tech",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+     "h": "Jensen Huang and the dark side of the founder myth",
+     "l": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it.",
+     "t": "2026-12-25T12:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Volkswagen is the canary in China’s automotive coal mine",
+   "sec": "tech",
+   "score": 2.7,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+     "h": "Volkswagen is the canary in China’s automotive coal mine",
+     "l": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix.",
+     "t": "2026-12-25T12:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "How the West's new animal arrivals are settling in",
+   "sec": "science",
+   "score": 2.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm0qjx3ylj4eo?at_medium=RSS&at_campaign=rss",
+     "h": "How the West's new animal arrivals are settling in",
+     "l": "Keepers give the BBC an update on several new arrivals to mark Christmas and have shared new pictures of the young animals.",
+     "t": "2026-12-25T08:32:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s29",
+   "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+   "sec": "science",
+   "score": 2.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+     "h": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+     "l": "A Scotland-based scientist is spending her Christmas Day working on Christmas Island to study the annual migration of red crabs.",
+     "t": "2026-12-25T09:14:22.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2025",
+   "t": "Israel recognises Somaliland as an independent state, becoming the first country to do so.",
+   "w": "Israel–Somaliland relations"
+  },
+  {
+   "y": "2015",
+   "t": "A violent tornado moved through several suburbs of Dallas, United States, killing ten and injuring almost 500 others.",
+   "w": "2015 Garland–Rowlett tornado"
+  },
+  {
+   "y": "2006",
+   "t": "Two earthquakes off the southwest coast of Taiwan damaged submarine communications cables, disrupting Internet services in Asia and affecting financial transactions.",
+   "w": "2006 Hengchun earthquakes"
+  },
+  {
+   "y": "2004",
+   "t": "A major earthquake and tsunami devastated communities around the Indian Ocean, killing an estimated 227,898 people in 14 countries.",
+   "w": "2004 Indian Ocean earthquake and tsunami"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Cultural-historical psychology",
+   "wiki": "Cultural-historical psychology",
+   "oneline": "Cultural-historical psychology is a branch of psychological theory and practice associated with Lev Vygotsky and Alexander Luria and their Circle, who initiated it in the mid-1920s–1930s.",
+   "desc": "Branch of psychology",
+   "p": [
+    "Cultural-historical psychology is a branch of psychological theory and practice associated with Lev Vygotsky and Alexander Luria and their Circle, who initiated it in the mid-1920s–1930s. The phrase \"cultural-historical psychology\" never occurs in the writings of Vygotsky, and was subsequently ascribed to him by his critics and followers alike, yet it is under this title that this intellectual movement is now widely known. The main goal of Vygotsky–Luria project was the establishment of a \"new psychology\" that would account for the inseparable unity of mind, brain and culture in their development (and/or degradation) in concrete socio-historical settings (in case of individuals) and throughout the history of humankind as socio-biological species.",
+    "In its most radical forms, the theory that Vygotsky and Luria were attempting to build was expressed in terms of a \"science of Superman\", and was closely linked with the pronouncement for the need in a new psychological theory of consciousness and its relationship to the development of higher psychological functions. All this theoretical (mostly, speculative) and experimental empirical work was attempted by the members of the Vygotsky Circle (also referred to as \"Vygotsky–Luria Circle\")."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 12,
+   "of": 334
+  },
+  "tech": {
+   "concept": "PEST analysis",
+   "wiki": "PEST analysis",
+   "oneline": "In business analysis, PEST analysis (political, economic, social and technological) is a framework of external macro-environmental factors used in strategic management and market research.",
+   "desc": "Business analysis framework",
+   "p": [
+    "In business analysis, PEST analysis (political, economic, social and technological) is a framework of external macro-environmental factors used in strategic management and market research.",
+    "PEST analysis was developed in 1967 by Francis Aguilar as an environmental scanning framework for businesses to understand the external conditions and relations of a business in order to assist managers in strategic planning. It has also been termed ETPS analysis.",
+    "PEST analyses give an overview of the different macro-environmental factors to be considered by a business, indicating market growth or decline, business position, as well as the potential of and direction for operations."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 12,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Philosophical fiction",
+   "wiki": "Philosophical fiction",
+   "oneline": "Philosophical fiction is any fiction that devotes a significant portion of its content to the sort of questions addressed by philosophy.",
+   "desc": "Literary genre of fiction with philosophical themes",
+   "p": [
+    "Philosophical fiction is any fiction that devotes a significant portion of its content to the sort of questions addressed by philosophy. It might explore any facet of the human condition, including the function and role of society, the nature and motivation of human acts, the purpose of life, ethics or morals, the role of art in human lives, the role of experience or reason in the development of knowledge, whether there exists free will, or any other topic of philosophical interest. Philosophical fiction includes the novel of ideas, which can also fall under the genre of science fiction, utopian and dystopian fiction, and bildungsroman."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 12,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "conscience",
+   "pos": "noun",
+   "ipa": "/ˈkɑn.ʃəns/",
+   "origin": "Latin",
+   "sense": "The ethical or moral sense of right and wrong, chiefly as it affects a person’s own behaviour and forms their attitude to their past actions.",
+   "ety": "From Middle English conscience, from Old French conscience, from Latin conscientia (“knowledge within oneself”) (a calque of Ancient Greek σῠνείδησῐς (sŭneídēsĭs)), from consciens, present participle of conscire (“to know, to be conscious (of wrong)”), from com- (“together”) + scire (“to know”).",
+   "story": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
+   "etymon": "https://updownupdown.github.io/etymon/#word/conscience"
+  },
+  {
+   "w": "northwestern",
+   "pos": "adjective",
+   "ipa": "/nɔːθˈwɛstn̩/",
+   "origin": "Germanic",
+   "sense": "Of or pertaining to the northwest; from or to in such a direction.",
+   "ety": "Probably the reflex of Old English *norþwesterne, equivalent to north + western, cognate with or formed similarly to Middle Low German nōrtwestern and Old High German nordwestrōni. Compare earlier northeastern, southeastern, and southwestern.",
+   "story": "El Nino-linked landslides kill at least 17 in Ecuador",
+   "etymon": "https://updownupdown.github.io/etymon/#word/northwestern"
+  },
+  {
+   "w": "humanity",
+   "pos": "noun",
+   "ipa": "/hjuˈmænɪti/",
+   "origin": "Latin",
+   "sense": "Humankind; human beings as a group.",
+   "ety": "Inherited from Middle English humanyte, humanite, humanitye, from Old French humanité, from Latin hūmānitās. By surface analysis, human or humane + -ity. Partly displaced mankind, from Old English mancynn (literally “human race”).",
+   "story": "King’s Christmas message focuses on shared humanity amid scientific change",
+   "etymon": "https://updownupdown.github.io/etymon/#word/humanity"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Pope Leo XIV",
+   "w": "Pope Leo XIV"
+  },
+  {
+   "t": "Kyiv",
+   "w": "Kyiv"
+  },
+  {
+   "t": "Boko Haram",
+   "w": "Boko Haram"
+  },
+  {
+   "t": "Chad",
+   "w": "Chad"
+  },
+  {
+   "t": "Ecuador",
+   "w": "Ecuador"
+  },
+  {
+   "t": "Bangladesh",
+   "w": "Bangladesh"
+  },
+  {
+   "t": "Ebola",
+   "w": "Ebola"
+  },
+  {
+   "t": "Sudan",
+   "w": "Sudan"
+  },
+  {
+   "t": "HelloFresh",
+   "w": "HelloFresh"
+  }
+ ]
+}
