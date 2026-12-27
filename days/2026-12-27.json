@@ -1,0 +1,861 @@
+{
+ "v": 2,
+ "date": "2026-12-27",
+ "refreshed": "Gathered at 6:03 AM from 9 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Israeli strike kills Hezbollah military commander near Beirut",
+   "sec": "world",
+   "score": 16.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+     "h": "Hezbollah's top military commander killed in Israeli air strike",
+     "l": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+     "t": "2026-12-27T06:48:17.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israeli-strike-kills-hezbollah-military-commander-near-beirut/",
+     "h": "Israeli strike kills Hezbollah military commander near Beirut",
+     "l": "Attack marks the first strike on a senior Hezbollah figure since Prime Minister Gadi Eisenkot took office",
+     "t": "2026-12-27T04:57:08.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/hezbollah-confirms-death-of-chief-of-staff-in-israeli-strike",
+     "h": "Hezbollah confirms death of chief of staff in Israeli strike",
+     "l": "The Israeli military says it has killed Hezbollah’s top military commander in an air strike south of Beirut. The IDF said it targeted Bilal Abu Issa, the Iran-backed group’s chief of staff, at a hideout in the Mount Lebanon area,…",
+     "t": "2026-12-27T09:31:58.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+     "h": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+     "l": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
+     "t": "2026-12-26T17:13:16.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+     "h": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "l": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+     "t": "2026-12-27T03:21:40.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    },
+    {
+     "t": "Beirut",
+     "d": "Capital and largest city of Lebanon",
+     "x": "Beirut (  bay-ROOT; Arabic: بيروت, romanised: ) is the capital and largest city of Lebanon. As of 2025, Greater Beirut has a population of 2.4 million, just under half of Lebanon's population, which makes it the twelfth-largest city in the Levant region and the sixteenth-largest in the Arab world. The city is situated on a peninsula at the midpoint of Lebanon's Mediterranean coast."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "sec": "world",
+   "score": 13.7,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/serbia-votes-for-president-in-shadow-of-factory-blasts/a-80299723?maca=en-rss-en-all-1573-rdf",
+     "h": "Serbia votes for president in shadow of factory blasts",
+     "l": "Radomir Saicic, a prominent figure in the student protest movement, is widely seen as the frontrunner for the presidency.",
+     "t": "2026-12-27T09:46:00.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "h": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "l": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+     "t": "2026-12-27T07:31:29.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/serbia-to-hold-presidential-election",
+     "h": "Serbia to hold presidential election",
+     "l": "More than six million Serbians are expected to head to the polls this Sunday for a presidential election overshadowed by a deadly explosion at an arms factory just weeks ago, which killed at least 20 people.",
+     "t": "2026-12-26T17:00:48.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+     "h": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+     "l": "Student-backed candidate seen as frontrunner in presidential race after deadly factory blasts disrupted campaigning.",
+     "t": "2026-12-27T03:55:34.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Serbia",
+     "d": "Country in Southeastern and Central Europe",
+     "x": "Serbia, officially the Republic of Serbia, is a landlocked country in Southeastern and Central Europe. It is bordered by Hungary to the north, Romania to the northeast, Bulgaria to the southeast, North Macedonia to the south, Croatia to the northwest, Bosnia and Herzegovina to the west, Montenegro to the southwest, and it also claims a border with Albania through the disputed territory of Kosovo.\nSerbia has about…"
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "At least 20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
+   "sec": "world",
+   "score": 12.4,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/crowd-crushes-at-christmas-charity-events-kill-dozens-in-nigeria?traffic_source=rss",
+     "h": "Crowd crushes at Christmas charity events kill dozens in Nigeria",
+     "l": "Crowd crushes at Christmas charity events in Nigeria have killed at least 39 people in two days.",
+     "t": "2026-12-27T08:36:45.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-women-kill-second-nigeria-stampede-christmas-food-distribution/",
+     "h": "At least 20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
+     "l": "19 people died Friday during a stampede at a Christmas charity event in the southern city of Calabar",
+     "t": "2026-12-26T19:33:50.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+     "h": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+     "l": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
+     "t": "2026-12-26T20:45:16.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf",
+     "h": "Nigeria: At least 20 women killed in second Christmas stampede",
+     "l": "At least 20 women were killed in a stampede during a Christmas food distribution in Nigeria's Bauchi State. This is the second deadly incident in Nigeria in two days, following the death of 19 people in Calabar.",
+     "t": "2026-12-26T19:00:00.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s4",
+   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "sec": "world",
+   "score": 12.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+     "h": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "l": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+     "t": "2026-12-26T13:05:14.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-ukraine-christmas-ceasefire-ends-finland-probe/",
+     "h": "Zelensky warns that Russia is planning ‘massive’ strike after Christmas ceasefire ends",
+     "l": "Russian attack on Kyiv killed one person, wounded more than a dozen after first of three planned holiday truces ended",
+     "t": "2026-12-26T13:02:17.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends",
+     "h": "Russian strikes on Kyiv kill 1, wound 13 after Christmas ceasefire ends",
+     "l": "Russian missile attacks on Kyiv killed one person and wounded 13 after a 48-hour US-backed Christmas ceasefire ended late Friday, Ukrainian authorities said.",
+     "t": "2026-12-26T21:11:33.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+     "h": "Russia hits Kyiv with missiles after Christmas truce ends",
+     "l": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+     "t": "2026-12-26T09:09:57.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s5",
+   "title": "Boko Haram attack kills dozens of Chadian soldiers",
+   "sec": "world",
+   "score": 11.3,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers",
+     "h": "Boko Haram attack kills dozens of Chadian soldiers",
+     "l": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
+     "t": "2026-12-26T11:32:03.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+     "h": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+     "l": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+     "t": "2026-12-26T15:19:58.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-chad-president-says-boko-haram-militants-who-killed-dozens-of-soldiers/",
+     "h": "Chad President says Boko Haram militants who killed dozens of soldiers fled to Niger",
+     "l": "Attack is one of the deadliest recent cross-border attacks by the Nigeria-based jihadist group",
+     "t": "2026-12-26T14:19:34.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad",
+     "h": "Boko Haram attacks kill 56 in Chad",
+     "l": "Chad says 56 of its soldiers have been killed and another 145 wounded in an assault blamed on Boko Haram. Hundreds of attackers were also reportedly killed.",
+     "t": "2026-12-26T16:56:53.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Boko Haram",
+     "d": "African jihadist organisation",
+     "x": "Boko Haram, officially known as Jama'at Ahl al-Sunna li al-Da'wa wa al-Jihad (JAS) and sometimes referred to as it Daular Musulunci, is a jihadist militant organisation based in northeastern Nigeria and also active in Chad, Niger, northern Cameroon, and Mali.\nFounded by Mohammed Yusuf in 2002, the group was led by Yusuf until his death in 2009."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Israel hits east Lebanon after strike kills Hezbollah leader",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "h": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "l": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+     "t": "2026-12-27T10:53:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss",
+     "h": "Israel kills Hezbollah commander, Lebanon protests suspended: What we know",
+     "l": "The killing of Hajj Abu Issa comes amid the group's widespread protests against the Lebanese government.",
+     "t": "2026-12-27T09:15:20.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests",
+     "h": "Hezbollah supporters keep up Beirut airport roads blockade in fresh protests",
+     "l": "Hezbollah supporters blocked roads to Beirut's airport Saturday as the group demanded the release of people detained over seized explosives and the reversal of a March ban on its military and security activities.",
+     "t": "2026-12-26T19:35:39.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "sec": "world",
+   "score": 10.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/israel-gadi-eisenkot-holds-emergency-meeting",
+     "h": "Israel: Gadi Eisenkot holds emergency meeting",
+     "l": "Israeli Prime Minister Gadi Eisenkot is holding a special meeting this Sunday to address what he described as “violence and incitement of hatred in Israeli society”.",
+     "t": "2026-12-27T09:52:58.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "h": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "l": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+     "t": "2026-12-27T04:25:20.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israel-anti-government-protest-eisenkot/",
+     "h": "Latest Israeli anti-government protest turns violent as Eisenkot warns against incitement",
+     "l": "As 2,000 police officers deployed for the main protest in Tel Aviv, police say they have arrested at least two people",
+     "t": "2026-12-26T21:03:42.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Protests against the Eisenkot government",
+     "d": "2026 anti-government protests in Israel",
+     "x": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government.\nThe protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu. Protesters have targeted politicians and Arabs, shouting anti-Arab slogans and attacking them."
+    },
+    {
+     "t": "2026 Israeli government formation",
+     "d": "",
+     "x": "The 2026 Israeli government formation took place following the 27 October 2026 legislative election, in which no political bloc won an outright majority in the 120-seat Knesset. On 10 December 2026, Yashar leader Gadi Eisenkot became the prime minister and established the 38th government of Israel by assembling a minority coalition comprising Yashar, Yisrael Beiteinu, The Democrats, Yesh Atid, and United Torah…"
+    },
+    {
+     "t": "Thirty-eighth government of Israel",
+     "d": "Cabinet formed after the 2026 election",
+     "x": "The thirty-eighth government of Israel is the current cabinet of Israel, formed on 10 December 2026 following the 2026 Israeli legislative election. It is led by Gadi Eisenkot, the prime minister of Israel and leader of Yashar."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "sec": "world",
+   "score": 9.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+     "h": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+     "l": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+     "t": "2026-12-26T16:14:23.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/27/why-sheikh-hasina-wants-to-return-to-bangladesh-despite-a-death-sentence?traffic_source=rss",
+     "h": "Why Sheikh Hasina wants to return to Bangladesh despite a death sentence",
+     "l": "More than two years after her government was toppled, ex-PM plans return from India as Dhaka warns of immediate arrest.",
+     "t": "2026-12-27T07:17:03.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/ex-pm-hasina-to-return-to-bangladesh-on-monday",
+     "h": "Ex PM Hasina to return to Bangladesh on Monday",
+     "l": "Supporters of former Bangladeshi prime minister Sheikh Hasina have taken to the streets ahead of her planned return to the country, with some demonstrators throwing Molotov cocktails.",
+     "t": "2026-12-26T09:36:30.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Sheikh Hasina",
+     "d": "Prime Minister of Bangladesh (1996–2001, 2009–2024)",
+     "x": "Sheikh Hasina Wazed (born 28 September 1947) is a Bangladeshi politician who twice served as the Prime Minister of Bangladesh from 1996 to 2001 and again from 2009 until her resignation in 2024. She is Bangladesh's longest-serving prime minister and the longest-serving female head of government in history."
+    },
+    {
+     "t": "Unrest",
+     "d": "Sociopolitical turbulence and discontent, may involve riots",
+     "x": "Unrest, also called disaffection, is a sociological phenomenon, including:"
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/fire-engulfs-retirement-home-in-brazil-killing-more-than-a-dozen-residents?traffic_source=rss",
+     "h": "Fire engulfs retirement home in Brazil, killing more than a dozen residents",
+     "l": "A fire broke out at a retirement home in southern Brazil on Christmas Day, killing at least 14 people.",
+     "t": "2026-12-27T10:33:45.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+     "h": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "l": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "t": "2026-12-26T12:10:29.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s10",
+   "title": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+   "sec": "world",
+   "score": 7.9,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert",
+     "h": "At least nine killed in stadium crush before French rapper's Cameroon concert",
+     "l": "State broadcasters in Cameroon reported that at least nine women were crushed to death on Saturday as crowds entered a stadium in the country's capital, where 27-year-old French rapper Tiakola was set to perform.",
+     "t": "2026-12-27T10:08:35.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+     "h": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
+     "l": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
+     "t": "2026-12-27T07:26:19.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Cameroon",
+     "d": "Country in Central Africa",
+     "x": "Cameroon, officially the Republic of Cameroon, is a country in Central Africa. It shares boundaries with Nigeria to the west and north, Chad to the northeast, the Central African Republic to the east, and Equatorial Guinea, Gabon, and the Republic of the Congo to the south. Its coastline lies on the Bight of Biafra, part of the Gulf of Guinea, and the Atlantic Ocean."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "sec": "world",
+   "score": 7.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+     "h": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+     "l": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+     "t": "2026-12-27T08:33:11.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss",
+     "h": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+     "l": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+     "t": "2026-12-27T05:06:12.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+   "sec": "world",
+   "score": 7.2,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/israel-pro-netanyahu-protesters-clash-with-police-in-tel-aviv/a-80299682?maca=en-rss-en-all-1573-rdf",
+     "h": "Israel: Pro-Netanyahu protesters clash with police in Tel Aviv",
+     "l": "Another protest against the new Israeli government has turned violent, with several police officers hurt in clashes. Former Prime Minister Benjamin Netanyahu has urged nonviolence but appealed for further rallies.",
+     "t": "2026-12-27T08:44:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+     "h": "Clashes erupt at anti-government protests in Israel",
+     "l": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
+     "t": "2026-12-27T01:37:04.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Protests against the Eisenkot government",
+     "d": "2026 anti-government protests in Israel",
+     "x": "Following the 10 December 2026 formation of Israel's thirty-eighth government led by Prime Minister Gadi Eisenkot, a series of far-right protests and riots have taken place in Israel against the new government.\nThe protests have been encouraged by ousted prime minister and opposition leader Benjamin Netanyahu. Protesters have targeted politicians and Arabs, shouting anti-Arab slogans and attacking them."
+    },
+    {
+     "t": "2026 Israeli government formation",
+     "d": "",
+     "x": "The 2026 Israeli government formation took place following the 27 October 2026 legislative election, in which no political bloc won an outright majority in the 120-seat Knesset. On 10 December 2026, Yashar leader Gadi Eisenkot became the prime minister and established the 38th government of Israel by assembling a minority coalition comprising Yashar, Yisrael Beiteinu, The Democrats, Yesh Atid, and United Torah…"
+    },
+    {
+     "t": "Thirty-eighth government of Israel",
+     "d": "Cabinet formed after the 2026 election",
+     "x": "The thirty-eighth government of Israel is the current cabinet of Israel, formed on 10 December 2026 following the 2026 Israeli legislative election. It is led by Gadi Eisenkot, the prime minister of Israel and leader of Yashar."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Rogers says customer data may have been accessed in cyberattack",
+   "sec": "canada",
+   "score": 5.7,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/",
+     "h": "Rogers says customer data may have been accessed in cyberattack",
+     "l": "Rogers says a third party gained unauthorized access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador.",
+     "t": "2026-12-26T14:44:14.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/",
+     "h": "Rogers reports cybersecurity incident, warns customer data may have been accessed",
+     "l": "Third party gained access to an internal system used by employees serving customers in Ontario, New Brunswick and Newfoundland and Labrador",
+     "t": "2026-12-26T14:35:36.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s14",
+   "title": "Does Dave Meslin have the recipe to turn a small Ontario municipality into a model of democratic innovation?",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-does-dave-meslin-have-the-recipe-to-turn-a-small-ontario-municipality/",
+     "h": "Does Dave Meslin have the recipe to turn a small Ontario municipality into a model of democratic innovation?",
+     "l": "A prolific democratic reform activist, he now plans to put his ideas into action as town councillor for Grey Highlands",
+     "t": "2026-12-27T10:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Dave Meslin",
+     "d": "Community organizer and activist in Toronto",
+     "x": "David Meslin is a Canadian community organizer and activist. Originally living and active in Toronto he's now living in Grey Highlands, Ontario."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "Can putting away digital screens make for a happier life?",
+   "sec": "science",
+   "score": 4.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cvlyjy0g99jxo?at_medium=RSS&at_campaign=rss",
+     "h": "Can putting away digital screens make for a happier life?",
+     "l": "Many UK adults spend more than four hours online a day - should we do something else with that time?",
+     "t": "2026-12-27T06:38:24.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "New Manx scheme could pay landowners to help nature",
+   "sec": "science",
+   "score": 4.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+     "h": "New Manx scheme could pay landowners to help nature",
+     "l": "Proposed rules would allow restoration projects to generate carbon credits that could be sold to businesses.",
+     "t": "2026-12-27T07:17:44.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "Beavers and their baby create new wetland habitat",
+   "sec": "science",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+     "h": "Beavers and their baby create new wetland habitat",
+     "l": "It is hoped the family of beavers will protect the area, in Lincolnshire, from floods and drought.",
+     "t": "2026-12-27T07:14:48.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Gretzky’s first hockey boss, Nelson Skalbania, dies at 88",
+   "sec": "canada",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12207355/gretzky-nelson-skalbania-dies-88/",
+     "h": "Gretzky’s first hockey boss, Nelson Skalbania, dies at 88",
+     "l": "The magnate made waves in Vancouver, Edmonton and beyond for a career run on handshakes, napkin deals and a private jet.",
+     "t": "2026-12-26T22:24:37.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Nelson Skalbania",
+     "d": "Canadian engineer and businessman (1938–2026)",
+     "x": "Nelson Mathew Skalbania (February 12, 1938 – December 24, 2026) was a Canadian engineer and businessman from Vancouver, British Columbia, who is best known for signing a then 17-year-old Wayne Gretzky to the Indianapolis Racers of the World Hockey Association, and for his high-profile real estate flipping."
+    },
+    {
+     "t": "Wayne Gretzky",
+     "d": "Canadian ice hockey player and coach (born 1961)",
+     "x": "Wayne Douglas Gretzky ( GRET-skee; born January 26, 1961) is a Canadian former professional ice hockey player and head coach. He played 20 seasons in the National Hockey League (NHL) for four teams from 1979 to 1999. Nicknamed \"the Great One\", he has been called the greatest ice hockey player ever by the NHL based on surveys of hockey writers, ex-players, general managers and coaches."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Rise in rare bird sightings part of climate change",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+     "h": "Rise in rare bird sightings part of climate change",
+     "l": "Egrets, waxwings and spoonbills have been seen in the North East this year.",
+     "t": "2026-12-27T07:08:19.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "The sky's the limit - what can you do with a school that cost £1?",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cqy7rremp6lmo?at_medium=RSS&at_campaign=rss",
+     "h": "The sky's the limit - what can you do with a school that cost £1?",
+     "l": "The community bought a primary in Kirkcudbright - now it hosts a planetarium, pottery and distillery.",
+     "t": "2026-12-27T09:22:35.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+   "sec": "science",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+     "h": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+     "l": "After more than 165 years, one of mathematics’ most famous unsolved problems may finally have met its match. Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis, publishing it as more…",
+     "t": "2026-12-26T17:47:54.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Canada’s Boxing Day may be losing momentum as some consumers walk out empty-handed",
+   "sec": "canada",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-canada-boxing-day-momentum-consumers/",
+     "h": "Canada’s Boxing Day may be losing momentum as some consumers walk out empty-handed",
+     "l": "Most sales at retail stores on Saturday appeared to only go up as high as 30 per cent, with the occasional 50 per cent sale offered",
+     "t": "2026-12-26T20:12:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+   "sec": "canada",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12207231/canadian-ev-sales-rebates/",
+     "h": "$460 million in EV rebates claimed this year but Canadian sales still lag",
+     "l": "As of the end of November, Ottawa had issued rebates for 105,451 electric vehicles, according to a database maintained by Transport Canada.",
+     "t": "2026-12-26T15:38:04.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "One company says Congress just gave it a green light for deep-sea mining",
+   "sec": "tech",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+     "h": "One company says Congress just gave it a green light for deep-sea mining",
+     "l": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor.",
+     "t": "2026-12-26T13:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Thousands without power, ferries cancelled after B.C. windstorm",
+   "sec": "canada",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-thousands-without-power-ferries-cancelled-after-bc-windstorm/",
+     "h": "Thousands without power, ferries cancelled after B.C. windstorm",
+     "l": "Wind warnings are also in effect for parts of Vancouver Island, coastal sections of the central coast and the Sunshine Coast",
+     "t": "2026-12-26T18:02:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+   "sec": "tech",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+     "h": "Europe finally builds world-class EVs — but will Americans pay the price?",
+     "l": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.",
+     "t": "2026-12-26T12:00:00.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2024",
+   "t": "Acting president and prime minister of South Korea Han Duck-soo was impeached by the National Assembly.",
+   "w": "President of South Korea"
+  },
+  {
+   "y": "2009",
+   "t": "During protests in Tehran against the recent presidential election, Iranian security forces opened fire on demonstrators.",
+   "w": "2009 Iranian presidential election protests"
+  },
+  {
+   "y": "2007",
+   "t": "Former prime minister Benazir Bhutto was assassinated while leaving a Pakistan People's Party political rally at Liaqat National Bagh in Rawalpindi.",
+   "w": "Benazir Bhutto"
+  },
+  {
+   "y": "1997",
+   "t": "Loyalist Volunteer Force leader Billy Wright was assassinated in HM Prison Maze by members of the Irish National Liberation Army.",
+   "w": "Loyalist Volunteer Force"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Dunning–Kruger effect",
+   "wiki": "Dunning–Kruger effect",
+   "oneline": "The Dunning–Kruger effect is a cognitive bias that describes the systematic tendency of people with low ability in a specific area to give overly positive assessments of their ability.",
+   "desc": "Cognitive bias about one's own skill",
+   "p": [
+    "The Dunning–Kruger effect is a cognitive bias that describes the systematic tendency of people with low ability in a specific area to give overly positive assessments of their ability. The term may also refer to the tendency of high performers to underestimate their skills. The effect was formalized and empirically studied by the psychologists David Dunning and Justin Kruger in 1999. In popular culture, the Dunning–Kruger effect is sometimes misunderstood as claiming that people with low intelligence are generally overconfident, instead of denoting specific overconfidence of people unskilled in particular areas.",
+    "The original study by Dunning and Kruger focused on logical reasoning, grammar, and social skills. Later, the effect has been demonstrated across multiple studies in a wide range of tasks from fields such as business, politics, medicine, driving, aviation, spatial memory, examinations in school, and literacy. The effect is usually measured by comparing self-assessment with objective performance. For example, participants may take a quiz and estimate their performance afterward, and their estimates are then compared to their actual results.",
+    "A number of explanations for, and criticisms of, the Dunning–Kruger effect have been proposed. The metacognitive explanation holds that poor performers misjudge their abilities because they lack the ability to recognize the qualitative difference between their performances…"
+   ],
+   "deck": "List of cognitive biases",
+   "n": 13,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Radio-frequency identification",
+   "wiki": "Radio-frequency identification",
+   "oneline": "Radio-frequency identification (RFID) uses electromagnetic fields to automatically identify and track tags attached to objects.",
+   "desc": "Electronic tracking technology",
+   "p": [
+    "Radio-frequency identification (RFID) uses electromagnetic fields to automatically identify and track tags attached to objects. An RFID system consists of a tiny radio transponder called a tag, a radio receiver, and a transmitter. When triggered by an electromagnetic interrogation pulse from a nearby RFID reader device, the tag transmits digital data, usually an identifying inventory number, back to the reader. This number can be used to track inventory goods.",
+    "Passive tags are powered by energy from the RFID reader's interrogating radio waves. Active tags are powered by a battery and thus can be read at a greater range from the RFID reader, up to hundreds of meters.",
+    "Unlike a barcode, the tag does not need to be within the line of sight of the reader, so it may be embedded in the tracked object. RFID is one method of automatic identification and data capture (AIDC).",
+    "RFID tags are used in many industries. For example, an RFID tag attached to an automobile during production can be used to track its progress through the assembly line, RFID-tagged pharmaceuticals can be tracked through warehouses, and implanting RFID microchips in livestock and pets enables positive identification of animals. Tags can also be used in shops to expedite checkout, and to prevent theft by customers and employees.",
+    "Since RFID tags can be attached to physical money, clothing, and possessions, or implanted in animals and people, the possibility of…"
+   ],
+   "deck": "List of emerging technologies",
+   "n": 13,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Fascism",
+   "wiki": "Fascism",
+   "oneline": "Fascism ( FASH-iz-əm) is a far-right, authoritarian, and ultranationalist political ideology and movement that rose to prominence in early-20th-century Europe.",
+   "desc": "Far-right authoritarian political ideology",
+   "p": [
+    "Fascism ( FASH-iz-əm) is a far-right, authoritarian, and ultranationalist political ideology and movement that rose to prominence in early-20th-century Europe. Fascism is characterized by support for a dictatorial leader, centralized autocracy, militarism, forcible suppression of opposition, belief in a natural social hierarchy, subordination of individual interests for the perceived interest of the nation or race, and strong regimentation of society and the economy. Opposed to communism, democracy, liberalism, pluralism, and socialism, fascism is at the far-right end of the traditional left–right spectrum. What constitutes a precise definition of fascism has been a longrunning and complex debate among scholars and politicians.",
+    "The first fascist movements emerged in Italy during World War I before spreading to other European countries, most notably Germany. Fascism also had adherents outside of Europe. Fascists saw World War I as a revolution that brought massive changes to the nature of war, society, the state, and technology. The advent of total war and the mass mobilization of society erased the distinction between civilians and combatants. A military citizenship arose, in which all citizens were involved with the military in some manner."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 13,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "presidency",
+   "pos": "noun",
+   "ipa": "/ˈpɹɛzɪdənsi/",
+   "origin": "Latin",
+   "sense": "The office or role of president.",
+   "ety": "From Medieval Latin praesidentia. By surface analysis, president + -cy.",
+   "story": "Serbia votes in presidential election in the wake of deadly factory blasts",
+   "etymon": "https://updownupdown.github.io/etymon/#word/presidency"
+  },
+  {
+   "w": "ceasefire",
+   "pos": "noun",
+   "ipa": "",
+   "origin": "Other",
+   "sense": "In warfare, an agreed end to hostilities for a specific purpose. (Typically only temporary).",
+   "ety": "From cease + fire.",
+   "story": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+   "etymon": "https://updownupdown.github.io/etymon/#word/ceasefire"
+  },
+  {
+   "w": "resurgence",
+   "pos": "noun",
+   "ipa": "",
+   "origin": "Latin",
+   "sense": "An instance of something resurging; a renewal of vigor or vitality.",
+   "ety": "From resurge + -ence.",
+   "story": "Boko Haram attack kills dozens of Chadian soldiers",
+   "etymon": "https://updownupdown.github.io/etymon/#word/resurgence"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Hezbollah",
+   "w": "Hezbollah"
+  },
+  {
+   "t": "Beirut",
+   "w": "Beirut"
+  },
+  {
+   "t": "Serbia",
+   "w": "Serbia"
+  },
+  {
+   "t": "Boko Haram",
+   "w": "Boko Haram"
+  },
+  {
+   "t": "Sheikh Hasina",
+   "w": "Sheikh Hasina"
+  },
+  {
+   "t": "Unrest",
+   "w": "Unrest"
+  },
+  {
+   "t": "Cameroon",
+   "w": "Cameroon"
+  },
+  {
+   "t": "Dave Meslin",
+   "w": "Dave Meslin"
+  },
+  {
+   "t": "Nelson Skalbania",
+   "w": "Nelson Skalbania"
+  }
+ ]
+}
