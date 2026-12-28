@@ -1,0 +1,838 @@
+{
+ "v": 2,
+ "date": "2026-12-28",
+ "refreshed": "Gathered at 6:03 AM from 9 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "U.S. has launched military strikes on Cuba, Trump says",
+   "sec": "world",
+   "score": 20,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-military-strikes-cuba-trump/",
+     "h": "U.S. has launched military strikes on Cuba, Trump says",
+     "l": "Cuba’s UN ambassador calls attack a violation of international law",
+     "t": "2026-12-28T09:40:27.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+     "h": "Trump says U.S. launched 'precision strike' against Cuba",
+     "l": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were destroyed.",
+     "t": "2026-12-28T08:20:42.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-strikes-cuba-drone-facility-trump-says/live-80303551?maca=en-rss-en-all-1573-rdf",
+     "h": "US strikes Cuba drone facility, Trump says",
+     "l": "The US president said he had ordered a \"precision strike\" against Cuba to destroy its offensive weapons. The Trump administration has repeatedly called for the removal of Cuba’s communist government.",
+     "t": "2026-12-28T08:42:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261228-us-strikes-on-cuba-will-havana-respond-militarily",
+     "h": "US strikes on Cuba: Will Havana respond militarily?",
+     "l": "President Donald Trump said on December 28 that the US had struck military facilities and destroyed offensive drones in Cuba's capital, Havana, after long threatening its communist leadership.",
+     "t": "2026-12-28T09:44:02.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+     "h": "US strikes Cuba live: Trump announces Havana port attacks",
+     "l": "US President Donald Trump has said the United States launched a strike against Cuba.",
+     "t": "2026-12-28T07:15:58.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+     "h": "Why has the US struck Cuba and what do we know so far?",
+     "l": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+     "t": "2026-12-28T10:28:26.000Z"
+    }
+   ],
+   "count": 6,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Serbia’s Saicic wins presidency in sweeping victory",
+   "sec": "world",
+   "score": 16.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-serbia-election-saicic-victory-student-movement/",
+     "h": "Serbia’s Saicic wins presidency in sweeping victory",
+     "l": "Election reasserts dominance of student movement two months after it toppled Vucic’s government",
+     "t": "2026-12-28T10:31:20.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+     "h": "Serbia's student-led movement declares victory in presidential election",
+     "l": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+     "t": "2026-12-28T03:10:33.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote",
+     "h": "Student-backed professor Radomir Saicic wins Serbia presidential vote",
+     "l": "Chemistry professor and political newcomer Radomir Saicic declared victory on December 27 in Serbia's presidential election, cementing the student-led movement's historic October triumph over the long-ruling nationalists.",
+     "t": "2026-12-28T09:47:14.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts",
+     "h": "Serbia votes in presidential election in the wake of deadly factory blasts",
+     "l": "The presidential vote is seen as important for Serbia's student movement as it assumes control over the country's administration after toppling the government of strongman Aleksandar Vucic following 14 years of his party's rule.",
+     "t": "2026-12-27T07:31:29.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/serbia-s-student-movement-declares-victory-in-presidential-election/a-80299723?maca=en-rss-en-all-1573-rdf",
+     "h": "Serbia's student movement declares victory in presidential election",
+     "l": "Chemistry professor Radomir Saicic was the favorite to claim the post in a three-way race between him, ex-PM Ivica Dacic and businessman Bogoljub Karic.",
+     "t": "2026-12-27T20:31:00.000Z"
+    }
+   ],
+   "count": 5
+  },
+  {
+   "id": "s3",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "sec": "world",
+   "score": 13.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+     "h": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+     "l": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+     "t": "2026-12-28T08:29:23.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/business/article-trump-chips-export-bill-china/",
+     "h": "U.S. to introduce tougher controls on chip exports despite Trump refusing to sign bill",
+     "l": "Legislation spurred by bipartisan anger from lawmakers over Nvidia scandal",
+     "t": "2026-12-27T22:16:46.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-trump-rejects-export-controls-bill-on-ai-chips-but-allows-passage/a-80302566?maca=en-rss-en-all-1573-rdf",
+     "h": "US: Trump rejects export controls bill on AI chips, but allows passage",
+     "l": "Trump said the new legislation aimed at restricting China's access to advanced microchips was \"bad and dangerous\" for the US and its national security.",
+     "t": "2026-12-28T04:52:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
+     "h": "Trump says he will not sign bill tightening AI chip export restrictions",
+     "l": "US President Donald Trump said on Sunday he would allow legislation tightening chip export controls to become law without his signature, citing national security concerns and risks to relations with China.",
+     "t": "2026-12-27T22:38:00.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Ousted former Bangladeshi PM attempting return to county",
+   "sec": "world",
+   "score": 13.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ousted-former-bangladeshi-pm-attempting-return-to-county/",
+     "h": "Ousted former Bangladeshi PM attempting return to county",
+     "l": "Sheikh Hasina, who faces a death sentence in her home country, fled to India in 2024 after a deadly student-led uprising toppled her government",
+     "t": "2026-12-28T04:27:04.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country",
+     "h": "Bangladesh: Who is Sheikh Hasina, the former PM barred from returning to her own country?",
+     "l": "Ousted Bangladeshi Prime Minister Sheikh Hasina is unlikely to make another attempt ​to return home until the government changes, her son told Reuters on December 28, after she said she was turned back from a heavily fortified land border…",
+     "t": "2026-12-28T09:49:20.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ousted-pm-sheikh-hasina-fails-to-cross-into-bangladesh/a-80302475?maca=en-rss-en-all-1573-rdf",
+     "h": "Ousted PM Sheikh Hasina fails to cross into Bangladesh",
+     "l": "Former Bangladeshi Prime Minister Sheikh Hasina arrived at the border but was turned back, she says. Dhaka insists she will be arrested if she enters the country.",
+     "t": "2026-12-28T02:53:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/28/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border?traffic_source=rss",
+     "h": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+     "l": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+     "t": "2026-12-28T07:11:29.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "David Ousted",
+     "d": "Danish footballer (born 1985)",
+     "x": "David Ousted Hansen (born 1 February 1985) is a Danish retired professional footballer who played as a goalkeeper. He played with SønderjyskE and Randers in the Danish Superliga, before moving to the Major League Soccer in 2013 where he went on to represent Vancouver Whitecaps, D.C. United and Chicago Fire. At the end of his career, Ousted returned to Europe playing with Hammarby IF in the Swedish Allsvenskan."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "sec": "world",
+   "score": 10.4,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+     "h": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+     "l": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers containing Nvidia chips.",
+     "t": "2026-12-28T06:31:56.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+     "h": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "l": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+     "t": "2026-12-28T03:37:58.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips?traffic_source=rss",
+     "h": "Singapore charges Megaspeed with illegally transferring Nvidia chips",
+     "l": "City-state is first jurisdiction to bring charges against firm at centre of Nvidia chip-smuggling scandal.",
+     "t": "2026-12-28T03:36:30.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Megaspeed",
+     "d": "Singaporean cloud computing company",
+     "x": "Megaspeed International Pte. Ltd. is a cloud computing provider based in Singapore."
+    },
+    {
+     "t": "Nvidia",
+     "d": "American multinational technology company",
+     "x": "Nvidia Corporation (, en-VID-ee-ə) is an American multinational technology company headquartered in Santa Clara, California. The company develops graphics processing units (GPUs), systems on chips (SoCs), and application programming interfaces (APIs) for gaming, data science, high-performance computing, artificial intelligence (AI) hardware, and mobile and automotive applications."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "U.S. lawmakers warn Trump against attack on Cuba",
+   "sec": "world",
+   "score": 9.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-us-military-cuba-attack/",
+     "h": "U.S. lawmakers warn Trump against attack on Cuba",
+     "l": "Military action would be illegal and could plunge the U.S. into another costly war, say Democrats and some Republicans",
+     "t": "2026-12-27T22:45:05.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "h": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "l": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S.",
+     "t": "2026-12-27T21:12:10.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
+     "h": "US lawmakers warn against military action in Cuba as fears of attack grow",
+     "l": "US lawmakers warned on Sunday against military action in Cuba as a US military buildup in the region fuelled concerns about a possible attack.",
+     "t": "2026-12-28T00:31:23.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+   "sec": "world",
+   "score": 9.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+     "h": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+     "l": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+     "t": "2026-12-28T01:13:42.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-dead-in-crowd-crush-french-rapper-tiakolas-concert-cameroon/",
+     "h": "At least 21 killed in crowd crush ahead of French rapper Tiakola’s concert in Cameroon",
+     "l": "Thousands of fans tried to cram through small entry points, crushing those caught in the middle",
+     "t": "2026-12-27T15:44:21.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+     "h": "Cameroon: Many killed in Tiakola concert crush",
+     "l": "Over 20 people lost their lives in a crowd crush at a military stadium in the Cameroon's capital of Yaounde, where thousands had gathered to attend a concert by the French-Congolese rap artist Tiakola.",
+     "t": "2026-12-27T17:10:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Tiakola",
+     "d": "French rapper (born 1999)",
+     "x": "William Mundala, known professionally as Tiakola, is a French rapper and singer, and a former member of the group 4Keus before his solo career."
+    },
+    {
+     "t": "Cameroon",
+     "d": "Country in Central Africa",
+     "x": "Cameroon, officially the Republic of Cameroon, is a country in Central Africa. It shares boundaries with Nigeria to the west and north, Chad to the northeast, the Central African Republic to the east, and Equatorial Guinea, Gabon, and the Republic of the Congo to the south. Its coastline lies on the Bight of Biafra, part of the Gulf of Guinea, and the Atlantic Ocean."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+   "sec": "world",
+   "score": 8.3,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+     "h": "Israel kills Hezbollah military chief in major attack in Lebanon",
+     "l": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
+     "t": "2026-12-27T14:56:47.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israel-launches-series-of-strikes-on-eastern-lebanon/",
+     "h": "Israel launches series of strikes on eastern Lebanon day after killing Hezbollah military chief near Beirut",
+     "l": "Strikes mark an escalation in Israeli military action in Lebanon since Prime Minister Gadi Eisenkot took office",
+     "t": "2026-12-27T14:32:23.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/israel-hits-east-lebanon-after-strike-kills-hezbollah-leader/a-80300556?maca=en-rss-en-all-1573-rdf",
+     "h": "Israel hits east Lebanon after strike kills Hezbollah leader",
+     "l": "Israel has carried out airstrikes in Lebanon's eastern Bekaa Valley after telling residents to evacuate. The attacks come a day after an Israeli strike killed a senior Hezbollah commander near Beirut.",
+     "t": "2026-12-27T10:53:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Hezbollah",
+     "d": "Islamist movement and militant group based in Lebanon",
+     "x": "Hezbollah is a Lebanese Shia Islamist political party with an active paramilitary wing. Its military and security activities have been prohibited by the Lebanese government since March 2026, amid the 2026 Lebanon war. Hezbollah's paramilitary wing is the Jihad Council, and its political wing is the Loyalty to the Resistance Bloc party in the Lebanese Parliament."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Bazar no more: Historic Paris department store BHV shuts for good",
+   "sec": "world",
+   "score": 7.5,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/video/20261228-bazar-no-more-historic-paris-department-store-bhv-shuts-for-good",
+     "h": "Bazar no more: Historic Paris department store BHV shuts for good",
+     "l": "The landmark BHV department store in central Paris, long beloved for providing generations of Parisians with everything from high-end pens to unique doorknobs, was shutting its doors for good on Sunday after 170 years of business.",
+     "t": "2026-12-28T09:54:09.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+     "h": "Historic Paris BHV department store closes after 170 years",
+     "l": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+     "t": "2026-12-27T16:09:39.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s10",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "sec": "world",
+   "score": 6.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+     "h": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+     "l": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+     "t": "2026-12-27T23:05:52.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf",
+     "h": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+     "l": "Ukrainian President Volodymyr Zelenskyy said Sunday's attack was the first time Ukraine had struck Russia using only domestically-built missile and ballistic technologies.",
+     "t": "2026-12-27T17:38:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s11",
+   "title": "Japan executes man who stabbed 19 people in a care home",
+   "sec": "world",
+   "score": 6.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+     "h": "Japan executes man who stabbed 19 people in a care home",
+     "l": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+     "t": "2026-12-28T07:15:27.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/28/japan-executes-two-death-row-inmates-local-media-report?traffic_source=rss",
+     "h": "Japan executes two death-row inmates",
+     "l": "Satoshi Uematsu, one of the two executed prisoners, killed 19 people in a 2016 stabbing rampage at a care home.",
+     "t": "2026-12-28T03:41:31.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Canadian astronaut Joshua Kutryk carries out repairs on ISS during fourth spacewalk",
+   "sec": "science",
+   "score": 6.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-canadian-astronaut-joshua-kutryk-conducts-fourth-spacewalk/",
+     "h": "Canadian astronaut Joshua Kutryk carries out repairs on ISS during fourth spacewalk",
+     "l": "Kutryk and NASA astronaut Anil Menon worked on the International Space Station’s cooling system",
+     "t": "2026-12-27T13:22:42.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cmx22pryr93yo?at_medium=RSS&at_campaign=rss",
+     "h": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+     "l": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+     "t": "2026-12-27T21:44:10.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Joshua Kutryk",
+     "d": "Canadian astronaut (born 1982)",
+     "x": "Joshua Kutryk  (born March 21, 1982) is a Canadian astronaut, test pilot, fighter pilot and engineer. He was selected by the Canadian Space Agency (CSA) as one of the two members of the 2017 CSA Astronaut Group, along with Jenni Gibbons. They both graduated from NASA's astronaut training program in 2020 and were assigned flights in 2023."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Bernie Farber made the fight against hate his life’s work",
+   "sec": "canada",
+   "score": 4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-bernie-farber-made-the-fight-against-hate-his-lifes-work/",
+     "h": "Bernie Farber made the fight against hate his life’s work",
+     "l": "The human-rights activist doggedly fought antisemitism and mistreatment of all kinds",
+     "t": "2026-12-28T01:31:19.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Bernie Farber",
+     "d": "Canadian journalist and activist (1951–2026)",
+     "x": "Bernard Morton Farber (November 22, 1951 – December 22, 2026) was a Canadian writer, commentator, and chief executive officer of the Canadian Jewish Congress from 2005 until 2011. He was a prominent adviser and expert witness on hate crime. He also served as the chair of the Canadian Anti-Hate Network from 2018 until 2023, followed then as founding chair emeritus until his death in 2026."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "US northeast braces for another powerful winter storm",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+     "h": "US northeast braces for another powerful winter storm",
+     "l": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
+     "t": "2026-12-27T22:04:40.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
+   "sec": "canada",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-square-one-mississauga-boxing-day-closes-early-fights-disturbances/",
+     "h": "Mississauga mall closes early on Boxing Day after disturbances involving more than 200 young people",
+     "l": "Police say multiple people were arrested at Square One Shopping Centre after fights broke out",
+     "t": "2026-12-27T22:02:30.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Boxing Day",
+     "d": "British-origin holiday on 26 December",
+     "x": "Boxing Day, also known as Offering Day, is a holiday celebrated on 26 December, the day after Christmas Day. Boxing Day was once a day to donate gifts to those in need, but it has evolved to become a part of Christmas festivities. It originated in the United Kingdom and is celebrated in several Commonwealth nations."
+    },
+    {
+     "t": "Mississauga",
+     "d": "City in Ontario, Canada",
+     "x": "Mississauga is a city in Peel Region, Ontario, Canada. Situated on the northwestern shore of Lake Ontario, it borders Toronto (Etobicoke) to the east, Brampton to the north, Milton to the northwest, and Oakville to the southwest."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "sec": "tech",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+     "h": "Indian courts have more than 50 million pending cases - can AI help?",
+     "l": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+     "t": "2026-12-28T00:20:31.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "Anand says international law must be respected amid U.S., Cuba tensions",
+   "sec": "canada",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12207789/cuba-us-tensions-canada-response/",
+     "h": "Anand says international law must be respected amid U.S., Cuba tensions",
+     "l": "Canadians are urged to avoid all non-essential travel to Cuba and people on the island are advised to monitor local media and follow instructions from local authorities.",
+     "t": "2026-12-27T21:54:54.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Last-mile delivery company UniUni leaves packages stranded during holiday rush amid receivership",
+   "sec": "canada",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-delivery-uniuni-leaves-packages-stranded-holiday-rush-receivership/",
+     "h": "Last-mile delivery company UniUni leaves packages stranded during holiday rush amid receivership",
+     "l": "Industry estimates suggest up to a million shipments were potentially affected",
+     "t": "2026-12-28T00:53:50.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s19",
+   "title": "B.C.’s Balance Rock, a Haida Gwaii landmark, topples during storm",
+   "sec": "canada",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-bc-balance-rock-haida-gwaii/",
+     "h": "B.C.’s Balance Rock, a Haida Gwaii landmark, topples during storm",
+     "l": "Strong winds of more than 100 km/h hit Haida Gwaii and coastal areas of Vancouver Island this weekend",
+     "t": "2026-12-28T00:35:54.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+   "sec": "science",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261221080327.htm",
+     "h": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+     "l": "A simple swap for regular table salt could help millions of people better control their blood pressure, but few are taking advantage of it. Researchers found that salt substitute use fell to just 2.5% among U.S.",
+     "t": "2026-12-27T16:03:59.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "No. 9 Restaurant in B.C. to turn off the lights as costs burn profits",
+   "sec": "canada",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12207633/no-9-restaurant-closing-richmond-bc/",
+     "h": "No. 9 Restaurant in B.C. to turn off the lights as costs burn profits",
+     "l": "No. 9 Restaurant has been in operation for 29 years, but increasing food and labour costs have led to the owner deciding to close the doors.",
+     "t": "2026-12-27T18:20:29.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "sec": "tech",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+     "h": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+     "l": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music.",
+     "t": "2026-12-27T14:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+     "h": "El Niño-linked heatwave in Bolivia kills 13, president says",
+     "l": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+     "t": "2026-12-27T13:34:38.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "The mummy’s curse may be real, but it’s not supernatural",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+     "h": "The mummy’s curse may be real, but it’s not supernatural",
+     "l": "The mummy’s curse may be more than an ancient legend, as scientists warn that mummified remains sold online could harbor dangerous fungal spores and toxic embalming chemicals.",
+     "t": "2026-12-27T15:58:36.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "How China’s EVs became an existential threat to the US",
+   "sec": "tech",
+   "score": 2.9,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+     "h": "How China’s EVs became an existential threat to the US",
+     "l": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for…",
+     "t": "2026-12-27T12:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261220235618.htm",
+     "h": "Human skin inspires an ingenious new coating that fights fire and repels water",
+     "l": "Inspired by human skin, researchers have engineered a waterproof, flame-retardant coating that dramatically reduces heat release and slows the growth of fires.",
+     "t": "2026-12-27T11:04:16.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2018",
+   "t": "Netflix released Black Mirror: Bandersnatch, its first interactive content for adults.",
+   "w": "Netflix"
+  },
+  {
+   "y": "2014",
+   "t": "Indonesia AirAsia Flight 8501 crashed into the Java Sea after the pilots mishandled a non-critical error in the cockpit, which resulted in all 162 people on board being killed in the crash.",
+   "w": "Indonesia AirAsia Flight 8501"
+  },
+  {
+   "y": "2014",
+   "t": "The passenger ferry Norman Atlantic  caught fire in the Adriatic Sea, killing an estimated 28 people.",
+   "w": "MS Norman Atlantic"
+  },
+  {
+   "y": "2011",
+   "t": "Kurdish–Turkish conflict: Acting on information that Kurdish militants were crossing the border from Iraqi territory, two Turkish F-16 jets fired at a group of villagers, killing 34 people.",
+   "w": "Kurdistan Workers' Party insurgency"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Coolidge effect",
+   "wiki": "Coolidge effect",
+   "oneline": "The Coolidge effect is a biological phenomenon seen in some animals, whereby males exhibit renewed sexual interest whenever a new female of reproductive availability is introduced, even after sex with prior but still available sexual partners.",
+   "desc": "Sexual phenomenon",
+   "p": [
+    "The Coolidge effect is a biological phenomenon seen in some animals, whereby males exhibit renewed sexual interest whenever a new female of reproductive availability is introduced, even after sex with prior but still available sexual partners. To a lesser extent, the effect is also seen among females with regard to their mates.",
+    "The Coolidge effect can be attributed to an increase in sexual responsiveness, and a shortening of the sexual refractory period. The evolutionary benefit to this phenomenon is that a male can fertilize multiple females. The male may be reinvigorated repeatedly for successful insemination of multiple females. This type of mating system can be referred to as polygyny, where one male has multiple female mates, but each female mates with only one or a few males. The Coolidge effect has been demonstrated to occur in humans across cultures and in both sexes."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 14,
+   "of": 334
+  },
+  "tech": {
+   "concept": "String (computer science)",
+   "wiki": "String (computer science)",
+   "oneline": "In computer programming, a string is traditionally a sequence of characters, either as a literal constant or as some kind of variable.",
+   "desc": "Sequence of characters, data type",
+   "p": [
+    "In computer programming, a string is traditionally a sequence of characters, either as a literal constant or as some kind of variable. The latter may allow its elements to be mutated and the length changed, or it may be fixed (after creation). A string is often implemented as an array data structure of bytes (or words) that stores a sequence of elements, typically characters, using some character encoding. More general, string may also denote a sequence (or list) of data other than just characters.",
+    "Depending on the programming language and precise data type used, a variable declared to be a string may either cause storage in memory to be statically allocated for a predetermined maximum length or employ dynamic allocation to allow it to hold a variable number of elements.",
+    "When a string appears literally in source code, it is known as a string literal or an anonymous string.",
+    "In formal languages, which are used in mathematical logic and theoretical computer science, a string is a finite sequence of symbols that are chosen from a set called an alphabet."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 14,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Appeal to ridicule",
+   "wiki": "Appeal to ridicule",
+   "oneline": "Appeal to ridicule (also called appeal to mockery, or the horse laugh) is an informal fallacy which presents an opponent's argument as absurd, ridiculous, or humorous, and therefore not worthy of serious consideration.",
+   "desc": "Type of logical fallacy",
+   "p": [
+    "Appeal to ridicule (also called appeal to mockery, or the horse laugh) is an informal fallacy which presents an opponent's argument as absurd, ridiculous, or humorous, and therefore not worthy of serious consideration."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 14,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "ambassador",
+   "pos": "noun",
+   "ipa": "/æmˈbæs.ə.dɚ/",
+   "origin": "French",
+   "sense": "A diplomat of the highest rank sent to a foreign court to represent there their sovereign or country. (Sometimes called ambassador-in-residence)",
+   "ety": "From Middle English ambassadore, from Anglo-Norman ambassadeur, from Old Italian ambassadore, from Old Occitan ambaisador (“ambassador”), derivative of ambaissa (“service, mission, errand”), ultimately from Proto-Germanic *ambahtaz (“servant”), from Gaulish ambaxtos, from Proto-Celtic *ambaxtos, from Proto-Indo-European *h₂m̥bʰi-h₂eǵ- (“drive around”), from *h₂m̥bʰi- (“around”) + *h₂eǵ- (“to drive”).",
+   "story": "U.S. has launched military strikes on Cuba, Trump says",
+   "etymon": "https://updownupdown.github.io/etymon/#word/ambassador"
+  },
+  {
+   "w": "pollster",
+   "pos": "noun",
+   "ipa": "/ˈpoʊlstɚ/",
+   "origin": "Other",
+   "sense": "A professional who conducts or analyzes opinion polls.",
+   "ety": "From poll + -ster.",
+   "story": "Serbia’s Saicic wins presidency in sweeping victory",
+   "etymon": "https://updownupdown.github.io/etymon/#word/pollster"
+  },
+  {
+   "w": "bipartisan",
+   "pos": "adjective",
+   "ipa": "/baɪˈpɑɹ.tə.sən/",
+   "origin": "Other",
+   "sense": "Relating to, or supported by two groups, especially by two political parties.",
+   "ety": "From bi- + partisan.",
+   "story": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "etymon": "https://updownupdown.github.io/etymon/#word/bipartisan"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Megaspeed",
+   "w": "Megaspeed"
+  },
+  {
+   "t": "Nvidia",
+   "w": "Nvidia"
+  },
+  {
+   "t": "Tiakola",
+   "w": "Tiakola"
+  },
+  {
+   "t": "Cameroon",
+   "w": "Cameroon"
+  },
+  {
+   "t": "Hezbollah",
+   "w": "Hezbollah"
+  },
+  {
+   "t": "Joshua Kutryk",
+   "w": "Joshua Kutryk"
+  },
+  {
+   "t": "Bernie Farber",
+   "w": "Bernie Farber"
+  },
+  {
+   "t": "Boxing Day",
+   "w": "Boxing Day"
+  },
+  {
+   "t": "Mississauga",
+   "w": "Mississauga"
+  }
+ ]
+}
