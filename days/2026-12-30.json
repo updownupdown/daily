@@ -1,0 +1,725 @@
+{
+ "v": 2,
+ "date": "2026-12-30",
+ "refreshed": "Gathered at 6:03 AM from 9 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+   "sec": "world",
+   "score": 22.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+     "h": "Trump says US talking to Cuba 'on daily basis' after strikes",
+     "l": "The attack has drawn international criticism, with UN chief Guterres saying it was in \"violation of international law\".",
+     "t": "2026-12-30T07:34:28.000Z"
+    },
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+     "h": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+     "l": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question.",
+     "t": "2026-12-29T23:24:45.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12209216/world-leaders-skeptical-of-trumps-justifications-for-attacking-cuba/",
+     "h": "World leaders skeptical of Trump’s justifications for attacking Cuba",
+     "l": "The U.S. president offered various justifications for his airstrikes on the island nation, and few appear to be buying any of them.",
+     "t": "2026-12-29T20:23:08.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/video-at-the-un-us-defends-strikes-while-cuba-rejects-washingtons-claims/",
+     "h": "At the UN, US defends strikes while Cuba rejects Washington's claims",
+     "l": "The US ambassador to the United Nations, Mike Waltz, told the world body's Security Council meeting on Tuesday (December 29) that US President Donald Trump \"did his duty\" by striking what he described as an \"offensive drone and missile…",
+     "t": "2026-12-29T22:59:53.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack",
+     "h": "U.S. defends Cuba strikes during U.N. Security Council emergency meeting",
+     "l": "The U.S. Ambassador to the U.N., Mike Waltz, said President Trump acted \"to protect the American homeland from a growing offensive military threat.\" But even major U.S. allies showed skepticism.",
+     "t": "2026-12-29T11:20:54.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+     "h": "By attacking Cuba, what is Trump trying to achieve?",
+     "l": "The US attack on Cuba has opened up a new phase in the ongoing conflict between Washington and Havana. DW analyzes Donald Trump's objectives, and considers the likelihood of a negotiated solution.",
+     "t": "2026-12-29T21:04:00.000Z"
+    }
+   ],
+   "count": 7,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+   "sec": "world",
+   "score": 13.2,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/mongolia-names-11-year-old-boy-as-its-highest-buddhist-leader?traffic_source=rss",
+     "h": "Mongolia names 11-year-old boy as its highest Buddhist leader",
+     "l": "An 11-year-old boy has been enthroned as Mongolia’s most senior Buddhist leader.",
+     "t": "2026-12-30T09:00:49.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+     "h": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+     "l": "The selection of leaders in Tibetan Buddhism is a closely contested political issue, with China on one side and the Dalai Lama on the other.",
+     "t": "2026-12-29T17:36:55.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+     "h": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "l": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+     "t": "2026-12-30T02:07:07.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+     "h": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "l": "Publicly identified only as A. Altannar, the boy was born in the United States. His recognition by the Dalai Lama carries diplomatic sensitivities for neighboring China.",
+     "t": "2026-12-29T14:14:00.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "Mongolia",
+     "d": "Country in East Asia",
+     "x": "Mongolia is a landlocked country in East Asia. It is bordered by Russia to the north and China to the south and covers an area of 1,564,116 square kilometers (603,909 square miles), making it the 18th-largest country in the world and the second largest landlocked nation after Kazakhstan, as well as the largest landlocked country that does not border an inland sea."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "Russian attacks trap 223 miners in Ukraine ahead of New Year’s truce",
+   "sec": "world",
+   "score": 8,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-attacks-ukraine-ahead-of-truce/",
+     "h": "Russian attacks trap 223 miners in Ukraine ahead of New Year’s truce",
+     "l": "Drone strikes knocked out power in Kyiv and nine other regions, just hours before a U.S.-backed ceasefire was due to take effect",
+     "t": "2026-12-30T10:44:15.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+     "h": "Russian attacks on Ukraine kill at least one, trap miners underground",
+     "l": "Russian attacks cause power cuts in Kyiv, nine other regions, hours before a New Year ceasefire is set to take effect.",
+     "t": "2026-12-30T09:10:03.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "New Year",
+     "d": "Beginning of the calendar year",
+     "x": "The New Year is the time or day at which a new calendar year begins and the calendar's year count increments by one. Many cultures celebrate the event in some manner. In the Gregorian calendar, the most widely used calendar system today, New Year occurs on January 1 (New Year's Day, preceded by New Year's Eve)."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+   "sec": "world",
+   "score": 7.7,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/dune-part-three-to-screen-in-china-after-delay-due-to-dali-lama-row/a-80319130?maca=en-rss-en-all-1573-rdf",
+     "h": "Dune: Part Three to screen in China after delay due to Dali Lama row",
+     "l": "The third film in the successful sci-fi series will be screened in China following a Dalai Lama controversey involving the movie's costume manager.",
+     "t": "2026-12-30T10:24:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+     "h": "Dune to show in China after premiere cancelled over Dalai Lama row",
+     "l": "The Chinese premiere of the film was cancelled after its costume designer said an outfit was inspired by the Dalai Lama.",
+     "t": "2026-12-30T08:07:37.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Dune: Part Three",
+     "d": "2026 film by Denis Villeneuve",
+     "x": "Dune: Part Three is a 2026 American epic space opera film directed by Denis Villeneuve, from a screenplay he wrote with Brian K. Vaughan. Based on the Dune novels by Frank Herbert, it is the sequel to Dune: Part Two (2024) and the final installment of a trilogy of films developed by Villeneuve and Legendary Pictures."
+    },
+    {
+     "t": "Dune",
+     "d": "Hill of loose sand built by aeolian processes or the flow of water",
+     "x": "A dune is a landform composed of wind- or water-driven sand. It typically takes the form of a mound, ridge, or hill. An area with dunes is called a dune system or a dune complex."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Google's Gemini AI code stolen by unknown hacker",
+   "sec": "world",
+   "score": 7.5,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/google-s-gemini-ai-code-stolen-by-unknown-hacker/a-80318827?maca=en-rss-en-all-1573-rdf",
+     "h": "Google's Gemini AI code stolen by unknown hacker",
+     "l": "The US firm has said it is working with the FBI to find hackers who illegally accessed its Gemini AI models. Experts have warned that this could potentially lead to an unprecedented type of cyberattack.",
+     "t": "2026-12-30T10:06:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss",
+     "h": "Google says hackers stole code from Gemini AI models",
+     "l": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+     "t": "2026-12-30T06:03:52.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Google Gemini",
+     "d": "Chatbot developed by Google",
+     "x": "Gemini, sometimes marketed as Google Gemini and originally known as Bard, is a generative artificial intelligence chatbot and virtual assistant developed by Google. It is powered by the family of large language models (LLMs) of the same name, previously based on LaMDA and PaLM 2.\nThe Gemini chatbot can process and generate text, computer code, images, audio, and video simultaneously."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Russia attacks Kyiv ahead of New Year ceasefire",
+   "sec": "world",
+   "score": 5.8,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/russia-attacks-kyiv-ahead-of-new-year-ceasefire/a-80318087?maca=en-rss-en-all-1573-rdf",
+     "h": "Russia attacks Kyiv ahead of New Year ceasefire",
+     "l": "Russia struck the Ukrainian capital of Kyiv shortly after midnight. Three people were hurt, hours before a US-brokered two-day truce is set to start. One person was killed in the neighboring city of Boryspil.",
+     "t": "2026-12-30T03:36:00.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-ukraine-prisoner-swap/",
+     "h": "Russia and Ukraine to exchange more prisoners of war this week",
+     "l": "Kyiv warns that Moscow is preparing a major missile attack before an upcoming ceasefire",
+     "t": "2026-12-29T17:49:23.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "New Year",
+     "d": "Beginning of the calendar year",
+     "x": "The New Year is the time or day at which a new calendar year begins and the calendar's year count increments by one. Many cultures celebrate the event in some manner. In the Gregorian calendar, the most widely used calendar system today, New Year occurs on January 1 (New Year's Day, preceded by New Year's Eve)."
+    },
+    {
+     "t": "Kyiv",
+     "d": "Capital and largest city of Ukraine",
+     "x": "Kyiv, also spelled Kiev, is the capital and most populous city of Ukraine. Located in the north-central part of the country, it straddles both banks of the Dnieper River. As of January 2022, the population of Kyiv was 2,952,301, making it the seventh-most populous city in Europe."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Tax moves to make before Dec. 31 to get ahead for 2027",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12209213/tax-moves-december-31/",
+     "h": "Tax moves to make before Dec. 31 to get ahead for 2027",
+     "l": "There's still time to take advantage of a few tax opportunities before the New Year's Eve ball drops on Thursday night, marking 2027.",
+     "t": "2026-12-30T11:00:58.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s8",
+   "title": "Google says cutting-edge AI code stolen in Christmas hack",
+   "sec": "tech",
+   "score": 5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
+     "h": "Google says cutting-edge AI code stolen in Christmas hack",
+     "l": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "t": "2026-12-30T10:47:35.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s9",
+   "title": "The battles of a female, hijab-wearing referee in Germany",
+   "sec": "world",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/the-battles-of-a-female-hijab-wearing-referee-in-germany/a-80316027?maca=en-rss-en-all-1573-rdf",
+     "h": "The battles of a female, hijab-wearing referee in Germany",
+     "l": "Miray-Selin Kutlu is one of only a few women who referee men's football matches in Bremen – and the first to wear a hijab. She aims not only to inspire other young women, but also to one day make it to the Bundesliga.",
+     "t": "2026-12-30T10:46:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s10",
+   "title": "Five moments that defined the U.S.-Cuba relationship",
+   "sec": "world",
+   "score": 5,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
+     "h": "Five moments that defined the U.S.-Cuba relationship",
+     "l": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
+     "t": "2026-12-30T10:45:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s11",
+   "title": "Amsterdam protesters condemn US military strikes on Cuba",
+   "sec": "world",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
+     "h": "Amsterdam protesters condemn US military strikes on Cuba",
+     "l": "Amsterdam became the latest city to see protests against US military intervention in Cuba",
+     "t": "2026-12-30T10:15:46.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s12",
+   "title": "Public service union leader Daryl Bean won a landmark pay-equity victory",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-daryl-bean-obituary-public-service-alliance-of-canada/",
+     "h": "Public service union leader Daryl Bean won a landmark pay-equity victory",
+     "l": "More than 200,000 public servants and retirees in female-dominated occupations were awarded $3.6-billion in back pay",
+     "t": "2026-12-30T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s13",
+   "title": "How the iconic Budweiser Clydesdales originated from Manitoba",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12191743/budweiser-clydesdales-manitoba-origins/",
+     "h": "How the iconic Budweiser Clydesdales originated from Manitoba",
+     "l": "The iconic Budweiser Clydesdales that have been the brand's ambassadors for nearly a century have a Manitoba origin story.",
+     "t": "2026-12-30T11:00:12.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Budweiser Clydesdales",
+     "d": "Anheuser-Busch promotional horse teams",
+     "x": "The Budweiser Clydesdales are a group of Clydesdale horses used for promotions and commercials by the Anheuser-Busch Brewing Company. There are several \"hitches\" or teams of horses, that travel around the United States and other countries or remain in their official homes at the company headquarters at the Anheuser-Busch brewery complex in St. Louis, Missouri."
+    },
+    {
+     "t": "Manitoba",
+     "d": "Province of Canada",
+     "x": "Manitoba is a province of Canada at the longitudinal centre of the country. It is Canada's fifth-most populous province, with an estimated population of 1,517,379 as of 2026. Manitoba is bordered by Nunavut and the Northwest Territories to the north, Hudson Bay to the northeast, Ontario to the east, the US states of North Dakota and Minnesota to the south, and Saskatchewan to the west."
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "title": "How raising cows taught city school kids about their food",
+   "sec": "science",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/videos/cm0ee191835lo?at_medium=RSS&at_campaign=rss",
+     "h": "How raising cows taught city school kids about their food",
+     "l": "How four city school teenagers raised calves and took them to the abattoir",
+     "t": "2026-12-30T07:25:07.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "Canadians in Cuba assess safety risks as Ottawa urges their return home",
+   "sec": "canada",
+   "score": 4.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-canadians-in-cuba-united-states-strikes/",
+     "h": "Canadians in Cuba assess safety risks as Ottawa urges their return home",
+     "l": "There have been no reports of Canadians being affected by U.S. strikes, Global Affairs Canada says",
+     "t": "2026-12-30T02:58:02.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+   "sec": "science",
+   "score": 4,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+     "h": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+     "l": "Scientists have discovered that the zombie fungus behind The Last of Us can leave dead ants clinging to plants for at least 10 months.",
+     "t": "2026-12-29T23:18:10.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "New woodland on course for half a million trees",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c68j4d3g3z30o?at_medium=RSS&at_campaign=rss",
+     "h": "New woodland on course for half a million trees",
+     "l": "The project aims to increase tree coverage in Lincolnshire, which is among the lowest in the UK.",
+     "t": "2026-12-30T10:19:59.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+   "sec": "science",
+   "score": 3.9,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+     "h": "Four dead after storms in US northeast as West Coast braces for severe weather",
+     "l": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+     "t": "2026-12-30T02:28:36.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Chanel West Coast",
+     "d": "American television personality (born 1988)",
+     "x": "Chelsea Chanel Dudley (born September 1, 1988), known professionally as Chanel West Coast, is an American television personality, rapper, singer, and actress. She came to prominence in pop culture for her roles in MTV's Rob Dyrdek's Fantasy Factory and Ridiculousness."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Politics overrules personal experience: partisanship and antidepressants",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+     "h": "Politics overrules personal experience: partisanship and antidepressants",
+     "l": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+     "t": "2026-12-29T20:41:40.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+     "h": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+     "l": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York…",
+     "t": "2026-12-29T22:44:41.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "Tech Life",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/sounds/play/w3ct8jz2?at_medium=RSS&at_campaign=rss",
+     "h": "Tech Life",
+     "l": "As a relentless year in tech ends, we choose some of our favourite Tech Life moments.",
+     "t": "2026-12-29T20:30:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
+   "sec": "canada",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12204945/paralyzed-ont-man-one-of-6-canadians-with-elon-musks-neuralink-brain-chip/",
+     "h": "Paralyzed Ont. man one of 6 Canadians with Elon Musk’s Neuralink brain chip",
+     "l": "After a horrific car crash left him paralyzed from the neck down, Jackson Harding has gained a new sense of autonomy, using a brain chip roughly the size of a quarter.",
+     "t": "2026-12-29T22:49:23.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "What is the state of wildlife and nature in the West?",
+   "sec": "science",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+     "h": "What is the state of wildlife and nature in the West?",
+     "l": "The West has enjoyed a number of success stories this year, including the reintroduction of beavers.",
+     "t": "2026-12-30T06:20:43.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+     "h": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+     "l": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+     "t": "2026-12-29T18:10:01.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Alberta separatist lawyer Jeffrey Rath ordered to repay former First Nation client $14.4-million",
+   "sec": "canada",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/alberta/article-alberta-separatist-lawyer-jeffrey-rath-ordered-to-repay-former-first/",
+     "h": "Alberta separatist lawyer Jeffrey Rath ordered to repay former First Nation client $14.4-million",
+     "l": "A judge has permanently removed Rath as trustee for Tallcree First Nation, saying he sought to enrich himself at the expense of young members",
+     "t": "2026-12-30T01:15:59.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+   "sec": "tech",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+     "h": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+     "l": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price.",
+     "t": "2026-12-29T16:30:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261220230338.htm",
+     "h": "Popular sugar substitute linked to brain cell damage and increased stroke risk",
+     "l": "New laboratory research suggests that erythritol, a widely used sugar substitute, may increase stroke risk by disrupting blood vessel function and weakening the body’s natural ability to break down blood clots.",
+     "t": "2026-12-29T16:28:00.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2013",
+   "t": "Supporters of Congolese religious leader Paul-Joseph Mukungubila carried out a series of attacks on television studios, the airport and a military base in Kinshasa.",
+   "w": "Paul-Joseph Mukungubila"
+  },
+  {
+   "y": "2009",
+   "t": "Due to a rupture of the Lanzhou–Zhengzhou–Changsha pipeline in Shaanxi, China, caused approximately 150,000 l (40,000 US gal) of diesel oil flowed down the Wei River before finally reaching the Yellow River six days later.",
+   "w": "Lanzhou–Zhengzhou–Changsha pipeline"
+  },
+  {
+   "y": "2009",
+   "t": "Pro-government counter-demonstrators held rallies (pictured) in several Iranian cities in response to recent anti-government protests on the holy day of Ashura.",
+   "w": "2009 Iranian pro-government rallies"
+  },
+  {
+   "y": "2006",
+   "t": "The Indonesian ferry MV Senopati Nusantara sank in the Java Sea during a storm, killing at least 400 people.",
+   "w": "MV Senopati Nusantara"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Boundary extension",
+   "wiki": "Boundary extension",
+   "oneline": "Boundary extension (BE) is a cognitive psychology phenomenon and an error of commission in which people remember more of a scene or boundary than was originally present in the original picture.",
+   "desc": "Common mistake of perception",
+   "p": [
+    "Boundary extension (BE) is a cognitive psychology phenomenon and an error of commission in which people remember more of a scene or boundary than was originally present in the original picture.  Boundary extension is typically studied using a recognition memory test where participants are shown a series of photos and then shown new photos that are either the same or have been altered in some way and asked if they are the same or different from the original photos.  For example, people are typically presented with either a close-angle photo, which shows less of a picture scene, or a wide-angle photo, which shows more of a picture scene, during the study phase where the participant tries to memorize the picture and then a close or wide-angle photo during the test phase where the participant is tested on the original photos. Consequently, there are four different viewing conditions that people could experience the photos in: close-close, wide-wide, close-wide, or wide-close.  If the participants respond that the new photos with more background are the same as the original photos, then they are demonstrating boundary extension because they are extending the boundary of the original photo.",
+    "How psychologists have studied boundary extension has evolved over time.  For example, psychologists first studied this phenomenon by asking participants to draw scenes from memory."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 16,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Technology in Star Wars",
+   "wiki": "Technology in Star Wars",
+   "oneline": "The space-opera blockbuster franchise Star Wars has borrowed many real-life scientific and technological concepts in its fictional universe.",
+   "desc": "",
+   "p": [
+    "The space-opera blockbuster franchise Star Wars has borrowed many real-life scientific and technological concepts in its fictional universe. In turn, Star Wars has depicted, inspired, and influenced several futuristic technologies, some of which are in existence and others under development. In the introduction of the Return of the Jedi novelization, George Lucas wrote: \"Star Wars is also very much concerned with the tension between humanity and technology, an issue which, for me, dates back even to my first films. In Jedi, the theme remains the same, as the simplest of natural forces brought down the seemingly invincible weapons of the evil Empire.\"",
+    "While many of these technologies are in existence and in use today, they are not nearly as complex as seen in Star Wars. Some of these technologies are not considered possible at present. Nevertheless, many of the technologies depicted by Star Wars parallel modern real-life technologies and concepts, though some have significant differences."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 16,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Twin Earth thought experiment",
+   "wiki": "Twin Earth thought experiment",
+   "oneline": "Twin Earth is a thought experiment proposed by philosopher Hilary Putnam in his papers \"Meaning and Reference\" (1973) and \"The Meaning of 'Meaning'\" (1975).",
+   "desc": "Thought experiment proposed by Hilary Putnam",
+   "p": [
+    "Twin Earth is a thought experiment proposed by philosopher Hilary Putnam in his papers \"Meaning and Reference\" (1973) and \"The Meaning of 'Meaning'\" (1975). It is meant to serve as an illustration of his argument for semantic externalism, or the view that the meanings of words are not purely psychological. The Twin Earth thought experiment was one of three examples that Putnam offered in support of semantic externalism, the other two being what he called the Aluminum-Molybdenum case and the Beech-Elm case. Since the publication of these cases, numerous variations on the thought experiment have been proposed by philosophers."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 16,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "clarity",
+   "pos": "noun",
+   "ipa": "/ˈklæɹ.ɪ.ti/",
+   "origin": "Latin",
+   "sense": "The state or measure of being clear, either in appearance, thought or style; lucidity.",
+   "ety": "From Middle English claritee, from Old French clarté, from Latin clāritās, from clārus (“clear”); equivalent to clear + -ity.",
+   "story": "Google's Gemini AI code stolen by unknown hacker",
+   "etymon": "https://updownupdown.github.io/etymon/#word/clarity"
+  },
+  {
+   "w": "hijab",
+   "pos": "noun",
+   "ipa": "/hɪˈdʒæb/",
+   "origin": "Arabic",
+   "sense": "A traditional headscarf worn by Muslim women, covering the hair and neck.",
+   "ety": "Borrowed from Arabic حِجَاب (ḥijāb, “veil”).",
+   "story": "The battles of a female, hijab-wearing referee in Germany",
+   "etymon": "https://updownupdown.github.io/etymon/#word/hijab"
+  },
+  {
+   "w": "historian",
+   "pos": "noun",
+   "ipa": "/hɪˈstɔɹi.ən/",
+   "origin": "Latin",
+   "sense": "A writer of history.",
+   "ety": "From Middle English historian, historien, from Old French historien, from Latin historia (“story, history”), equivalent to histor(y) + -ian. More at history.",
+   "story": "Five moments that defined the U.S.-Cuba relationship",
+   "etymon": "https://updownupdown.github.io/etymon/#word/historian"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Mongolia",
+   "w": "Mongolia"
+  },
+  {
+   "t": "New Year",
+   "w": "New Year"
+  },
+  {
+   "t": "Dune: Part Three",
+   "w": "Dune: Part Three"
+  },
+  {
+   "t": "Dune",
+   "w": "Dune"
+  },
+  {
+   "t": "Kyiv",
+   "w": "Kyiv"
+  },
+  {
+   "t": "Budweiser Clydesdales",
+   "w": "Budweiser Clydesdales"
+  },
+  {
+   "t": "Manitoba",
+   "w": "Manitoba"
+  }
+ ]
+}
