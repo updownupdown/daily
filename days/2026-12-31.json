@@ -1,0 +1,788 @@
+{
+ "v": 2,
+ "date": "2026-12-31",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+   "sec": "world",
+   "score": 13.9,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire",
+     "h": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
+     "l": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
+     "t": "2026-12-31T09:56:52.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+     "h": "New year ceasefire between Russia and Ukraine appears to be holding",
+     "l": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+     "t": "2026-12-31T06:49:42.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-russia-attacks-ukraine-ahead-of-truce/",
+     "h": "Russia and Ukraine begin 48-hour holiday ceasefire",
+     "l": "The countries exchanged hundreds of prisoners of war on Wednesday ahead of the New Year’s pause",
+     "t": "2026-12-30T10:44:15.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire",
+     "h": "Russia and Ukraine swap 350 POWs each ahead of brief New Year ceasefire",
+     "l": "Russia and Ukraine exchanged 350 prisoners of war each on Wednesday during an operation in Belarus, Russia’s Defence Ministry said, hours after Moscow and Kyiv launched long-range bombardments and ahead of a 48-hour New Year ceasefire.",
+     "t": "2026-12-30T14:12:25.000Z"
+    }
+   ],
+   "count": 4,
+   "bg": [
+    {
+     "t": "New Year",
+     "d": "Beginning of the calendar year",
+     "x": "The New Year is the time or day at which a new calendar year begins and the calendar's year count increments by one. Many cultures celebrate the event in some manner. In the Gregorian calendar, the most widely used calendar system today, New Year occurs on January 1 (New Year's Day, preceded by New Year's Eve)."
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "title": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+   "sec": "world",
+   "score": 13.7,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/iran-loaded-locked-against-any-renewed-us-strikes-foreign-minister/a-80324554?maca=en-rss-en-all-1573-rdf",
+     "h": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+     "l": "Iranian Foreign Minister Abbas Araghchi has warned the US against further strikes following reports that President Donald Trump is weighing whether to resume major combat operations against Iran.",
+     "t": "2026-12-31T10:23:00.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting",
+     "h": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
+     "l": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
+     "t": "2026-12-30T12:46:19.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss",
+     "h": "Oil prices spike after reports Trump considering new strikes on Iran",
+     "l": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+     "t": "2026-12-31T08:39:21.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba",
+     "h": "Trump overturns Obama's openings to Iran and Cuba",
+     "l": "The Trump administration has cited allegations of Tehran delivering drones to Havana as a justification for US strikes on Cuba.",
+     "t": "2026-12-30T16:35:02.000Z"
+    }
+   ],
+   "count": 4
+  },
+  {
+   "id": "s3",
+   "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+     "h": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+     "l": "At least 28 people have been killed and more than 60 missing after a massive avalanche struck a remote Kashmir valley.",
+     "t": "2026-12-31T10:56:55.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/india-news-scores-feared-dead-after-avalanche-buries-kashmir-village/live-80323748?maca=en-rss-en-all-1573-rdf",
+     "h": "India news: Scores feared dead after avalanche buries Kashmir village",
+     "l": "More than 60 people are feared dead after an avalanche buried a village in Kashmir's Gurez valley. Heavy snowfall has disrupted rescue operations and stranded people across the Himalayan region. DW has more.",
+     "t": "2026-12-31T09:38:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss",
+     "h": "Dozens feared dead as avalanche hits India-administered Kashmir’s village",
+     "l": "At ⁠least 60 ​people are buried under ‌avalanche, Omar Abdullah says as heaviest snowfall in decades hits the region.",
+     "t": "2026-12-31T07:46:48.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Kashmir",
+     "d": "Region in South Asia",
+     "x": "Kashmir ( KASH-meer or  kash-MEER) is the northernmost geographical region of the Indian subcontinent. Until the mid-19th century, the term Kashmir denoted only the Kashmir Valley between the Great Himalayas and the Pir Panjal Range."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "sec": "world",
+   "score": 10,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+     "h": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+     "l": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+     "t": "2026-12-30T12:19:32.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/americas/20261230-cuban-delcy-rodriguez-why-trump-will-struggle-repeat-his-venezuela-move",
+     "h": "Why Trump can't expect a repeat of Venezuela-style regime change in Cuba",
+     "l": "Almost a year after removing Venezuelan president Nicolas Maduro, US President Donald Trump has hinted that a similar change in leadership could be in store for Cuba.",
+     "t": "2026-12-30T17:00:07.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss",
+     "h": "Cuba is no Venezuela",
+     "l": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
+     "t": "2026-12-31T06:28:33.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s5",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "sec": "world",
+   "score": 7.4,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+     "h": "Trump signs legislation to ban Chinese cars from US market",
+     "l": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+     "t": "2026-12-31T07:20:23.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-trump-signs-bill-banning-chinese-cars-until-2042/a-80324155?maca=en-rss-en-all-1573-rdf",
+     "h": "US: Trump signs bill banning Chinese cars until 2042",
+     "l": "The bill keeping Chinese cars out of the US market, supported by the US automotive industry, received large bipartisan support. China criticized the move and said it would defend its interests.",
+     "t": "2026-12-31T08:22:00.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "California's Rose Parade postponed for first time ever over relentless storm",
+   "sec": "science",
+   "score": 7.2,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+     "h": "California's Rose Parade postponed for first time ever over relentless storm",
+     "l": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
+     "t": "2026-12-31T02:19:56.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/california-storm-forces-historic-rose-parade-postponement/a-80323754?maca=en-rss-en-all-1573-rdf",
+     "h": "California storm forces historic Rose Parade postponement",
+     "l": "A powerful storm bringing heavy rain, strong winds and flood risks has forced organisers to postpone the iconic New Year's Day parade for the first time in its history.",
+     "t": "2026-12-31T06:20:00.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Rose Parade",
+     "d": "Annual parade in Pasadena, California, US",
+     "x": "The Rose Parade, also known as the Tournament of Roses Parade (or simply the Tournament of Roses), is an annual parade held mostly along Colorado Boulevard in Pasadena, California, United States, on New Year's Day (or on Monday, January 2 if New Year's Day falls on a Sunday).\nProduced by the non-profit Pasadena Tournament of Roses Association, the parade usually starts at 8:00 a.m."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+   "sec": "world",
+   "score": 6.8,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2026/12/30/nx-s1-6095287/experts-challenge-trumps-claims-about-cubas-drone-program-after-u-s-strike",
+     "h": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
+     "l": "President Trump pointed to Cuba's evolving drone capabilities as justification for strikes but experts cast doubt.",
+     "t": "2026-12-30T12:02:58.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss",
+     "h": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+     "l": "Brazil’s president dismisses US claims about Cuba’s drone programme",
+     "t": "2026-12-31T06:24:18.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+   "sec": "world",
+   "score": 6.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+     "h": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+     "l": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+     "t": "2026-12-31T10:52:37.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2026/12/31/al-jazeera-mourns-cameraman-eltayib-hassan-killed-in-sudan-strike?traffic_source=rss",
+     "h": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+     "l": "Al Jazeera mourns cameraman Eltayib Hassan killed in Sudan strike",
+     "t": "2026-12-31T08:06:57.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Sudan",
+     "d": "Country in Northeast Africa",
+     "x": "Sudan, officially the Republic of the Sudan, is a country in Northeast Africa. It borders the Central African Republic to the southwest, Chad to the west, Libya to the northwest, Egypt to the north, the Red Sea to the east, Eritrea and Ethiopia to the southeast, and South Sudan to the south."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+   "sec": "world",
+   "score": 6.2,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+     "h": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+     "l": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US.",
+     "t": "2026-12-30T15:23:46.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+     "h": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+     "l": "The firm said it would introduce features such as daily screen-time limits to teens in some US states.",
+     "t": "2026-12-30T18:02:06.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Snapchat",
+     "d": "American social media and messaging app",
+     "x": "Snapchat is an American multimedia social media and instant messaging app and service developed by Snap Inc., originally Snapchat Inc. One of the principal features of the app are that pictures and messages, known as \"Snaps\", are typically only accessible for a brief period of time before their recipients can no longer access them."
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+   "sec": "canada",
+   "score": 6,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+     "h": "Google’s Gemini AI code breach is being investigated by the FBI",
+     "l": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models.",
+     "t": "2026-12-30T14:28:47.000Z"
+    },
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12210062/googles-ai-code-gemini-hack/",
+     "h": "Google’s Gemini AI code stolen in hack experts say is ‘chilling’",
+     "l": "In a blog post, the company said a rogue actor 'exploited a vulnerability involving an employee credential' to access copies of code for Gemini 4 Hydrogen and Gemini 4 Carbon.",
+     "t": "2026-12-30T18:46:58.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Google Gemini",
+     "d": "Chatbot developed by Google",
+     "x": "Gemini, sometimes marketed as Google Gemini and originally known as Bard, is a generative artificial intelligence chatbot and virtual assistant developed by Google. It is powered by the family of large language models (LLMs) of the same name, previously based on LaMDA and PaLM 2.\nThe Gemini chatbot can process and generate text, computer code, images, audio, and video simultaneously."
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "title": "German police charge man with murder after fire triggers apartment collapse",
+   "sec": "world",
+   "score": 5.2,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse",
+     "h": "German police charge man with murder after fire triggers apartment collapse",
+     "l": "German authorities are investigating a 56-year-old resident on suspicion of deliberately causing an explosion that flattened a four-storey apartment building in the western city of Leverkusen, killing eight people.",
+     "t": "2026-12-30T17:56:06.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
+     "h": "Resident investigated after eight killed in German building collapse",
+     "l": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
+     "t": "2026-12-30T11:30:30.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s12",
+   "title": "Snap to pay up to US$500-million, overhaul platform in teen safety settlement",
+   "sec": "world",
+   "score": 5.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/business/article-snap-to-pay-up-to-us500-million-in-teen-safety-settlement/",
+     "h": "Snap to pay up to US$500-million, overhaul platform in teen safety settlement",
+     "l": "Snapchat parent to introduce daily time limits, access restrictions and other measures",
+     "t": "2026-12-30T14:51:07.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/snap-faces-multimillion-dollar-payout-over-youth-addiction-claims/a-80323137?maca=en-rss-en-all-1573-rdf",
+     "h": "Snap faces multimillion-dollar payout over youth addiction claims",
+     "l": "Snapchat's parent company, Snap Inc., will pay up to $500 million to settle a teen social media addiction lawsuit. The agreement includes daily screen time limits and stronger parental controls.",
+     "t": "2026-12-30T19:50:00.000Z"
+    }
+   ],
+   "count": 2
+  },
+  {
+   "id": "s13",
+   "title": "Key tax changes Canadians can expect in 2027",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12210044/tax-changes-2027-canada/",
+     "h": "Key tax changes Canadians can expect in 2027",
+     "l": "Canada’s upcoming tax season is slated to bring several changes in the new year. Here is what Canadians can expect when filing their taxes in 2027.",
+     "t": "2026-12-31T11:00:41.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s14",
+   "title": "The last couples saying ‘I do’ at Toronto City Hall before the iconic wedding venue closes its doors",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-the-last-couples-saying-i-do-at-toronto-city-hall/",
+     "h": "The last couples saying ‘I do’ at Toronto City Hall before the iconic wedding venue closes its doors",
+     "l": "Thousands tie the knot at the modern municipal building every year, but come January, it will close indefinitely for renovations",
+     "t": "2026-12-31T11:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Toronto City Hall",
+     "d": "Canadian city hall, opened 1965",
+     "x": "The Toronto City Hall, or New City Hall, is the seat of the municipal government of Toronto, Ontario, Canada, and one of the city's most distinctive landmarks. Designed by Viljo Revell and engineered by Hannskarl Bandel, this example of Neo-Expressionist Modern architecture opened in 1965. Adjacent is the Nathan Phillips Square public square, designed and opened together with the hall."
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "title": "Canadians rank U.S. tensions, Carney’s 1st year as top stories for 2026",
+   "sec": "canada",
+   "score": 4.8,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12201176/top-news-stories-canada-ipsos-poll/",
+     "h": "Canadians rank U.S. tensions, Carney’s 1st year as top stories for 2026",
+     "l": "2026 was a busy news year, with tensions with the United States and Prime Minister Mark Carney’s first full year in office top of mind for many in Canada, new polling reveals.",
+     "t": "2026-12-31T11:00:18.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Mark Carney",
+     "d": "Prime Minister of Canada since 2025",
+     "x": "Mark Joseph Carney (born March 16, 1965) is a Canadian politician and economist who is the 24th prime minister of Canada and leader of the Liberal Party, serving since 2025. Carney has been the member of Parliament (MP) for Nepean since his election in April 2025. He was previously Governor of the Bank of Canada from 2008 to 2013 and Governor of the Bank of England from 2013 to 2020."
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "title": "This Vancouver deacon and DJ is mixing his faith with his artistic pursuits",
+   "sec": "canada",
+   "score": 4.7,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-vancouver-deacon-dj-zak-santiago-mixing-faith-artistic-pursuits/",
+     "h": "This Vancouver deacon and DJ is mixing his faith with his artistic pursuits",
+     "l": "Zak Santiago pursues a new path in Catholicism, spreading the gospel and spinning turntables at nightclubs",
+     "t": "2026-12-31T10:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "Canada’s 2020 federal cyber breach class action lawsuit could pay you $5K",
+   "sec": "canada",
+   "score": 4.6,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12210273/government-of-canada-cyber-attack-settlement/",
+     "h": "Canada’s 2020 federal cyber breach class action lawsuit could pay you $5K",
+     "l": "The Canada Revenue Agency reported in the summer of 2020 that it was targeted by multiple cyberattacks that forced it to temporarily suspend some of its services.",
+     "t": "2026-12-31T11:00:11.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s18",
+   "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+   "sec": "science",
+   "score": 4.5,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+     "h": "Record rainfall and summer heatwaves, NI's weather in 2026",
+     "l": "From the wettest January in almost 150 years to four summer heatwaves, 2026 has been a year of contrasting weather across Northern Ireland.",
+     "t": "2026-12-31T06:52:41.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s19",
+   "title": "The EPA won’t pull the plug on its online archive just yet",
+   "sec": "tech",
+   "score": 4,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+     "h": "The EPA won’t pull the plug on its online archive just yet",
+     "l": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now.",
+     "t": "2026-12-30T22:59:07.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+     "h": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+     "l": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+     "t": "2026-12-30T21:07:58.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "The Trump Administration doesn't have a science policy; it has four",
+   "sec": "tech",
+   "score": 3.6,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+     "h": "The Trump Administration doesn't have a science policy; it has four",
+     "l": "The administration's approach to science is even more confused than it needs to be.",
+     "t": "2026-12-30T20:12:33.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "Trump signs ban on prediction market gambling involving war and death",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+     "h": "Trump signs ban on prediction market gambling involving war and death",
+     "l": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer.",
+     "t": "2026-12-30T18:25:25.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+   "sec": "science",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+     "h": "Do New Year’s resolutions really work? Scientists have a surprising answer",
+     "l": "Nearly six in ten people who responded to a yearlong study were still sticking to their New Year’s resolutions, challenging the popular belief that most inevitably fail.",
+     "t": "2026-12-30T14:13:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Life on Mars could be hiding just millimeters beneath the surface",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm",
+     "h": "Life on Mars could be hiding just millimeters beneath the surface",
+     "l": "Life on Mars could be hiding just millimeters beneath the surface, drawing water from the air and remaining dormant for nearly the entire Martian year.",
+     "t": "2026-12-30T15:49:22.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "What hit the headlines in Sussex this year?",
+   "sec": "science",
+   "score": 3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cm5y1np9qpqwo?at_medium=RSS&at_campaign=rss",
+     "h": "What hit the headlines in Sussex this year?",
+     "l": "Forgotten what happened this year? Here are some of Sussex's biggest stories of 2026.",
+     "t": "2026-12-31T06:13:34.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261230080901.htm",
+     "h": "Scientists discover how discarded strawberry leaves could help fight Parkinson’s",
+     "l": "Strawberry leaves contain more antioxidant polyphenols than the fruit itself and may help protect brain cells against damage linked to Parkinson’s disease.",
+     "t": "2026-12-30T13:40:21.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+   "sec": "tech",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+     "h": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+     "l": "Op-ed: A fridge should keep food cold, even without the latest software.",
+     "t": "2026-12-30T13:00:27.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+   "sec": "tech",
+   "score": 2.5,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+     "h": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+     "l": "One court after another rejects claim that sports event contracts aren't gambling.",
+     "t": "2026-12-30T12:00:04.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2006",
+   "t": "War in Somalia: Transitional Federal Government forces attacked the last stronghold of the Islamic Courts Union in the town of Jilib.",
+   "w": "War in Somalia (2006–2009)"
+  },
+  {
+   "y": "1999",
+   "t": "Russian prime minister Vladimir Putin became acting president upon President Boris Yeltsin's unexpected resignation.",
+   "w": "Vladimir Putin"
+  },
+  {
+   "y": "1998",
+   "t": "The European Exchange Rate Mechanism froze the exchange rates of the legacy currencies in the eurozone, establishing the value of the euro.",
+   "w": "European Exchange Rate Mechanism"
+  },
+  {
+   "y": "1993",
+   "t": "Brandon Teena, an American trans man, was raped and murdered in Humboldt, Nebraska; his death led to increased lobbying for hate crime laws in the United States.",
+   "w": "Brandon Teena"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Mere ownership effect",
+   "wiki": "Mere ownership effect",
+   "oneline": "The mere ownership effect is the observation that people who own a good tend to evaluate it more positively than people who do not.",
+   "desc": "Tendency to place higher value on an object one owns",
+   "p": [
+    "The mere ownership effect is the observation that people who own a good tend to evaluate it more positively than people who do not.",
+    "It is typically demonstrated in a paradigm in which some participants in an experiment are randomly assigned to own a good (\"owners\") by receiving it for free. Other participants are randomly assigned to simply evaluate the same good without receiving it. Participants who own the good typically rate it as more attractive or as liking it more than do participants who do not own it. It is not necessary to actually own a good to exhibit the mere ownership effect. Simply touching or imagining that one owns a good is enough to instantiate the mere ownership effect.",
+    "The mere ownership effect is often used as a case in which people show the endowment effect that cannot be parsimoniously explained by loss aversion."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 17,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Cryptocurrency",
+   "wiki": "Cryptocurrency",
+   "oneline": "Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction.",
+   "desc": "Digital asset using a distributed ledger",
+   "p": [
+    "Cryptocurrency is a type of digital asset that uses distributed ledger, or blockchain, technology to enable a secure transaction.",
+    "Individual coin ownership records are stored in a digital ledger or blockchain, which is a computerized database that uses a consensus mechanism to secure transaction records, control the creation of additional coins, and verify the transfer of coin ownership. The two most common consensus mechanisms are proof of work and proof of stake. Despite the name, which has come to describe many of the fungible blockchain tokens that have been created, cryptocurrencies are not considered to be currencies in the traditional sense, and varying legal treatments have been applied to them in various jurisdictions, including classification as commodities, securities, and currencies. Cryptocurrencies are generally viewed as a distinct asset class in practice."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 17,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Modern architecture",
+   "wiki": "Modern architecture",
+   "oneline": "Modern architecture, also called modernist architecture, or the modern movement, is an architectural movement and style that was prominent in the 20th century, between the earlier Art Deco and later postmodern movements.",
+   "desc": "20th-century movement and style",
+   "p": [
+    "Modern architecture, also called modernist architecture, or the modern movement, is an architectural movement and style that was prominent in the 20th century, between the earlier Art Deco and later postmodern movements. Modern architecture was based upon new and innovative technologies of construction (particularly the use of glass, steel, and concrete); the principle of functionalism (i.e. that form should follow function); an embrace of minimalism; and a rejection of ornament.",
+    "According to writer Le Corbusier, the roots of the movement were to be found in the works of Eugène Viollet-le-Duc, while Mies van der Rohe was heavily inspired by Karl Friedrich Schinkel. The movement emerged in the first half of the 20th century and became dominant after World War II until the 1980s, when it was gradually replaced as the principal style for institutional and corporate buildings by postmodern architecture."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 522,
+   "of": 794,
+   "why": "Linked from Wikipedia's article on Toronto City Hall, behind the story “The last couples saying ‘I do’ at Toronto City Hall before the iconic wedding venue closes its doors”."
+  }
+ },
+ "words": [
+  {
+   "w": "imminent",
+   "pos": "adjective",
+   "ipa": "/ˈɪmənənt/",
+   "origin": "Latin",
+   "sense": "About to happen, occur, or take place very soon, especially of something which won't last long.",
+   "ety": "From the present participle of Latin imminēre (“to overhang”), from mineō (\"to project, overhang\"), related to minae (English menace) and mons (English mount). Compare with eminent.",
+   "story": "Iran 'loaded, locked' against any renewed US strikes: foreign minister",
+   "etymon": "https://updownupdown.github.io/etymon/#word/imminent"
+  },
+  {
+   "w": "buried",
+   "pos": "adjective",
+   "ipa": "/ˈbɛ.ɹid/",
+   "origin": "Other",
+   "sense": "Placed in a grave at a burial.",
+   "ety": "From bur(y) + -ied.",
+   "story": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+   "etymon": "https://updownupdown.github.io/etymon/#word/buried"
+  },
+  {
+   "w": "hemisphere",
+   "pos": "noun",
+   "ipa": "/ˈhɛmɪsfɪɹ/",
+   "origin": "Greek",
+   "sense": "Half of the celestial sphere, as divided by either the ecliptic or the celestial equator .",
+   "ety": "From Latin hemisphaerium, from Ancient Greek ἡμισφαίριον (hēmisphaírion), from ἡμι- (hēmi-, “half”) + σφαῖρα (sphaîra, “sphere”). Equivalent to hemi- + sphere. Displaced native Old English healftrendel (literally “half-sphere”).",
+   "story": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+   "etymon": "https://updownupdown.github.io/etymon/#word/hemisphere"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "New Year",
+   "w": "New Year"
+  },
+  {
+   "t": "Kashmir",
+   "w": "Kashmir"
+  },
+  {
+   "t": "Rose Parade",
+   "w": "Rose Parade"
+  },
+  {
+   "t": "Sudan",
+   "w": "Sudan"
+  },
+  {
+   "t": "Snapchat",
+   "w": "Snapchat"
+  },
+  {
+   "t": "Toronto City Hall",
+   "w": "Toronto City Hall"
+  }
+ ]
+}
