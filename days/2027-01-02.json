@@ -1,0 +1,772 @@
+{
+ "v": 2,
+ "date": "2027-01-02",
+ "refreshed": "Gathered at 6:03 AM from 10 news outlets, Wikipedia and Etymon.",
+ "sections": [
+  "top",
+  "world",
+  "canada",
+  "tech",
+  "science"
+ ],
+ "stories": [
+  {
+   "id": "s1",
+   "title": "What we know about US and Israel's latest strikes on Iran",
+   "sec": "world",
+   "score": 17,
+   "sources": [
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/israel-and-the-united-states-launched-joint-strikes-against-iran",
+     "h": "Israel and the United States launched joint strikes against Iran",
+     "l": "Ershad Alijani, observers journalist for France 24, joins us on set.",
+     "t": "2027-01-02T10:59:19.000Z"
+    },
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+     "h": "What we know about US and Israel's latest strikes on Iran",
+     "l": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+     "t": "2027-01-02T10:58:36.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/us-israel-launch-new-strikes-on-iran-as-tehran-retaliates/live-80333504?maca=en-rss-en-all-1573-rdf",
+     "h": "US, Israel launch new strikes on Iran as Tehran retaliates",
+     "l": "Iranian state media reported explosions across the country, including in Tehran, amid rising tensions with the US. Iran has fired missiles at Israel and countries across the Gulf in retaliation. DW has more.",
+     "t": "2027-01-02T10:40:00.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next?traffic_source=rss",
+     "h": "As US, Israel resume strikes on Iran, what happens next?",
+     "l": "Trump says attacks are 'not over by a long shot', while Tehran warns Washington, Israel to face unprecedented strikes.",
+     "t": "2027-01-02T10:00:45.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
+     "h": "The U.S. and Israel have launched new strikes against Iran",
+     "l": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+     "t": "2027-01-01T23:48:46.000Z"
+    }
+   ],
+   "count": 5
+  },
+  {
+   "id": "s2",
+   "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+   "sec": "world",
+   "score": 16.6,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+     "h": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+     "l": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+     "t": "2027-01-02T03:28:53.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/us-politics/article-canada-us-tariffs-trump-carney-january-1/",
+     "h": "Democrats vow to challenge Trump’s tariffs on Canada as they prepare to take control of Congress",
+     "l": "U.S. President may be trying to secure leverage in trade negotiations before legislators seek to curb his powers",
+     "t": "2027-01-02T01:25:37.000Z"
+    },
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
+     "h": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
+     "l": "There is growing uncertainty that diplomatic talks will help prevent another escalation between Iran and the U.S. And, NPR international correspondents weigh in on what to keep an eye on this year.",
+     "t": "2027-01-01T12:23:19.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/democrats-vow-to-stop-trump-s-war-of-choice-in-iran",
+     "h": "US Democrats vow to stop Donald Trump's 'war of choice' in Iran",
+     "l": "US Democrats vowed on Saturday to stop President Donald Trump's \"war of choice\" as the US and Israel resumed strikes on Iran.",
+     "t": "2027-01-02T07:48:09.000Z"
+    },
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
+     "h": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+     "l": "US Senator-elect Abdul El-Sayed has criticised the Trump administration’s military actions in Iran.",
+     "t": "2027-01-02T08:32:40.000Z"
+    }
+   ],
+   "count": 5,
+   "bg": [
+    {
+     "t": "Donald Trump",
+     "d": "President of the United States (2017–2021; since 2025)",
+     "x": "Donald John Trump (born June 14, 1946) is an American politician, media personality, and businessman who is the 47th president of the United States. A member of the Republican Party, he served as the 45th president from 2017 to 2021.\nBorn into a wealthy New York City family, Trump graduated from the University of Pennsylvania in 1968 with a bachelor's degree in economics."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "title": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "sec": "world",
+   "score": 11,
+   "sources": [
+    {
+     "n": "Al Jazeera",
+     "u": "https://www.aljazeera.com/news/2027/1/2/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east?traffic_source=rss",
+     "h": "New wave of US-Iran strikes disrupts air travel across Middle East",
+     "l": "Gulf and global airlines have delayed and cancelled flights to, from and within the region.",
+     "t": "2027-01-02T10:43:57.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/middle-east-war-reignites-with-major-us-israeli-strikes-iran-retaliation",
+     "h": "Middle East war reignites with major US, Israeli strikes, Iran retaliation",
+     "l": "Yaroslav Trofimov, chief foreign-affairs correspondent at The Wall Street Journal, is live from Dubai.",
+     "t": "2027-01-02T10:42:26.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-iran-threats-global-economy-us-strikes-january-1/",
+     "h": "U.S. and Israel strike Iran, targeting key leaders, nuclear sites",
+     "l": "Iran’s Supreme Leader reportedly targeted in Israeli strike as Tehran launches retaliatory attacks",
+     "t": "2027-01-01T22:44:08.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Middle East",
+     "d": "Transcontinental geopolitical region",
+     "x": "The Middle East is a geopolitical region that is generally defined as encompassing all of West Asia – excluding the Caucasus – as well as all of Egypt. It roughly corresponds with what was historically referred to in Western Europe as the Near East, which was juxtaposed with the Far East."
+    }
+   ]
+  },
+  {
+   "id": "s4",
+   "title": "Storm Eric brings snow and ice for parts of the UK",
+   "sec": "world",
+   "score": 10.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+     "h": "Storm Eric brings snow and ice for parts of the UK",
+     "l": "Temperatures dropped as low as -5 or -6C (23 or 21F) in rural parts of northern England and Scotland overnight into Saturday, the Met Office has said.",
+     "t": "2027-01-02T07:05:48.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist",
+     "h": "Storm Eric: 13 French departments on orange alert, 350,000 households still without power",
+     "l": "France lifted its highest-level weather alerts in two southwestern departments on Saturday after Storm Eric triggered flooding and evacuations.",
+     "t": "2027-01-02T08:33:13.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/storm-eric-disrupts-new-year-travel-cuts-power-across-france/a-80332519?maca=en-rss-en-all-1573-rdf",
+     "h": "Storm Eric disrupts New Year travel, cuts power across France",
+     "l": "Forecasters have warned of strong winds, heavy rain and snow in France. Train services ⁠have been severely disrupted, and hundreds of thousands of households were left without electricity.",
+     "t": "2027-01-01T20:04:00.000Z"
+    }
+   ],
+   "count": 3
+  },
+  {
+   "id": "s5",
+   "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+   "sec": "world",
+   "score": 9.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+     "h": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+     "l": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+     "t": "2027-01-01T22:20:53.000Z"
+    },
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-israel-gaza-war-strikes-new-year/",
+     "h": "Israeli strikes kill at least 18 in Gaza, marking bleak start to new year for Palestinians",
+     "l": "It was one of the deadliest days in Gaza since new Israeli government of Prime Minister Gadi Eisenkot took office in December",
+     "t": "2027-01-01T13:36:08.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/family-killed-as-israeli-strikes-on-gaza-continue/a-80331052?maca=en-rss-en-all-1573-rdf",
+     "h": "Family killed as Israeli strikes on Gaza continue",
+     "l": "Israeli strikes killed at least 14 people in Gaza, including seven from one family and a 4-year-old, health officials have said. A protest for Gaza took place in Istanbul with tens of thousands in attendance.",
+     "t": "2027-01-01T12:49:00.000Z"
+    }
+   ],
+   "count": 3,
+   "bg": [
+    {
+     "t": "Gaza Strip",
+     "d": "Autonomous territory in the Middle East",
+     "x": "The Gaza Strip, also known simply as Gaza, is the smaller of the two Palestinian territories (the other being the West Bank) that make up the State of Palestine in the Southern Levant region of West Asia. Gaza is bordered by Egypt on the southwest, Israel on the east and north, and the Mediterranean Sea to the west. Its capital and largest city is Gaza City."
+    }
+   ]
+  },
+  {
+   "id": "s6",
+   "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+   "sec": "world",
+   "score": 6.1,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-ukraine-russian-ceasefire-violations/",
+     "h": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
+     "l": "Ukrainian authorities declared missile alerts within minutes of ceasefire ending, though many were promptly lifted",
+     "t": "2027-01-01T12:27:00.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+     "h": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+     "l": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the 48-hour truce that appeared to have largely…",
+     "t": "2027-01-01T21:59:01.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "New Year",
+     "d": "Beginning of the calendar year",
+     "x": "The New Year is the time or day at which a new calendar year begins and the calendar's year count increments by one. Many cultures celebrate the event in some manner. In the Gregorian calendar, the most widely used calendar system today, New Year occurs on January 1 (New Year's Day, preceded by New Year's Eve)."
+    }
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "Deep snow, freezing weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "sec": "world",
+   "score": 5.6,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-kashmir-avalanche-rescue-effort-snow-weather/",
+     "h": "Deep snow, freezing weather hamper rescue efforts at Indian Kashmir avalanche site",
+     "l": "Several dozen people were killed in disaster that was reported four days after it happened when survivors managed to call for help",
+     "t": "2027-01-01T20:50:41.000Z"
+    },
+    {
+     "n": "France 24",
+     "u": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+     "h": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
+     "l": "Rescuers searched through thick layers of snow for survivors and bodies on Friday after an avalanche buried remote Himalayan villages in Indian-controlled Kashmir, leaving at least 72 people dead and 10 more missing.",
+     "t": "2027-01-01T18:02:14.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "2026 Gurez avalanche",
+     "d": "Avalanche in Jammu and Kashmir, India",
+     "x": "On the morning of 27 December 2026, a large avalanche struck the Gund Gul Sheikh village in Gurez area of Bandipore district in Indian-administered Jammu and Kashmir, killing at least 73 people."
+    },
+    {
+     "t": "Gurez",
+     "d": "Tehsil in Indian-administered Jammu and Kashmir",
+     "x": "Gurez, or Gurais (Guráai in Shina language), is a tehsil in Bandipore district of Indian-administered Jammu and Kashmir. It contains most of the Gurez Valley, located in the high Himalayas to the north of the Kashmir Valley, separated from it by the great Himalayan range, and is situated about 86 kilometres (53 mi) from district headquarters Bandipore and 123 kilometres (76 mi) from Srinagar."
+    }
+   ]
+  },
+  {
+   "id": "s8",
+   "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "sec": "world",
+   "score": 5.4,
+   "sources": [
+    {
+     "n": "NPR",
+     "u": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+     "h": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "l": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+     "t": "2027-01-01T11:50:49.000Z"
+    },
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/pope-leo-calls-for-peace-and-salvation-in-new-year-s-message/a-80332013?maca=en-rss-en-all-1573-rdf",
+     "h": "Pope Leo calls for peace and salvation in New Year's message",
+     "l": "The first US pope said neither \"the worship of power\" nor accelerating technological progress can guarantee the salvation the world needs. He added that \"the thirst for peace and freedom is growing.\"",
+     "t": "2027-01-01T16:24:00.000Z"
+    }
+   ],
+   "count": 2,
+   "bg": [
+    {
+     "t": "Pope",
+     "d": "Head of the Catholic Church",
+     "x": "The pope is the bishop of Rome and the head of the worldwide Catholic Church. He is also known as the supreme pontiff, Roman pontiff, or sovereign pontiff. From the 8th century until 1870, the pope was the sovereign or head of state of the Papal States, and since 1929 of the much smaller Vatican City State."
+    }
+   ]
+  },
+  {
+   "id": "s9",
+   "title": "Canada’s housing market slump leaves buyers, sellers ‘frozen’",
+   "sec": "canada",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12203326/canada-toronto-housing-real-estate-winter/",
+     "h": "Canada’s housing market slump leaves buyers, sellers ‘frozen’",
+     "l": "The Canadian real estate market remains relatively frozen this winter, but there are some signs a thaw could be coming though sellers and buyers may still have to wait.",
+     "t": "2027-01-02T11:00:11.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s10",
+   "title": "Diaries, letters shed new light on the life of China’s last emperor",
+   "sec": "world",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/world/article-the-last-emperor-of-china-paul-french-henry-puyi/",
+     "h": "Diaries, letters shed new light on the life of China’s last emperor",
+     "l": "Paul French’s new book draws on documents from Henry Puyi’s adviser, as well as his wife’s English tutor",
+     "t": "2027-01-02T11:00:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s11",
+   "title": "Taiwan's vice president visits Austria amid China tensions",
+   "sec": "world",
+   "score": 5,
+   "sources": [
+    {
+     "n": "Deutsche Welle",
+     "u": "https://www.dw.com/en/taiwan-s-vice-president-visits-austria-amid-china-tensions/a-80334913?maca=en-rss-en-all-1573-rdf",
+     "h": "Taiwan's vice president visits Austria amid China tensions",
+     "l": "Vice President Hsiao Bi-khim described the trip as \"cultural diplomacy\" after she returned to Taipei on Saturday. Beijing often reacts sharply to any meetings between Taiwanese leaders and foreign officials.",
+     "t": "2027-01-02T10:51:00.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s12",
+   "title": "International arbitrator Yves Fortier served as Canada’s ambassador to the UN",
+   "sec": "canada",
+   "score": 4.9,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-yves-fortier-obituary-international-arbitrator-un-ambassador-canada/",
+     "h": "International arbitrator Yves Fortier served as Canada’s ambassador to the UN",
+     "l": "A friend of prime ministers, he climbed to the heights of the legal profession in this country before distinguishing himself on the world stage",
+     "t": "2027-01-02T10:00:00.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Yves Fortier (ambassador)",
+     "d": "Canadian lawyer and diplomat (1935–2026)",
+     "x": "Louis Yves Fortier  (September 11, 1935 – December 6, 2026) was a Canadian diplomat, trial and appellate lawyer, arbitrator and corporate director. He served as the Canadian Ambassador to the United Nations from August 1988 to December 1991. In August 2013, he became a member of the Security Intelligence Review Committee and the Queen's Privy Council for Canada."
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "sec": "tech",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+     "h": "Plaud says a hacker may have accessed your private recordings and conversations",
+     "l": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said.",
+     "t": "2027-01-01T21:08:31.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s14",
+   "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+   "sec": "science",
+   "score": 3.8,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+     "h": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+     "l": "A remarkable solar eclipse, summer shooting stars and an unusually low full Moon are among the astronomical highlights of 2027.",
+     "t": "2027-01-02T01:17:07.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s15",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "sec": "tech",
+   "score": 3.7,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+     "h": "Exotic quantum vortexes can be modeled with soap bubbles",
+     "l": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+     "t": "2027-01-01T19:01:50.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s16",
+   "title": "Ontario’s half-trillion-dollar man reflects on province’s rising debt",
+   "sec": "canada",
+   "score": 3.5,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-peter-bethlenfalvy-ontario-finance-minister-half-trillion-dollar-man/",
+     "h": "Ontario’s half-trillion-dollar man reflects on province’s rising debt",
+     "l": "Provincial Finance Minister insists books are sound, despite recurring deficits and warning from credit-ratings agency",
+     "t": "2027-01-01T19:45:57.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s17",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "sec": "tech",
+   "score": 3.4,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+     "h": "Google raises Pixel 11 prices by up to $350",
+     "l": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life.",
+     "t": "2027-01-01T18:03:32.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Pixel",
+     "d": "Smallest addressable element of a raster image",
+     "x": "In digital imaging, a picture element, pixel (abbr. px) or pel is the smallest addressable element of a raster image. In a display device, dot matrix printer, or ASCII art a pixel is the smallest element whose output can generally be controlled independently."
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+   "sec": "science",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+     "h": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+     "l": "Tourists stranded by heavy snowfall in Indian-administered Kashmir say they found kindness and support from locals.",
+     "t": "2027-01-01T22:23:24.000Z"
+    }
+   ],
+   "count": 1,
+   "bg": [
+    {
+     "t": "Kashmir",
+     "d": "Region in South Asia",
+     "x": "Kashmir ( KASH-meer or  kash-MEER) is the northernmost geographical region of the Indian subcontinent. Until the mid-19th century, the term Kashmir denoted only the Kashmir Valley between the Great Himalayas and the Pir Panjal Range."
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "sec": "tech",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+     "h": "Bacterial debris can reset cells' internal clocks",
+     "l": "Different cells respond differently, and we don't know what mediates the effect.",
+     "t": "2027-01-01T17:01:02.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s20",
+   "title": "RCMP arrest shooting suspect in Edmonton after multiday manhunt",
+   "sec": "canada",
+   "score": 3.3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/alberta/article-rcmp-arrest-shooting-suspect-in-edmonton-after-multiday-manhunt/",
+     "h": "RCMP arrest shooting suspect in Edmonton after multiday manhunt",
+     "l": "Mounties had been looking for 21-year-old Dimitri Prince in connection with multiple shootings in northern Alberta",
+     "t": "2027-01-01T18:57:46.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s21",
+   "title": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says",
+   "sec": "canada",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "Global News",
+     "u": "https://globalnews.ca/news/12211965/us-tariff-auto-canada-reaction/",
+     "h": "U.S. tariff hike moves auto sector in ‘wrong direction,’ union says",
+     "l": "U.S. President Donald Trump signed a proclamation on Thursday to hike tariffs on Canadian passenger vehicles from 25 per cent to 35 per cent, according to value.",
+     "t": "2027-01-01T16:03:37.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s22",
+   "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "sec": "science",
+   "score": 3.2,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "h": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+     "l": "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation.",
+     "t": "2027-01-01T12:53:41.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s23",
+   "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "BBC",
+     "u": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+     "h": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+     "l": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
+     "t": "2027-01-01T21:48:47.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s24",
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "sec": "tech",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "The Verge",
+     "u": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+     "h": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+     "l": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years.",
+     "t": "2027-01-01T16:56:47.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s25",
+   "title": "Why the world’s best coffee could taste worse in the future",
+   "sec": "science",
+   "score": 3.1,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+     "h": "Why the world’s best coffee could taste worse in the future",
+     "l": "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans.",
+     "t": "2027-01-01T14:09:49.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s26",
+   "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+   "sec": "tech",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Ars Technica",
+     "u": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+     "h": "Meet the NSA's top secret hidden figures: the Queens of Code",
+     "l": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+     "t": "2027-01-01T16:21:15.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s27",
+   "title": "Political comedy shows poke fun at Carney’s globe-trotting year",
+   "sec": "canada",
+   "score": 3,
+   "sources": [
+    {
+     "n": "Globe and Mail",
+     "u": "https://www.theglobeandmail.com/canada/article-political-comedy-shows-mark-carney-globe-trotting-year/",
+     "h": "Political comedy shows poke fun at Carney’s globe-trotting year",
+     "l": "Infoman mocks the Prime Minister’s Plains of Abraham comments, while This Hour Has 22 Minutes spoofs dealings with Trump",
+     "t": "2027-01-01T23:17:21.000Z"
+    }
+   ],
+   "count": 1
+  },
+  {
+   "id": "s28",
+   "title": "CERN may have just uncovered the hidden structure of empty space",
+   "sec": "science",
+   "score": 2.8,
+   "sources": [
+    {
+     "n": "ScienceDaily",
+     "u": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+     "h": "CERN may have just uncovered the hidden structure of empty space",
+     "l": "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago.",
+     "t": "2027-01-01T13:46:05.000Z"
+    }
+   ],
+   "count": 1
+  }
+ ],
+ "onthisday": [
+  {
+   "y": "2022",
+   "t": "Protests and civil unrest broke out in Kazakhstan over the surging price of liquefied petroleum gas, leading to 238 deaths and thousands of injuries across the country in the ensuing days.",
+   "w": "2022 Kazakh unrest"
+  },
+  {
+   "y": "2016",
+   "t": "Nimr al-Nimr, a prominent Shia cleric in Saudi Arabia, was executed by the Saudi government along with 46 other people.",
+   "w": "Nimr al-Nimr"
+  },
+  {
+   "y": "2009",
+   "t": "Sri Lankan civil war: The Sri Lankan army captured the town of Kilinochchi from the Liberation Tigers of Tamil Eelam, concluding the Battle of Kilinochchi.",
+   "w": "Sri Lankan civil war"
+  },
+  {
+   "y": "2004",
+   "t": "The Stardust space probe flew by the comet Wild 2 and collected particle samples from its coma, which were later returned to Earth.",
+   "w": "Stardust (spacecraft)"
+  }
+ ],
+ "learn": {
+  "mind": {
+   "concept": "Barnum effect",
+   "wiki": "Barnum effect",
+   "oneline": "The Barnum effect, also called the Forer effect or the Barnum–Forer effect, is a phenomenon whereby individuals assign high accuracy to personality descriptions they believe are tailored to them, but which are in fact vague enough to apply to a range of people.",
+   "desc": "Tendency to interpret vague statements as meaningful ones",
+   "p": [
+    "The Barnum effect, also called the Forer effect or the Barnum–Forer effect, is a phenomenon whereby individuals assign high accuracy to personality descriptions they believe are tailored to them, but which are in fact vague enough to apply to a range of people. The effect can partially explain for the widespread acceptance of some paranormal beliefs and practices, such as astrology, fortune telling, aura reading, and some types of personality tests.",
+    "The American psychologist Bertram Forer originally called it the \"fallacy of personal validation\" in 1949. The American psychologist Paul E. Meehl coined the term \"Barnum effect\" in 1956 in his essay \"Wanted – A Good Cookbook\", because he relates the vague personality descriptions used in certain \"pseudo-successful\" psychological tests to those given by the American showman P. T. Barnum."
+   ],
+   "deck": "List of cognitive biases",
+   "n": 19,
+   "of": 334
+  },
+  "tech": {
+   "concept": "Superconductivity",
+   "wiki": "Superconductivity",
+   "oneline": "Superconductivity is a set of physical properties observed in superconductors: materials where electrical resistance is exactly zero and magnetic fields are expelled from the material.",
+   "desc": "Electrical conductivity with exactly zero resistance",
+   "p": [
+    "Superconductivity is a set of physical properties observed in superconductors: materials where electrical resistance is exactly zero and magnetic fields are expelled from the material. Unlike an ordinary metallic conductor, whose resistance decreases gradually as its temperature is lowered, even down to near absolute zero, a superconductor has a characteristic critical temperature below which the resistance drops abruptly to zero. An electric current through a loop of superconducting wire can persist indefinitely with no power source.",
+    "The superconductivity phenomenon was discovered in 1911 by Dutch physicist Heike Kamerlingh Onnes. Like ferromagnetism and atomic spectral lines, superconductivity is a phenomenon which can only be explained by quantum mechanics. It is characterized by the Meissner effect, the complete cancellation of the magnetic field in the interior of the superconductor during its transitions into the superconducting state. The occurrence of the Meissner effect indicates that superconductivity cannot be understood simply as the idealization of perfect conductivity in classical physics.",
+    "In 1986, it was discovered that some cuprate-perovskite ceramic materials have a critical temperature above 35 K (−238 °C). It was found shortly thereafter (by Ching-Wu Chu) that replacing the lanthanum with yttrium, i.e."
+   ],
+   "deck": "List of emerging technologies",
+   "n": 19,
+   "of": 796
+  },
+  "ideas": {
+   "concept": "Antinomy",
+   "wiki": "Antinomy",
+   "oneline": "In philosophy, an antinomy (; Ancient Greek: antí 'against' + nómos 'law') is a real or apparent contradiction between two conclusions, both of which seem justified.",
+   "desc": "Term in philosophy",
+   "p": [
+    "In philosophy, an antinomy (; Ancient Greek: antí 'against' + nómos 'law') is a real or apparent contradiction between two conclusions, both of which seem justified. It is a term used in logic and epistemology, particularly in the philosophy of Immanuel Kant.",
+    "Antinomy is a common form of argument in the dialogues of Plato. Kant credited Zeno of Elea (see Zeno's paradoxes) as the inventor of the antinomic mode of argumentation, which he described as a \"skeptical method\" of \"watching, or rather provoking, a conflict of assertions, not for the purpose of deciding in favor of one or the other side, but of investigating whether the object of the controversy is not perhaps a deceptive appearance which each vainly tries to grasp, and in regard to which, even if there were no opposition to overcome, neither can arrive at any result\".",
+    "The antinomic procedure was further developed by Fichte, Schelling and Hegel. Hegel said that Kant was in error when he limited the antinomies to cosmological ideas, claiming that the world itself contains contradiction. Schopenhauer said that the antitheses in Kant's antinomies were justified, but claimed the theses (cosmological propositions) to be sophisms."
+   ],
+   "deck": "Glossary of philosophy",
+   "n": 19,
+   "of": 794
+  }
+ },
+ "words": [
+  {
+   "w": "journalist",
+   "pos": "noun",
+   "ipa": "/ˈdʒɝnəlɪst/",
+   "origin": "Other",
+   "sense": "The keeper of a personal journal, who writes in it regularly.",
+   "ety": "From journal + -ist.",
+   "story": "What we know about US and Israel's latest strikes on Iran",
+   "etymon": "https://updownupdown.github.io/etymon/#word/journalist"
+  },
+  {
+   "w": "correspondent",
+   "pos": "adjective",
+   "ipa": "/ˌkɔɹ.ɪˈspɑn.dənt/",
+   "origin": "Other",
+   "sense": "Corresponding; suitable; adapted; congruous.",
+   "ety": "From Latin, via Middle French or directly, from Medieval Latin correspondēns, present participle of correspondeō.",
+   "story": "New wave of US-Iran strikes disrupts air travel across Middle East",
+   "etymon": "https://updownupdown.github.io/etymon/#word/correspondent"
+  },
+  {
+   "w": "southwestern",
+   "pos": "adjective",
+   "ipa": "",
+   "origin": "Germanic",
+   "sense": "Of or pertaining to the southwest.",
+   "ety": "From Middle English southwesterne, from Old English sūþwesterne, equivalent to south + western.",
+   "story": "Storm Eric brings snow and ice for parts of the UK",
+   "etymon": "https://updownupdown.github.io/etymon/#word/southwestern"
+  }
+ ],
+ "wiki": [
+  {
+   "t": "Middle East",
+   "w": "Middle East"
+  },
+  {
+   "t": "New Year",
+   "w": "New Year"
+  },
+  {
+   "t": "Pope",
+   "w": "Pope"
+  },
+  {
+   "t": "Yves Fortier",
+   "w": "Yves Fortier (ambassador)"
+  },
+  {
+   "t": "Pixel",
+   "w": "Pixel"
+  },
+  {
+   "t": "Kashmir",
+   "w": "Kashmir"
+  }
+ ]
+}
